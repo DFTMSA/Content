@@ -47,7 +47,7 @@ if_settab(null, ^tab_musicplayer);
 ~tutorial_set_npc_hints;
 
 if (%tutorial = ^newbie_basics_instructor_start) {
-    p_telejump(0_48_48_22_34);
+    p_telejump(0_50_50_22_22);
     if_openmain(player_kit);
     allowdesign(true);
 }
@@ -137,8 +137,8 @@ if_close;
 queue(tutorial_designed_character, 0, 0);
 
 [queue,tutorial_designed_character]
-%tutorial = ^newbie_basics_instructor_designed_character;
 allowdesign(false);
+@tutorial_complete;
 
 [tutorial,_]
 if (%tutorial = 2) {
@@ -178,8 +178,8 @@ if (%tutorial = 2) {
 [proc,set_tutorial_progress]
 switch_int(%tutorial) {
     // Runescape Guide's House
-    case ^newbie_basics_instructor_start,
-        ^newbie_basics_instructor_designed_character : ~tutorial_step_getting_started;
+    case ^newbie_basics_instructor_start : ~tutorialstep("Getting started", "Create your character for your Gridmaster2004 adventure.");
+    case ^newbie_basics_instructor_designed_character : ~tutorial_step_getting_started;
     // Not Relelvant until October 2006
     case 2 : ~tutorial_step_player_controls_spanner;
     case 3 : ~tutorial_step_player_controls_left_click;
@@ -298,31 +298,10 @@ tut_close();
 if_close;
 
 %tutorial = ^tutorial_complete;
-p_telejump(0_50_50_22_22);
 
 inv_clear(inv);
-inv_add(inv, bronze_axe, 1);
-inv_add(inv, tinderbox, 1);
-inv_add(inv, net, 1);
-inv_add(inv, shrimp, 1);
-inv_add(inv, bucket_empty, 1);
-inv_add(inv, pot_empty, 1);
-inv_add(inv, bread, 1);
-inv_add(inv, bronze_pickaxe, 1);
-inv_add(inv, bronze_dagger, 1);
-inv_add(inv, bronze_sword, 1);
-inv_add(inv, wooden_shield, 1);
-inv_add(inv, shortbow, 1);
-inv_add(inv, bronze_arrow, 25);
-inv_add(inv, airrune, 25);
-inv_add(inv, mindrune, 15);
-inv_add(inv, waterrune, 6);
-inv_add(inv, earthrune, 4);
-inv_add(inv, bodyrune, 2);
-
 inv_clear(worn);
 inv_clear(bank);
-inv_add(bank, coins, 25);
 
 ~stat_reset_all;
 
