@@ -1,0 +1,11 @@
+[com_0]
+type=text
+x=43
+y=4
+width=101
+height=14
+font=b12
+shadowed=yes
+text=Grid Master 2004
+colour=0x00FFFF
+buttontype=normal

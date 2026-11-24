@@ -1,0 +1,4 @@
+[if_button,gridmaster_tab:com_0]
+if_close;
+if_openmain(gridmaster);
+
