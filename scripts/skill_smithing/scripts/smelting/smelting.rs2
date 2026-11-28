@@ -91,6 +91,13 @@ stat_advance(smithing, $xp);
 inv_add(inv, $bar, 1);
 // display product message
 mes(struct_param($struct, productmessage));
+if ($bar = "mithril_bar") {
+    if (%gridtask_smelt_mithrilbar = 1) {
+        %gridtask_smelt_mithrilbar = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_smelt_mithrilbar_id, "Smelt a mithril bar");
+    }
+}
+
 //----------------------------
 
 //************* WEAKQUEUES DIDNT EXIST UNTIL SEPT 2004 *************

@@ -5,6 +5,12 @@ gosub(npc_death);
 if (npc_findhero = ^false) {
     return;
 }
+if (p_finduid(uid) = true) {
+    if (%gridtask_defeat_lesser_demon = 1) {
+        %gridtask_defeat_lesser_demon = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_defeat_lesser_demon_id, "Defeat a lesser demon");
+    }
+}
 
 obj_add(npc_coord, npc_param(death_drop), 1, ^lootdrop_duration);
 

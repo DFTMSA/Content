@@ -97,6 +97,10 @@ if($entering = false) {
         }
         p_delay(1);
         ~player_teleport_normal(0_50_149_20_56);
+        if (%gridtask_enter_zanaris = 1) {
+            %gridtask_enter_zanaris = 2;
+            ~gridmaster_set_tile_unlockable(^gridtask_enter_zanaris_id, "Enter Zanaris");
+        }
     }
 }
 

@@ -38,3 +38,7 @@ sound_synth(sound_230, 0, 0);
 %coal_truck = calc(%coal_truck + $dep_amount);
 inv_del(inv, coal, $dep_amount);
 mes($coal_mes);
+if (%gridtask_use_coal_truck = 1){
+    %gridtask_use_coal_truck = 2;
+    ~gridmaster_set_tile_unlockable(^gridtask_use_coal_truck_id, "Deposit some coal in a coal truck");
+}

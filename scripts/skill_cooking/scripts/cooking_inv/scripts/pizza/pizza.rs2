@@ -130,3 +130,9 @@ inv_add(inv, struct_param($struct, product), 1);
 stat_advance(cooking, struct_param($struct, productexp));
 //display message
 mes("You add the <struct_param($struct, productmessage)> to the pizza.");
+if (struct_param($struct, product) = "pineapple_pizza") {
+    if (%gridtask_cook_pineapple_pizza = 1) {
+        %gridtask_cook_pineapple_pizza = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_cook_pineapple_pizza_id, "Cook a pineapple pizza");
+    }
+}

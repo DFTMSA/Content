@@ -3,6 +3,12 @@ gosub(npc_death);
 if (npc_findhero = ^false) {
     return;
 }
+if (p_finduid(uid) = true) {
+    if (%gridtask_defeat_hellhound = 1) {
+        %gridtask_defeat_hellhound = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_defeat_hellhound_id, "Defeat a hellhound");
+    }
+}
 // Tertiary
 ~trail_hardcluedrop(64, npc_coord);
 obj_add(npc_coord, npc_param(death_drop), 1, ^lootdrop_duration);

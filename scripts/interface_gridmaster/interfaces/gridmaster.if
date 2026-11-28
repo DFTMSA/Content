@@ -798,8 +798,11 @@ y=35
 buttontype=normal
 width=36
 height=36
+script1op1=pushvar,gridmaster_tile0_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
+clientcode=700
 
 [com_98]
 type=graphic
@@ -808,8 +811,11 @@ y=35
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile1_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
+clientcode=701
 
 [com_99]
 type=graphic
@@ -818,8 +824,11 @@ y=35
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile2_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
+clientcode=702
 
 [com_100]
 type=graphic
@@ -828,8 +837,11 @@ y=35
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile3_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
+clientcode=704
 
 [com_101]
 type=graphic
@@ -838,8 +850,11 @@ y=35
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile4_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
+clientcode=705
 
 [com_102]
 type=graphic
@@ -848,8 +863,10 @@ y=35
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile5_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_103]
 type=graphic
@@ -858,8 +875,10 @@ y=35
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile6_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_104]
 type=graphic
@@ -868,8 +887,10 @@ y=71
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile7_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_105]
 type=graphic
@@ -878,8 +899,10 @@ y=71
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile8_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_106]
 type=graphic
@@ -888,8 +911,10 @@ y=71
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile9_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_107]
 type=graphic
@@ -898,8 +923,10 @@ y=71
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile10_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_108]
 type=graphic
@@ -908,8 +935,10 @@ y=71
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile11_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_109]
 type=graphic
@@ -918,8 +947,10 @@ y=71
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile12_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_110]
 type=graphic
@@ -928,8 +959,10 @@ y=71
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile13_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_111]
 type=graphic
@@ -938,8 +971,10 @@ y=107
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile14_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_112]
 type=graphic
@@ -948,8 +983,10 @@ y=107
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile15_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_113]
 type=graphic
@@ -958,8 +995,10 @@ y=107
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile16_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_114]
 type=graphic
@@ -968,8 +1007,10 @@ y=107
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile17_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_115]
 type=graphic
@@ -978,8 +1019,10 @@ y=107
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile18_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_116]
 type=graphic
@@ -988,8 +1031,10 @@ y=107
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile19_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_117]
 type=graphic
@@ -998,8 +1043,10 @@ y=107
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile20_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_118]
 type=graphic
@@ -1008,8 +1055,10 @@ y=143
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile21_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_119]
 type=graphic
@@ -1018,18 +1067,24 @@ y=143
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile22_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_120]
 type=graphic
 x=207
 y=143
 buttontype=normal
+option=Unlock
+clientcode=724
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile23_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_121]
 type=graphic
@@ -1038,8 +1093,10 @@ y=143
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile24_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_122]
 type=graphic
@@ -1048,8 +1105,10 @@ y=143
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile25_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_123]
 type=graphic
@@ -1058,8 +1117,10 @@ y=143
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile26_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_124]
 type=graphic
@@ -1068,8 +1129,10 @@ y=143
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile27_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_125]
 type=graphic
@@ -1078,8 +1141,10 @@ y=179
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile28_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_126]
 type=graphic
@@ -1088,8 +1153,10 @@ y=179
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile29_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_127]
 type=graphic
@@ -1098,8 +1165,10 @@ y=179
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile30_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_128]
 type=graphic
@@ -1108,8 +1177,10 @@ y=179
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile31_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_129]
 type=graphic
@@ -1118,8 +1189,10 @@ y=179
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile32_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_130]
 type=graphic
@@ -1128,8 +1201,10 @@ y=179
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile33_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_131]
 type=graphic
@@ -1138,8 +1213,10 @@ y=179
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile34_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_132]
 type=graphic
@@ -1148,8 +1225,10 @@ y=215
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile35_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_133]
 type=graphic
@@ -1158,8 +1237,10 @@ y=215
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile36_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_134]
 type=graphic
@@ -1168,8 +1249,10 @@ y=215
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile37_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_135]
 type=graphic
@@ -1178,8 +1261,10 @@ y=215
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile38_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_136]
 type=graphic
@@ -1188,8 +1273,10 @@ y=215
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile39_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_137]
 type=graphic
@@ -1198,8 +1285,10 @@ y=215
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile40_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_138]
 type=graphic
@@ -1208,8 +1297,10 @@ y=215
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile41_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_139]
 type=graphic
@@ -1218,8 +1309,10 @@ y=251
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile42_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_140]
 type=graphic
@@ -1228,8 +1321,10 @@ y=251
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile43_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_141]
 type=graphic
@@ -1238,8 +1333,10 @@ y=251
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile44_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_142]
 type=graphic
@@ -1248,8 +1345,10 @@ y=251
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile45_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_143]
 type=graphic
@@ -1258,8 +1357,10 @@ y=251
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile46_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_144]
 type=graphic
@@ -1268,8 +1369,10 @@ y=251
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile47_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_145]
 type=graphic
@@ -1278,8 +1381,10 @@ y=251
 buttontype=normal
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile48_unlocked
+script1=eq,1
 graphic=miscgraphics,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 
 
@@ -1300,8 +1405,8 @@ y=35
 buttontype=normal
 width=36
 height=25
-graphic=miscgraphics,12
-activegraphic=miscgraphics,9
+graphic=gridmaster_tiles,0
+activegraphic=gridmaster_tiles,1
 
 [com_147]
 type=graphic
@@ -1310,8 +1415,8 @@ y=71
 buttontype=normal
 width=36
 height=25
-graphic=miscgraphics,12
-activegraphic=miscgraphics,9
+graphic=gridmaster_tiles,0
+activegraphic=gridmaster_tiles,1
 
 [com_148]
 type=graphic
@@ -1320,8 +1425,8 @@ y=107
 buttontype=normal
 width=36
 height=25
-graphic=miscgraphics,12
-activegraphic=miscgraphics,9
+graphic=gridmaster_tiles,0
+activegraphic=gridmaster_tiles,1
 
 [com_149]
 type=graphic
@@ -1330,8 +1435,8 @@ y=143
 buttontype=normal
 width=36
 height=25
-graphic=miscgraphics,12
-activegraphic=miscgraphics,9
+graphic=gridmaster_tiles,0
+activegraphic=gridmaster_tiles,1
 
 [com_150]
 type=graphic
@@ -1340,8 +1445,8 @@ y=179
 buttontype=normal
 width=36
 height=25
-graphic=miscgraphics,12
-activegraphic=miscgraphics,9
+graphic=gridmaster_tiles,0
+activegraphic=gridmaster_tiles,1
 
 [com_151]
 type=graphic
@@ -1350,8 +1455,8 @@ y=215
 buttontype=normal
 width=36
 height=25
-graphic=miscgraphics,12
-activegraphic=miscgraphics,9
+graphic=gridmaster_tiles,0
+activegraphic=gridmaster_tiles,1
 
 [com_152]
 type=graphic
@@ -1360,8 +1465,8 @@ y=251
 buttontype=normal
 width=36
 height=25
-graphic=miscgraphics,12
-activegraphic=miscgraphics,9
+graphic=gridmaster_tiles,0
+activegraphic=gridmaster_tiles,1
 
 [com_153]
 type=graphic
@@ -1370,8 +1475,8 @@ y=292
 buttontype=normal
 width=36
 height=25
-graphic=miscgraphics,12
-activegraphic=miscgraphics,9
+graphic=gridmaster_tiles,0
+activegraphic=gridmaster_tiles,1
 
 [com_154]
 type=graphic
@@ -1380,8 +1485,8 @@ y=292
 buttontype=normal
 width=36
 height=25
-graphic=miscgraphics,12
-activegraphic=miscgraphics,9
+graphic=gridmaster_tiles,0
+activegraphic=gridmaster_tiles,1
 
 [com_155]
 type=graphic
@@ -1390,8 +1495,8 @@ y=292
 buttontype=normal
 width=36
 height=25
-graphic=miscgraphics,12
-activegraphic=miscgraphics,9
+graphic=gridmaster_tiles,0
+activegraphic=gridmaster_tiles,1
 
 [com_156]
 type=graphic
@@ -1400,8 +1505,8 @@ y=292
 buttontype=normal
 width=36
 height=25
-graphic=miscgraphics,12
-activegraphic=miscgraphics,9
+graphic=gridmaster_tiles,0
+activegraphic=gridmaster_tiles,1
 
 [com_157]
 type=graphic
@@ -1410,8 +1515,8 @@ y=292
 buttontype=normal
 width=36
 height=25
-graphic=miscgraphics,12
-activegraphic=miscgraphics,9
+graphic=gridmaster_tiles,0
+activegraphic=gridmaster_tiles,1
 
 [com_158]
 type=graphic
@@ -1420,8 +1525,8 @@ y=292
 buttontype=normal
 width=36
 height=25
-graphic=miscgraphics,12
-activegraphic=miscgraphics,9
+graphic=gridmaster_tiles,0
+activegraphic=gridmaster_tiles,1
 
 [com_159]
 type=graphic
@@ -1430,8 +1535,8 @@ y=292
 buttontype=normal
 width=36
 height=36
-graphic=miscgraphics,12
-activegraphic=miscgraphics,9
+graphic=gridmaster_tiles,0
+activegraphic=gridmaster_tiles,1
 
 
 
@@ -1452,8 +1557,10 @@ x=135
 y=35
 width=36
 height=36
+script1op1=pushvar,gridmaster_tile0_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,0
 
 [com_161]
 type=graphic
@@ -1461,8 +1568,10 @@ x=171
 y=35
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile1_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,1
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,1
 
 [com_162]
 type=graphic
@@ -1470,8 +1579,10 @@ x=207
 y=35
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile2_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,2
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,2
 
 [com_163]
 type=graphic
@@ -1479,8 +1590,10 @@ x=243
 y=35
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile3_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,3
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,3
 
 [com_164]
 type=graphic
@@ -1488,8 +1601,10 @@ x=279
 y=35
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile4_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,4
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,4
 
 [com_165]
 type=graphic
@@ -1497,8 +1612,10 @@ x=315
 y=35
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile5_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,5
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,5
 
 [com_166]
 type=graphic
@@ -1506,8 +1623,10 @@ x=351
 y=35
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile6_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,6
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,6
 
 [com_167]
 type=graphic
@@ -1515,8 +1634,10 @@ x=135
 y=71
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile7_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,7
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,7
 
 [com_168]
 type=graphic
@@ -1524,8 +1645,10 @@ x=171
 y=71
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile8_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,8
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,8
 
 [com_169]
 type=graphic
@@ -1533,8 +1656,10 @@ x=207
 y=71
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile9_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,9
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,9
 
 [com_170]
 type=graphic
@@ -1542,8 +1667,10 @@ x=243
 y=71
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile10_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,10
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,10
 
 [com_171]
 type=graphic
@@ -1551,8 +1678,10 @@ x=279
 y=71
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile11_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,11
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,11
 
 [com_172]
 type=graphic
@@ -1560,8 +1689,10 @@ x=315
 y=71
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile12_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,12
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,12
 
 [com_173]
 type=graphic
@@ -1569,8 +1700,10 @@ x=351
 y=71
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile13_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,13
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,13
 
 [com_174]
 type=graphic
@@ -1578,8 +1711,10 @@ x=135
 y=107
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile14_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,14
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,14
 
 [com_175]
 type=graphic
@@ -1587,8 +1722,10 @@ x=171
 y=107
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile15_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,15
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,15
 
 [com_176]
 type=graphic
@@ -1596,8 +1733,10 @@ x=207
 y=107
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile16_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,16
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,16
 
 [com_177]
 type=graphic
@@ -1605,8 +1744,10 @@ x=243
 y=107
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile17_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,17
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,17
 
 [com_178]
 type=graphic
@@ -1614,8 +1755,10 @@ x=279
 y=107
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile18_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,18
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,18
 
 [com_179]
 type=graphic
@@ -1623,8 +1766,10 @@ x=315
 y=107
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile19_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,19
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,19
 
 [com_180]
 type=graphic
@@ -1632,8 +1777,10 @@ x=351
 y=107
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile20_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,20
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,20
 
 [com_181]
 type=graphic
@@ -1641,8 +1788,10 @@ x=135
 y=143
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile21_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,21
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,21
 
 [com_182]
 type=graphic
@@ -1650,8 +1799,10 @@ x=171
 y=143
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile22_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,22
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,22
 
 [com_183]
 type=graphic
@@ -1659,8 +1810,10 @@ x=207
 y=143
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile23_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,23
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,23
 
 [com_184]
 type=graphic
@@ -1668,8 +1821,10 @@ x=243
 y=143
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile24_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,24
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,24
 
 [com_185]
 type=graphic
@@ -1677,8 +1832,10 @@ x=279
 y=143
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile25_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,25
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,25
 
 [com_186]
 type=graphic
@@ -1686,8 +1843,10 @@ x=315
 y=143
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile26_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,26
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,26
 
 [com_187]
 type=graphic
@@ -1695,8 +1854,10 @@ x=351
 y=143
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile27_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,27
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,27
 
 [com_188]
 type=graphic
@@ -1704,8 +1865,10 @@ x=135
 y=179
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile28_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,28
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,28
 
 [com_189]
 type=graphic
@@ -1713,8 +1876,10 @@ x=171
 y=179
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile29_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,29
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,29
 
 [com_190]
 type=graphic
@@ -1722,8 +1887,10 @@ x=207
 y=179
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile30_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,30
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,30
 
 [com_191]
 type=graphic
@@ -1731,8 +1898,10 @@ x=243
 y=179
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile31_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,31
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,31
 
 [com_192]
 type=graphic
@@ -1740,8 +1909,10 @@ x=279
 y=179
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile32_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,32
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,32
 
 [com_193]
 type=graphic
@@ -1749,8 +1920,10 @@ x=315
 y=179
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile33_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,33
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,33
 
 [com_194]
 type=graphic
@@ -1758,8 +1931,10 @@ x=351
 y=179
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile34_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,34
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,34
 
 [com_195]
 type=graphic
@@ -1767,8 +1942,10 @@ x=135
 y=215
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile35_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,35
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,35
 
 [com_196]
 type=graphic
@@ -1776,8 +1953,10 @@ x=171
 y=215
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile36_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,36
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,36
 
 [com_197]
 type=graphic
@@ -1785,8 +1964,10 @@ x=207
 y=215
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile37_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,37
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,37
 
 [com_198]
 type=graphic
@@ -1794,8 +1975,10 @@ x=243
 y=215
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile38_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,38
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,38
 
 [com_199]
 type=graphic
@@ -1803,8 +1986,10 @@ x=279
 y=215
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile39_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,39
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,39
 
 [com_200]
 type=graphic
@@ -1812,8 +1997,10 @@ x=315
 y=215
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile40_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,40
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,40
 
 [com_201]
 type=graphic
@@ -1821,8 +2008,10 @@ x=351
 y=215
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile41_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,41
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,41
 
 [com_202]
 type=graphic
@@ -1830,8 +2019,10 @@ x=135
 y=251
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile42_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,42
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,42
 
 [com_203]
 type=graphic
@@ -1839,8 +2030,10 @@ x=171
 y=251
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile43_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,43
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,43
 
 [com_204]
 type=graphic
@@ -1848,8 +2041,10 @@ x=207
 y=251
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile44_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,44
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,44
 
 [com_205]
 type=graphic
@@ -1857,8 +2052,10 @@ x=243
 y=251
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile45_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,45
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,45
 
 [com_206]
 type=graphic
@@ -1866,8 +2063,10 @@ x=279
 y=251
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile46_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,46
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,46
 
 [com_207]
 type=graphic
@@ -1875,8 +2074,10 @@ x=315
 y=251
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile47_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,47
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,47
 
 [com_208]
 type=graphic
@@ -1884,8 +2085,10 @@ x=351
 y=251
 width=36
 height=25
+script1op1=pushvar,gridmaster_tile48_unlockable
+script1=eq,1
 graphic=gridmaster_sprites,48
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_sprites_active,48
 
 
 
@@ -1905,7 +2108,7 @@ y=35
 width=36
 height=25
 graphic=gridmaster_rewards,2
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_210]
 type=graphic
@@ -1914,7 +2117,7 @@ y=71
 width=36
 height=25
 graphic=gridmaster_rewards,2
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_211]
 type=graphic
@@ -1923,7 +2126,7 @@ y=107
 width=36
 height=25
 graphic=gridmaster_rewards,1
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_212]
 type=graphic
@@ -1932,7 +2135,7 @@ y=143
 width=36
 height=25
 graphic=gridmaster_rewards,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_213]
 type=graphic
@@ -1941,7 +2144,7 @@ y=179
 width=36
 height=25
 graphic=gridmaster_rewards,1
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_214]
 type=graphic
@@ -1950,7 +2153,7 @@ y=215
 width=36
 height=25
 graphic=gridmaster_rewards,2
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_215]
 type=graphic
@@ -1959,7 +2162,7 @@ y=251
 width=36
 height=25
 graphic=gridmaster_rewards,2
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 
 
@@ -1970,7 +2173,7 @@ y=292
 width=36
 height=25
 graphic=gridmaster_rewards,2
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_217]
 type=graphic
@@ -1979,7 +2182,7 @@ y=292
 width=36
 height=25
 graphic=gridmaster_rewards,2
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_218]
 type=graphic
@@ -1988,7 +2191,7 @@ y=292
 width=36
 height=25
 graphic=gridmaster_rewards,1
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_219]
 type=graphic
@@ -1997,7 +2200,7 @@ y=292
 width=36
 height=25
 graphic=gridmaster_rewards,0
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_220]
 type=graphic
@@ -2006,7 +2209,7 @@ y=292
 width=36
 height=25
 graphic=gridmaster_rewards,1
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_221]
 type=graphic
@@ -2015,7 +2218,7 @@ y=292
 width=36
 height=25
 graphic=gridmaster_rewards,2
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2
 
 [com_222]
 type=graphic
@@ -2024,4 +2227,4 @@ y=292
 width=36
 height=36
 graphic=gridmaster_rewards,2
-activegraphic=miscgraphics,9
+activegraphic=gridmaster_tiles,2

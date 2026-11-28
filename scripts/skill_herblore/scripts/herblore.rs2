@@ -17,6 +17,17 @@ mes($message);
 anim(human_herbing_vial, 0);
 sound_synth(grind, 0, 0);
 stat_advance(herblore, $experience);
+if ($mixture = "3dose1attack") {
+    if (%gridtask_create_attack_potion = 1) {
+        %gridtask_create_attack_potion = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_create_attack_potion_id, "Mix an attack potion");
+    }
+} else if ($mixture = "3doserangerspotion") {
+    if (%gridtask_create_ranging_potion = 1) {
+        %gridtask_create_ranging_potion = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_create_ranging_potion_id, "Mix a ranging potion");
+    }
+}
 
 /** Grind a herblore ingredient. */
 [proc,grind_ingredient](obj $grindable, namedobj $refined, string $message, int $slot)

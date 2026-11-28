@@ -160,4 +160,8 @@ if(%wilderness_course_progress = 5) {
     mes("You reach the top.");
     stat_advance(agility, 4989);
     %wilderness_course_progress = 0;
+    if (%gridtask_wilderness_agility_lap = 1) {
+        %gridtask_wilderness_agility_lap = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_wilderness_agility_lap_id, "Complete a lap of the wilderness agility course");
+    }
 }

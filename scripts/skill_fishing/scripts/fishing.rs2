@@ -54,6 +54,12 @@ if ($fish2 ! null) { // if fish2 isnt null and roll for 2nd fish passes
         inv_add(inv, $fish2, 1);
         stat_advance(fishing, struct_param($struct2, productexp));
         mes(struct_param($struct2, productmessage));
+        if ($fish2 = "raw_anchovies") {
+            if (%gridtask_catch_anchovies = 1) {
+                ~gridmaster_set_tile_unlockable(^gridtask_catch_anchovies_id, "Catch some raw anchovies");
+            }
+        }
+
         return;
     }
 }
@@ -68,6 +74,11 @@ if ($fish1 ! null) { // else if fish1 isnt null and roll for 1st fish passes
         inv_add(inv, $fish1, 1);
         stat_advance(fishing, struct_param($struct1, productexp));
         mes(struct_param($struct1, productmessage));
+        if ($fish1 = "raw_shark") {
+            if (%gridtask_catch_shark = 1) {
+                ~gridmaster_set_tile_unlockable(^gridtask_catch_shark_id, "Catch a raw shark");
+            }
+        }
         return;
     }
 }

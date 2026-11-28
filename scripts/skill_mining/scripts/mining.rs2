@@ -139,6 +139,17 @@ if (random($chance) = ^true) {
     inv_add(inv, $output, 1);
     stat_advance(mining, db_getfield($data, mining_table:rock_exp, 0));
     mes("You manage to mine some <db_getfield($data, mining_table:ore_name, 0)>.");
+    if ($output = "iron_ore") {
+        if (%gridtask_mine_iron_ore = 1) {
+            %gridtask_mine_iron_ore = 2;
+            ~gridmaster_set_tile_unlockable(^gridtask_mine_iron_ore_id, "Mine some iron ore");
+        }
+    } else if ($output = "runite_ore") {
+        if (%gridtask_mine_runite_ore = 1) {
+            %gridtask_mine_runite_ore = 2;
+            ~gridmaster_set_tile_unlockable(^gridtask_mine_runite_ore_id, "Mine some runite ore");
+        }
+    }
     return;
 }
 p_oploc(3);
@@ -176,6 +187,17 @@ if (random($chance) = ^true) {
     inv_add(inv, db_getfield($data, mining_table:rock_output, 0), 1);
     stat_advance(mining, db_getfield($data, mining_table:rock_exp, 0));
     mes("You manage to mine some <db_getfield($data, mining_table:ore_name, 0)>.");
+    if (db_getfield($data, mining_table:rock_output, 0) = "iron_ore") {
+        if (%gridtask_mine_iron_ore = 1) {
+            %gridtask_mine_iron_ore = 2;
+            ~gridmaster_set_tile_unlockable(^gridtask_mine_iron_ore_id, "Mine some iron ore");
+        }
+    } else if (db_getfield($data, mining_table:rock_output, 0) = "runite_ore") {
+        if (%gridtask_mine_runite_ore = 1) {
+            %gridtask_mine_runite_ore = 2;
+            ~gridmaster_set_tile_unlockable(^gridtask_mine_runite_ore_id, "Mine some runite ore");
+        }
+    }
     return;
 }
 p_oploc(3);
@@ -228,6 +250,10 @@ if (stat_random(mining, $low, $high) = true) {
     db_find(gem_cutting_table:uncut_gem, $gem);
     $data = db_findnext;
     mes("You just mined <~add_article(oc_name(db_getfield($data, gem_cutting_table:cut_gem, 0)))>!");
+    if (%gridtask_mine_gemstone = 1) {
+        %gridtask_mine_gemstone = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_mine_gemstone_id, "Mine a gemstone rock");
+    }
     return;
 }
 p_oploc(3);

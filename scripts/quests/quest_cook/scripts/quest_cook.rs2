@@ -89,6 +89,10 @@ queue(cooks_quest_complete, 0, 0);
 stat_advance(cooking, 3000);
 session_log(^log_adventure, "Quest complete: Cook's Assistant");
 ~send_quest_complete(questlist:cook, cake, 250, ^cook_questpoints, "You have completed the Cooks' Quest!");
+if (%gridtask_quest_cooks_assistant = 1) {
+    %gridtask_quest_cooks_assistant = 2;
+    ~gridmaster_set_tile_unlockable(^gridtask_quest_cooks_assistant_id, "Complete Cook's Assistant");
+}
 
 [oplocu,cooksquestrange]
 if (%cookquest < ^cook_complete) {

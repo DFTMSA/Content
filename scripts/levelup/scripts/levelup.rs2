@@ -56,7 +56,40 @@ if_settext(db_getfield($unlock_row, levelup:title, 0), "@dbl@<$message>");
 if_settext(db_getfield($unlock_row, levelup:body, 0), "<db_getfield($unlock_row, levelup:level_prefix, 0)> <tostring($level)>.");
 if_openchat(db_getfield($unlock_row, levelup:interface, 0));
 p_pausebutton;
+~check_total_level();
 if ($has_unlocks = false) {
     return;
 }
 jump(~levelup_unlocks($stat));
+
+
+
+[proc,check_total_level]
+def_int $total_level = 0;
+def_int $i = 1;
+def_stat $stat_iter;
+
+def_stat $stat;
+while ($i < 20) {
+    $stat_iter = enum(int, stat, stats, $i);
+    $total_level = add($total_level, stat_base($stat_iter));
+    $i = add($i, 1);
+}
+if (%gridtask_reach_500_total = 1) {
+    if ($total_level >= 500) {
+        %gridtask_reach_500_total = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_reach_500_total_id, "Reach total level 500");
+    }
+}
+if (%gridtask_reach_1000_total = 1) {
+    if ($total_level >= 1000) {
+        %gridtask_reach_1000_total = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_reach_1000_total_id, "Reach total level 1000");
+    }
+}
+if (%gridtask_reach_1500_total = 1) {
+    if ($total_level >= 1500) {
+        %gridtask_reach_1500_total = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_reach_1500_total_id, "Reach total level 1500");
+    }
+}

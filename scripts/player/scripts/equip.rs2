@@ -50,6 +50,45 @@ if (p_finduid(uid) = true) {
         mes("You equip the staff of Iban.");
     }
 
+
+    if($obj = rune_platebody) {
+        if (%gridtask_equip_rune_platebody = 1) {
+            %gridtask_equip_rune_platebody = 2;
+            ~gridmaster_set_tile_unlockable(^gridtask_equip_rune_platebody_id, "Equip a rune platebody");
+        }
+    }
+    if($obj = dragon_battleaxe) {
+        if (%gridtask_equip_dragon_battleaxe = 1) {
+            %gridtask_equip_dragon_battleaxe = 2;
+            ~gridmaster_set_tile_unlockable(^gridtask_equip_dragon_battleaxe_id, "Equip a dragon battleaxe");
+        }
+    }
+    if($obj = dragon_sq_shield) {
+        if (%gridtask_equip_dragon_sq_shield = 1) {
+            %gridtask_equip_dragon_sq_shield = 2;
+            ~gridmaster_set_tile_unlockable(^gridtask_equip_dragon_sq_shield_id, "Equip a dragon square shield");
+        }
+    }
+    if($obj = amulet_of_glory | $obj = amulet_of_glory_1 | $obj = amulet_of_glory_2 | $obj = amulet_of_glory_3 | $obj = amulet_of_glory_4) {
+        if (%gridtask_equip_amulet_of_glory = 1) {
+            %gridtask_equip_amulet_of_glory = 2;
+            ~gridmaster_set_tile_unlockable(^gridtask_equip_amulet_of_glory_id, "Equip an amulet of glory");
+        }
+    }
+    if($obj = blessedstar) {
+        if (%gridtask_equip_holy_symbol = 1) {
+            %gridtask_equip_holy_symbol = 2;
+            ~gridmaster_set_tile_unlockable(^gridtask_equip_holy_symbol_id, "Equip a holy symbol");
+        }
+    }
+
+    if($obj = rune_platebody_zamorak | $obj = rune_platebody_saradomin | $obj = rune_platebody_guthix | $obj = rune_platelegs_zamorak | $obj = rune_platelegs_saradomin | $obj = rune_platelegs_guthix | $obj = rune_full_helm_zamorak | $obj = rune_full_helm_saradomin | $obj = rune_full_helm_guthix | $obj = rune_kiteshield_zamorak | $obj = rune_kiteshield_saradomin | $obj = rune_kiteshield_guthix) {
+        if (%gridtask_equip_god_rune_armour = 1) {
+            %gridtask_equip_god_rune_armour = 2;
+            ~gridmaster_set_tile_unlockable(^gridtask_equip_god_rune_armour_id, "Equip a piece of god rune armour");
+        }
+    }
+
     ~update_all($previous);
 }
 

@@ -213,6 +213,10 @@ if (last_useitem = twpart4) {
     mes("You add the furnace.");
     loc_change(dwarf_multicannon1, ^cannon_decay_length);
     %dropcannon = ^cannon_stage_full;
+    if (%gridtask_place_dwarf_cannon = 1) {
+        %gridtask_place_dwarf_cannon = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_place_dwarf_cannon_id, "Place a dwarf multi-cannon");
+    }
     @cannon_ready_start;
 }
 if (oc_category(last_useitem) = cannon_parts) { 

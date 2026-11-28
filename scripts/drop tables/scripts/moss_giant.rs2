@@ -3,6 +3,13 @@ gosub(npc_death);
 if (npc_findhero = ^false) {
     return;
 }
+if (p_finduid(uid) = true) {
+    if (%gridtask_defeat_moss_giant = 1) {
+        %gridtask_defeat_moss_giant = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_defeat_moss_giant_id, "Defeat a moss giant");
+    }
+}
+
 
 // Default drop from config.
 obj_add(npc_coord, npc_param(death_drop), 1, ^lootdrop_duration);

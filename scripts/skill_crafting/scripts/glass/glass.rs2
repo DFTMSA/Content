@@ -89,3 +89,9 @@ anim(human_glassblowing,0);
 mes("You make <$name>.");
 // give xp
 stat_advance(crafting, struct_param($struct, productexp));
+if ($glass_item = "stafforb") {
+    if (%gridtask_craft_orb = 1) {
+        %gridtask_craft_orb = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_craft_orb_id, "Craft an unpowered orb");
+    }
+}

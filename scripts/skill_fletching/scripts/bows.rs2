@@ -40,3 +40,12 @@ mes("You add a string to the bow.");
 
 stat_advance(fletching, db_getfield($data, fletching_table:experience, 0));
 inv_add(inv, db_getfield($data, fletching_table:product, 0));
+def_namedobj $strung_bow;
+def_int $num_bow;
+$strung_bow, $num_bow = db_getfield($data, fletching_table:product, 0);
+if ($strung_bow = "magic_longbow") {
+    if (%gridtask_fletch_magic_longbow = 1) {
+        %gridtask_fletch_magic_longbow = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_fletch_magic_longbow_id, "Fletch a magic longbow");
+    }
+}

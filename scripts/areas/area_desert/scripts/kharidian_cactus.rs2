@@ -39,6 +39,11 @@ if (stat_random(woodcutting, 30, 253) = true) {
     if (inv_total(inv, water_skin0) > 0 | inv_total(inv, water_skin1) > 0 | inv_total(inv, water_skin2) > 0 | inv_total(inv, water_skin3) > 0) {
         mes("You top up your skin with water from the cactus.");
 
+        if (%gridtask_fill_waterskin = 1) {
+            %gridtask_fill_waterskin = 2;
+            ~gridmaster_set_tile_unlockable(^gridtask_fill_waterskin_id, "Fill a waterskin in the desert");
+        }
+
         def_int $count;
         while ($count < inv_size(inv)) {
 

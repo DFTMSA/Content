@@ -4,6 +4,13 @@ if (npc_findhero = ^false) {
     return;
 }
 
+if (p_finduid(uid) = true) {
+    if (%gridtask_defeat_red_dragon = 1) {
+        %gridtask_defeat_red_dragon = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_defeat_red_dragon_id, "Defeat a red dragon");
+    }
+}
+
 // Default drop from config.
 obj_add(npc_coord, npc_param(death_drop), 1, ^lootdrop_duration);
 obj_add(npc_coord, dragonhide_red, 1, ^lootdrop_duration);

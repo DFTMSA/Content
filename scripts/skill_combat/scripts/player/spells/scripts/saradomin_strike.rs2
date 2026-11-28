@@ -13,6 +13,13 @@ if (%saramage < ^mage_arena_spell_finished & ~inzone_coord_pair_table(mage_arena
     return;
 }
 ~pvm_spell_cast($spell_data);
+if (~inzone_coord_pair_table(mage_arena, coord) = false) {
+    if (%gridtask_cast_god_spell = 1) {
+        %gridtask_cast_god_spell = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_cast_god_spell_id, "Cast a god spell outside of the mage arena");
+    }
+}
+
 
 if (~player_npc_hit_roll(^magic_style) = true) {
     def_int $maxhit = ~magic_spell_maxhit($spell_data);

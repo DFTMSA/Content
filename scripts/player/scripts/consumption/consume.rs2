@@ -9,6 +9,13 @@
 [opheld1,_category_131] @player_consume_item(consume_effect_stat, 2, 3);
 [opheld1,pineapple]
 mes("You cant eat it whole; maybe you should cut it up.");
+
+[opheld1,wizards_mind_bomb]
+if (%gridtask_drink_wizards_mind_bomb = 1) {
+    %gridtask_drink_wizards_mind_bomb = 2;
+    ~gridmaster_set_tile_unlockable(^gridtask_drink_wizards_mind_bomb_id, "Drink a wizard's mind bomb");
+    @player_consume_item(consume_effect_stat, 2, 3);
+}
 [opheld1,_alcoholic_drinks] @player_consume_item(consume_effect_stat, 2, 3);
 
 // Kebabs

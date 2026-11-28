@@ -1,0 +1,252 @@
+[proc,init_gridmaster]
+%gridmaster_tile0_unlockable = 0;
+%gridmaster_tile0_unlocked = 0;
+%gridmaster_tile1_unlockable = 0;
+%gridmaster_tile1_unlocked = 0;
+%gridmaster_tile2_unlockable = 0;
+%gridmaster_tile2_unlocked = 0;
+%gridmaster_tile3_unlockable = 0;
+%gridmaster_tile3_unlocked = 0;
+%gridmaster_tile4_unlockable = 0;
+%gridmaster_tile4_unlocked = 0;
+%gridmaster_tile5_unlockable = 0;
+%gridmaster_tile5_unlocked = 0;
+%gridmaster_tile6_unlockable = 0;
+%gridmaster_tile6_unlocked = 0;
+%gridmaster_tile7_unlockable = 0;
+%gridmaster_tile7_unlocked = 0;
+%gridmaster_tile8_unlockable = 0;
+%gridmaster_tile8_unlocked = 0;
+%gridmaster_tile9_unlockable = 0;
+%gridmaster_tile9_unlocked = 0;
+%gridmaster_tile10_unlockable = 0;
+%gridmaster_tile10_unlocked = 0;
+%gridmaster_tile11_unlockable = 0;
+%gridmaster_tile11_unlocked = 0;
+%gridmaster_tile12_unlockable = 0;
+%gridmaster_tile12_unlocked = 0;
+%gridmaster_tile13_unlockable = 0;
+%gridmaster_tile13_unlocked = 0;
+%gridmaster_tile14_unlockable = 0;
+%gridmaster_tile14_unlocked = 0;
+%gridmaster_tile15_unlockable = 0;
+%gridmaster_tile15_unlocked = 0;
+%gridmaster_tile16_unlockable = 0;
+%gridmaster_tile16_unlocked = 0;
+%gridmaster_tile17_unlockable = 0;
+%gridmaster_tile17_unlocked = 0;
+%gridmaster_tile18_unlockable = 0;
+%gridmaster_tile18_unlocked = 0;
+%gridmaster_tile19_unlockable = 0;
+%gridmaster_tile19_unlocked = 0;
+%gridmaster_tile20_unlockable = 0;
+%gridmaster_tile20_unlocked = 0;
+%gridmaster_tile21_unlockable = 0;
+%gridmaster_tile21_unlocked = 0;
+%gridmaster_tile22_unlockable = 0;
+%gridmaster_tile22_unlocked = 0;
+%gridmaster_tile23_unlockable = 0;
+%gridmaster_tile23_unlocked = 0;
+%gridmaster_tile24_unlockable = 0;
+%gridmaster_tile24_unlocked = 0;
+%gridmaster_tile25_unlockable = 0;
+%gridmaster_tile25_unlocked = 0;
+%gridmaster_tile26_unlockable = 0;
+%gridmaster_tile26_unlocked = 0;
+%gridmaster_tile27_unlockable = 0;
+%gridmaster_tile27_unlocked = 0;
+%gridmaster_tile28_unlockable = 0;
+%gridmaster_tile28_unlocked = 0;
+%gridmaster_tile29_unlockable = 0;
+%gridmaster_tile29_unlocked = 0;
+%gridmaster_tile30_unlockable = 0;
+%gridmaster_tile30_unlocked = 0;
+%gridmaster_tile31_unlockable = 0;
+%gridmaster_tile31_unlocked = 0;
+%gridmaster_tile32_unlockable = 0;
+%gridmaster_tile32_unlocked = 0;
+%gridmaster_tile33_unlockable = 0;
+%gridmaster_tile33_unlocked = 0;
+%gridmaster_tile34_unlockable = 0;
+%gridmaster_tile34_unlocked = 0;
+%gridmaster_tile35_unlockable = 0;
+%gridmaster_tile35_unlocked = 0;
+%gridmaster_tile36_unlockable = 0;
+%gridmaster_tile36_unlocked = 0;
+%gridmaster_tile37_unlockable = 0;
+%gridmaster_tile37_unlocked = 0;
+%gridmaster_tile38_unlockable = 0;
+%gridmaster_tile38_unlocked = 0;
+%gridmaster_tile39_unlockable = 0;
+%gridmaster_tile39_unlocked = 0;
+%gridmaster_tile40_unlockable = 0;
+%gridmaster_tile40_unlocked = 0;
+%gridmaster_tile41_unlockable = 0;
+%gridmaster_tile41_unlocked = 0;
+%gridmaster_tile42_unlockable = 0;
+%gridmaster_tile42_unlocked = 0;
+%gridmaster_tile43_unlockable = 0;
+%gridmaster_tile43_unlocked = 0;
+%gridmaster_tile44_unlockable = 0;
+%gridmaster_tile44_unlocked = 0;
+%gridmaster_tile45_unlockable = 0;
+%gridmaster_tile45_unlocked = 0;
+%gridmaster_tile46_unlockable = 0;
+%gridmaster_tile46_unlocked = 0;
+%gridmaster_tile47_unlockable = 0;
+%gridmaster_tile47_unlocked = 0;
+%gridmaster_tile48_unlockable = 0;
+%gridmaster_tile48_unlocked = 0;
+
+%gridtask_reach_500_total = 1;
+%gridtask_reach_1000_total = 1;
+%gridtask_reach_1500_total = 1;
+%gridtask_mine_iron_ore = 1;
+%gridtask_mine_runite_ore = 1;
+%gridtask_mine_gemstone = 1;
+%gridtask_catch_anchovies = 1;
+%gridtask_catch_shark = 1;
+%gridtask_cook_pineapple_pizza = 1;
+%gridtask_cook_manta_ray = 1;
+%gridtask_chop_oak_logs = 1;
+%gridtask_craft_orb = 1;
+%gridtask_craft_naturerune = 1;
+%gridtask_smelt_mithrilbar = 1;
+%gridtask_fletch_adamant_dart = 1;
+%gridtask_fletch_magic_longbow = 1;
+%gridtask_barbarian_agility_lap = 1;
+%gridtask_wilderness_agility_lap = 1;
+%gridtask_create_attack_potion = 1;
+%gridtask_create_ranging_potion = 1;
+%gridtask_steal_naturerune_chest = 1;
+%gridtask_pickpocket_hero = 1;
+%gridtask_cast_god_spell = 1;
+%gridtask_cast_iban_blast = 1;
+%gridtask_quest_cooks_assistant = 1;
+%gridtask_defeat_moss_giant = 1;
+%gridtask_defeat_fire_giant = 1;
+%gridtask_defeat_lesser_demon = 1;
+%gridtask_defeat_hellhound = 1;
+%gridtask_defeat_red_dragon = 1;
+%gridtask_defeat_kbd = 1;
+%gridtask_equip_holy_symbol = 1;
+%gridtask_equip_amulet_of_glory = 1;
+%gridtask_equip_dragon_sq_shield = 1;
+%gridtask_equip_dragon_battleaxe = 1;
+%gridtask_equip_rune_platebody = 1;
+%gridtask_equip_god_rune_armour = 1;
+%gridtask_use_coal_truck = 1;
+%gridtask_drink_wizards_mind_bomb = 1;
+%gridtask_dance_with_megan = 1;
+%gridtask_fill_waterskin = 1;
+%gridtask_gnomeball = 1;
+%gridtask_open_muddy_chest = 1;
+%gridtask_open_sinister_chest = 1;
+%gridtask_enter_zanaris = 1;
+%gridtask_place_dwarf_cannon = 1;
+%gridtask_win_target_practice = 1;
+%gridtask_upgrade_mystic_staff = 1;
+%gridtask_complete_medium_clue = 1;
+
+[proc,gridmaster_set_tile_unlockable](int $tile_id, string $message)
+switch_int($tile_id) {
+    case 0 :
+        if (%gridmaster_tile0_unlockable = 0) %gridmaster_tile0_unlockable = 1;
+    case 1 :
+        if (%gridmaster_tile1_unlockable = 0) %gridmaster_tile1_unlockable = 1;
+    case 2 :
+        if (%gridmaster_tile2_unlockable = 0) %gridmaster_tile2_unlockable = 1;
+    case 3 :
+        if (%gridmaster_tile3_unlockable = 0) %gridmaster_tile3_unlockable = 1;
+    case 4 :
+        if (%gridmaster_tile4_unlockable = 0) %gridmaster_tile4_unlockable = 1;
+    case 5 :
+        if (%gridmaster_tile5_unlockable = 0) %gridmaster_tile5_unlockable = 1;
+    case 6 :
+        if (%gridmaster_tile6_unlockable = 0) %gridmaster_tile6_unlockable = 1;
+    case 7 :
+        if (%gridmaster_tile7_unlockable = 0) %gridmaster_tile7_unlockable = 1;
+    case 8 :
+        if (%gridmaster_tile8_unlockable = 0) %gridmaster_tile8_unlockable = 1;
+    case 9 :
+        if (%gridmaster_tile9_unlockable = 0) %gridmaster_tile9_unlockable = 1;
+    case 10 :
+        if (%gridmaster_tile10_unlockable = 0) %gridmaster_tile10_unlockable = 1;
+    case 11 :
+        if (%gridmaster_tile11_unlockable = 0) %gridmaster_tile11_unlockable = 1;
+    case 12 :
+        if (%gridmaster_tile12_unlockable = 0) %gridmaster_tile12_unlockable = 1;
+    case 13 :
+        if (%gridmaster_tile13_unlockable = 0) %gridmaster_tile13_unlockable = 1;
+    case 14 :
+        if (%gridmaster_tile14_unlockable = 0) %gridmaster_tile14_unlockable = 1;
+    case 15 :
+        if (%gridmaster_tile15_unlockable = 0) %gridmaster_tile15_unlockable = 1;
+    case 16 :
+        if (%gridmaster_tile16_unlockable = 0) %gridmaster_tile16_unlockable = 1;
+    case 17 :
+        if (%gridmaster_tile17_unlockable = 0) %gridmaster_tile17_unlockable = 1;
+    case 18 :
+        if (%gridmaster_tile18_unlockable = 0) %gridmaster_tile18_unlockable = 1;
+    case 19 :
+        if (%gridmaster_tile19_unlockable = 0) %gridmaster_tile19_unlockable = 1;
+    case 20 :
+        if (%gridmaster_tile20_unlockable = 0) %gridmaster_tile20_unlockable = 1;
+    case 21 :
+        if (%gridmaster_tile21_unlockable = 0) %gridmaster_tile21_unlockable = 1;
+    case 22 :
+        if (%gridmaster_tile22_unlockable = 0) %gridmaster_tile22_unlockable = 1;
+    case 23 :
+        if (%gridmaster_tile23_unlockable = 0) %gridmaster_tile23_unlockable = 1;
+    case 24 :
+        if (%gridmaster_tile24_unlockable = 0) %gridmaster_tile24_unlockable = 1;
+    case 25 :
+        if (%gridmaster_tile25_unlockable = 0) %gridmaster_tile25_unlockable = 1;
+    case 26 :
+        if (%gridmaster_tile26_unlockable = 0) %gridmaster_tile26_unlockable = 1;
+    case 27 :
+        if (%gridmaster_tile27_unlockable = 0) %gridmaster_tile27_unlockable = 1;
+    case 28 :
+        if (%gridmaster_tile28_unlockable = 0) %gridmaster_tile28_unlockable = 1;
+    case 29 :
+        if (%gridmaster_tile29_unlockable = 0) %gridmaster_tile29_unlockable = 1;
+    case 30 :
+        if (%gridmaster_tile30_unlockable = 0) %gridmaster_tile30_unlockable = 1;
+    case 31 :
+        if (%gridmaster_tile31_unlockable = 0) %gridmaster_tile31_unlockable = 1;
+    case 32 :
+        if (%gridmaster_tile32_unlockable = 0) %gridmaster_tile32_unlockable = 1;
+    case 33 :
+        if (%gridmaster_tile33_unlockable = 0) %gridmaster_tile33_unlockable = 1;
+    case 34 :
+        if (%gridmaster_tile34_unlockable = 0) %gridmaster_tile34_unlockable = 1;
+    case 35 :
+        if (%gridmaster_tile35_unlockable = 0) %gridmaster_tile35_unlockable = 1;
+    case 36 :
+        if (%gridmaster_tile36_unlockable = 0) %gridmaster_tile36_unlockable = 1;
+    case 37 :
+        if (%gridmaster_tile37_unlockable = 0) %gridmaster_tile37_unlockable = 1;
+    case 38 :
+        if (%gridmaster_tile38_unlockable = 0) %gridmaster_tile38_unlockable = 1;
+    case 39 :
+        if (%gridmaster_tile39_unlockable = 0) %gridmaster_tile39_unlockable = 1;
+    case 40 :
+        if (%gridmaster_tile40_unlockable = 0) %gridmaster_tile40_unlockable = 1;
+    case 41 :
+        if (%gridmaster_tile41_unlockable = 0) %gridmaster_tile41_unlockable = 1;
+    case 42 :
+        if (%gridmaster_tile42_unlockable = 0) %gridmaster_tile42_unlockable = 1;
+    case 43 :
+        if (%gridmaster_tile43_unlockable = 0) %gridmaster_tile43_unlockable = 1;
+    case 44 :
+        if (%gridmaster_tile44_unlockable = 0) %gridmaster_tile44_unlockable = 1;
+    case 45 :
+        if (%gridmaster_tile45_unlockable = 0) %gridmaster_tile45_unlockable = 1;
+    case 46 :
+        if (%gridmaster_tile46_unlockable = 0) %gridmaster_tile46_unlockable = 1;
+    case 47 :
+        if (%gridmaster_tile47_unlockable = 0) %gridmaster_tile47_unlockable = 1;
+    case 48 :
+        if (%gridmaster_tile48_unlockable = 0) %gridmaster_tile48_unlockable = 1;
+}
+mes("You completed a gridmaster task: <$message>.");

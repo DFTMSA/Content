@@ -136,6 +136,12 @@ if ($passes_roll = true) {
         mes($succesmessage);
     }
     stat_advance(cooking, $experience);
+    if ($cooked_item = "mantaray") {
+        if (%gridtask_cook_manta_ray = 1) {
+            %gridtask_cook_manta_ray = 2;
+            ~gridmaster_set_tile_unlockable(^gridtask_cook_manta_ray_id, "Cook a manta ray");
+        }
+    }
     // these dont give additional items
     if ($cooked_item = half_baked_batta | $cooked_item = half_baked_bowl | $cooked_item = half_baked_crunchy) {
         return;

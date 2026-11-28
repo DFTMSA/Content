@@ -5,6 +5,14 @@ gosub(npc_death);
 if (npc_findhero = ^false) {
     return;
 }
+if (p_finduid(uid) = true) {
+    if (%gridtask_defeat_kbd = 1) {
+        %gridtask_defeat_kbd = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_defeat_kbd_id, "Defeat the king black dragon");
+    }
+}
+
+
 // Default drop
 obj_add(npc_coord, dragon_bones, 1, ^lootdrop_duration);
 obj_add(npc_coord, dragonhide_black, 1, ^lootdrop_duration);

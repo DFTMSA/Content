@@ -140,40 +140,40 @@ queue(tutorial_designed_character, 0, 0);
 allowdesign(false);
 @tutorial_complete;
 
-[tutorial,_]
-if (%tutorial = 2) {
-    %tutorial = 3;
-    ~tutorial_step_player_controls_left_click;
-} else if (%tutorial = ^newbie_survival_instructor_open_inventory) {
-    inv_add(inv, bronze_axe, 1);
-    inv_add(inv, tinderbox, 1);
-    %tutorial = ^newbie_survival_instructor_cut_tree;
-} else if (%tutorial = ^newbie_survival_instructor_open_skill_menu) {
-    %tutorial = ^newbie_survival_instructor_opened_skill_menu;
-} else if (%tutorial = ^newbie_cook_instructor_baked_bread) {
-    %tutorial = ^newbie_cook_instructor_opened_music_tab;
-} else if (%tutorial = ^newbie_cook_instructor_completed) {
-    %tutorial = ^tutorial_open_player_controls;
-} else if(%tutorial = ^newbie_quest_instructor_open_menu) {
-    %tutorial = ^newbie_quest_instructor_opened_menu;
-} else if (%tutorial = ^newbie_combat_instructor_wielding_weapons) {
-    %tutorial = ^newbie_combat_instructor_worn_inventory;
-} else if (%tutorial = ^newbie_combat_instructor_open_combat_interface) {
-    %tutorial = ^newbie_combat_instructor_opened_combat_interface;
-} else if (%tutorial = ^brother_noob_open_prayer_tab) {
-    %tutorial = ^brother_noob_opened_prayer_tab;
-} else if (%tutorial = ^brother_noob_after_prayer_tab) {
-    %tutorial = ^brother_noob_open_friends_tab;
-} else if (%tutorial = ^brother_noob_open_friends_tab) {
-    %tutorial = ^brother_noob_after_friends_tab;
-} else if (%tutorial = ^tutorial_open_magic_tab) {
-    %tutorial = ^tutorial_opened_magic_tab;
-    if (npc_find(0_49_48_5_17, newbie_magic_instructor, 10, 0) = true) {
-        hint_npc;
-        @newbie_magic_instructor_opened_tab;
-    }
-}
-~set_tutorial_progress;
+// [tutorial,_]
+// if (%tutorial = 2) {
+//     %tutorial = 3;
+//     ~tutorial_step_player_controls_left_click;
+// } else if (%tutorial = ^newbie_survival_instructor_open_inventory) {
+//     inv_add(inv, bronze_axe, 1);
+//     inv_add(inv, tinderbox, 1);
+//     %tutorial = ^newbie_survival_instructor_cut_tree;
+// } else if (%tutorial = ^newbie_survival_instructor_open_skill_menu) {
+//     %tutorial = ^newbie_survival_instructor_opened_skill_menu;
+// } else if (%tutorial = ^newbie_cook_instructor_baked_bread) {
+//     %tutorial = ^newbie_cook_instructor_opened_music_tab;
+// } else if (%tutorial = ^newbie_cook_instructor_completed) {
+//     %tutorial = ^tutorial_open_player_controls;
+// } else if(%tutorial = ^newbie_quest_instructor_open_menu) {
+//     %tutorial = ^newbie_quest_instructor_opened_menu;
+// } else if (%tutorial = ^newbie_combat_instructor_wielding_weapons) {
+//     %tutorial = ^newbie_combat_instructor_worn_inventory;
+// } else if (%tutorial = ^newbie_combat_instructor_open_combat_interface) {
+//     %tutorial = ^newbie_combat_instructor_opened_combat_interface;
+// } else if (%tutorial = ^brother_noob_open_prayer_tab) {
+//     %tutorial = ^brother_noob_opened_prayer_tab;
+// } else if (%tutorial = ^brother_noob_after_prayer_tab) {
+//     %tutorial = ^brother_noob_open_friends_tab;
+// } else if (%tutorial = ^brother_noob_open_friends_tab) {
+//     %tutorial = ^brother_noob_after_friends_tab;
+// } else if (%tutorial = ^tutorial_open_magic_tab) {
+//     %tutorial = ^tutorial_opened_magic_tab;
+//     if (npc_find(0_49_48_5_17, newbie_magic_instructor, 10, 0) = true) {
+//         hint_npc;
+//         @newbie_magic_instructor_opened_tab;
+//     }
+// }
+// ~set_tutorial_progress;
 
 [proc,set_tutorial_progress]
 switch_int(%tutorial) {
@@ -307,5 +307,5 @@ inv_clear(bank);
 
 ~initalltabs;
 ~update_all(inv_getobj(worn, ^wearpos_rhand));
-
+~init_gridmaster;
 session_log(^log_adventure, "Completed tutorial island");

@@ -12,6 +12,10 @@ if (%iban_staff_charges < 1) {
     return;
 }
 ~pvm_spell_cast($spell_data);
+if (%gridtask_cast_iban_blast = 1) {
+    %gridtask_cast_iban_blast = 2;
+    ~gridmaster_set_tile_unlockable(^gridtask_cast_iban_blast_id, "Cast Iban's blast");
+}
 
 if (~player_npc_hit_roll(^magic_style) = true) {
     ~pvm_spell_success($spell_data, ~magic_spell_maxhit($spell_data), 64);

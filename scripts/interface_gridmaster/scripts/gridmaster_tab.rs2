@@ -1,4 +1,397 @@
-[if_button,gridmaster_tab:com_0]
+[tutorial,_]
 if_close;
 if_openmain(gridmaster);
 
+[if_button,gridmaster:com_97]
+if (%gridmaster_tile0_unlockable = 1) {
+    if (%gridmaster_tile0_unlocked = 0) {
+        %gridmaster_tile0_unlocked = 1;
+        %gridmaster_tile0_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_98]
+if (%gridmaster_tile1_unlockable = 1) {
+    if (%gridmaster_tile1_unlocked = 0) {
+        %gridmaster_tile1_unlocked = 1;
+        %gridmaster_tile1_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_99]
+if (%gridmaster_tile2_unlockable = 1) {
+    if (%gridmaster_tile2_unlocked = 0) {
+        %gridmaster_tile2_unlocked = 1;
+        %gridmaster_tile2_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_100]
+if (%gridmaster_tile3_unlockable = 1) {
+    if (%gridmaster_tile3_unlocked = 0) {
+        %gridmaster_tile3_unlocked = 1;
+        %gridmaster_tile3_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_101]
+if (%gridmaster_tile4_unlockable = 1) {
+    if (%gridmaster_tile4_unlocked = 0) {
+        %gridmaster_tile4_unlocked = 1;
+        %gridmaster_tile4_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_102]
+if (%gridmaster_tile5_unlockable = 1) {
+    if (%gridmaster_tile5_unlocked = 0) {
+        %gridmaster_tile5_unlocked = 1;
+        %gridmaster_tile5_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_103]
+if (%gridmaster_tile6_unlockable = 1) {
+    if (%gridmaster_tile6_unlocked = 0) {
+        %gridmaster_tile6_unlocked = 1;
+        %gridmaster_tile6_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_104]
+if (%gridmaster_tile7_unlockable = 1) {
+    if (%gridmaster_tile7_unlocked = 0) {
+        %gridmaster_tile7_unlocked = 1;
+        %gridmaster_tile7_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_105]
+if (%gridmaster_tile8_unlockable = 1) {
+    if (%gridmaster_tile8_unlocked = 0) {
+        %gridmaster_tile8_unlocked = 1;
+        %gridmaster_tile8_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_106]
+if (%gridmaster_tile9_unlockable = 1) {
+    if (%gridmaster_tile9_unlocked = 0) {
+        %gridmaster_tile9_unlocked = 1;
+        %gridmaster_tile9_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_107]
+if (%gridmaster_tile10_unlockable = 1) {
+    if (%gridmaster_tile10_unlocked = 0) {
+        %gridmaster_tile10_unlocked = 1;
+        %gridmaster_tile10_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_108]
+if (%gridmaster_tile11_unlockable = 1) {
+    if (%gridmaster_tile11_unlocked = 0) {
+        %gridmaster_tile11_unlocked = 1;
+        %gridmaster_tile11_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_109]
+if (%gridmaster_tile12_unlockable = 1) {
+    if (%gridmaster_tile12_unlocked = 0) {
+        %gridmaster_tile12_unlocked = 1;
+        %gridmaster_tile12_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_110]
+if (%gridmaster_tile13_unlockable = 1) {
+    if (%gridmaster_tile13_unlocked = 0) {
+        %gridmaster_tile13_unlocked = 1;
+        %gridmaster_tile13_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_111]
+if (%gridmaster_tile14_unlockable = 1) {
+    if (%gridmaster_tile14_unlocked = 0) {
+        %gridmaster_tile14_unlocked = 1;
+        %gridmaster_tile14_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_112]
+if (%gridmaster_tile15_unlockable = 1) {
+    if (%gridmaster_tile15_unlocked = 0) {
+        %gridmaster_tile15_unlocked = 1;
+        %gridmaster_tile15_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_113]
+if (%gridmaster_tile16_unlockable = 1) {
+    if (%gridmaster_tile16_unlocked = 0) {
+        %gridmaster_tile16_unlocked = 1;
+        %gridmaster_tile16_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_114]
+if (%gridmaster_tile17_unlockable = 1) {
+    if (%gridmaster_tile17_unlocked = 0) {
+        %gridmaster_tile17_unlocked = 1;
+        %gridmaster_tile17_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_115]
+if (%gridmaster_tile18_unlockable = 1) {
+    if (%gridmaster_tile18_unlocked = 0) {
+        %gridmaster_tile18_unlocked = 1;
+        %gridmaster_tile18_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_116]
+if (%gridmaster_tile19_unlockable = 1) {
+    if (%gridmaster_tile19_unlocked = 0) {
+        %gridmaster_tile19_unlocked = 1;
+        %gridmaster_tile19_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_117]
+if (%gridmaster_tile20_unlockable = 1) {
+    if (%gridmaster_tile20_unlocked = 0) {
+        %gridmaster_tile20_unlocked = 1;
+        %gridmaster_tile20_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_118]
+if (%gridmaster_tile21_unlockable = 1) {
+    if (%gridmaster_tile21_unlocked = 0) {
+        %gridmaster_tile21_unlocked = 1;
+        %gridmaster_tile21_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_119]
+if (%gridmaster_tile22_unlockable = 1) {
+    if (%gridmaster_tile22_unlocked = 0) {
+        %gridmaster_tile22_unlocked = 1;
+        %gridmaster_tile22_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_120]
+if (%gridmaster_tile23_unlockable = 1) {
+    if (%gridmaster_tile23_unlocked = 0) {
+        %gridmaster_tile23_unlocked = 1;
+        %gridmaster_tile23_unlockable = 0;
+    }
+} else {
+    mes("You have not unlocked this tile yet.");
+}
+
+[if_button,gridmaster:com_121]
+if (%gridmaster_tile24_unlockable = 1) {
+    if (%gridmaster_tile24_unlocked = 0) {
+        %gridmaster_tile24_unlocked = 1;
+        %gridmaster_tile24_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_122]
+if (%gridmaster_tile25_unlockable = 1) {
+    if (%gridmaster_tile25_unlocked = 0) {
+        %gridmaster_tile25_unlocked = 1;
+        %gridmaster_tile25_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_123]
+if (%gridmaster_tile26_unlockable = 1) {
+    if (%gridmaster_tile26_unlocked = 0) {
+        %gridmaster_tile26_unlocked = 1;
+        %gridmaster_tile26_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_124]
+if (%gridmaster_tile27_unlockable = 1) {
+    if (%gridmaster_tile27_unlocked = 0) {
+        %gridmaster_tile27_unlocked = 1;
+        %gridmaster_tile27_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_125]
+if (%gridmaster_tile28_unlockable = 1) {
+    if (%gridmaster_tile28_unlocked = 0) {
+        %gridmaster_tile28_unlocked = 1;
+        %gridmaster_tile28_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_126]
+if (%gridmaster_tile29_unlockable = 1) {
+    if (%gridmaster_tile29_unlocked = 0) {
+        %gridmaster_tile29_unlocked = 1;
+        %gridmaster_tile29_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_127]
+if (%gridmaster_tile30_unlockable = 1) {
+    if (%gridmaster_tile30_unlocked = 0) {
+        %gridmaster_tile30_unlocked = 1;
+        %gridmaster_tile30_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_128]
+if (%gridmaster_tile31_unlockable = 1) {
+    if (%gridmaster_tile31_unlocked = 0) {
+        %gridmaster_tile31_unlocked = 1;
+        %gridmaster_tile31_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_129]
+if (%gridmaster_tile32_unlockable = 1) {
+    if (%gridmaster_tile32_unlocked = 0) {
+        %gridmaster_tile32_unlocked = 1;
+        %gridmaster_tile32_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_130]
+if (%gridmaster_tile33_unlockable = 1) {
+    if (%gridmaster_tile33_unlocked = 0) {
+        %gridmaster_tile33_unlocked = 1;
+        %gridmaster_tile33_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_131]
+if (%gridmaster_tile34_unlockable = 1) {
+    if (%gridmaster_tile34_unlocked = 0) {
+        %gridmaster_tile34_unlocked = 1;
+        %gridmaster_tile34_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_132]
+if (%gridmaster_tile35_unlockable = 1) {
+    if (%gridmaster_tile35_unlocked = 0) {
+        %gridmaster_tile35_unlocked = 1;
+        %gridmaster_tile35_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_133]
+if (%gridmaster_tile36_unlockable = 1) {
+    if (%gridmaster_tile36_unlocked = 0) {
+        %gridmaster_tile36_unlocked = 1;
+        %gridmaster_tile36_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_134]
+if (%gridmaster_tile37_unlockable = 1) {
+    if (%gridmaster_tile37_unlocked = 0) {
+        %gridmaster_tile37_unlocked = 1;
+        %gridmaster_tile37_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_135]
+if (%gridmaster_tile38_unlockable = 1) {
+    if (%gridmaster_tile38_unlocked = 0) {
+        %gridmaster_tile38_unlocked = 1;
+        %gridmaster_tile38_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_136]
+if (%gridmaster_tile39_unlockable = 1) {
+    if (%gridmaster_tile39_unlocked = 0) {
+        %gridmaster_tile39_unlocked = 1;
+        %gridmaster_tile39_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_137]
+if (%gridmaster_tile40_unlockable = 1) {
+    if (%gridmaster_tile40_unlocked = 0) {
+        %gridmaster_tile40_unlocked = 1;
+        %gridmaster_tile40_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_138]
+if (%gridmaster_tile41_unlockable = 1) {
+    if (%gridmaster_tile41_unlocked = 0) {
+        %gridmaster_tile41_unlocked = 1;
+        %gridmaster_tile41_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_139]
+if (%gridmaster_tile42_unlockable = 1) {
+    if (%gridmaster_tile42_unlocked = 0) {
+        %gridmaster_tile42_unlocked = 1;
+        %gridmaster_tile42_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_140]
+if (%gridmaster_tile43_unlockable = 1) {
+    if (%gridmaster_tile43_unlocked = 0) {
+        %gridmaster_tile43_unlocked = 1;
+        %gridmaster_tile43_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_141]
+if (%gridmaster_tile44_unlockable = 1) {
+    if (%gridmaster_tile44_unlocked = 0) {
+        %gridmaster_tile44_unlocked = 1;
+        %gridmaster_tile44_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_142]
+if (%gridmaster_tile45_unlockable = 1) {
+    if (%gridmaster_tile45_unlocked = 0) {
+        %gridmaster_tile45_unlocked = 1;
+        %gridmaster_tile45_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_143]
+if (%gridmaster_tile46_unlockable = 1) {
+    if (%gridmaster_tile46_unlocked = 0) {
+        %gridmaster_tile46_unlocked = 1;
+        %gridmaster_tile46_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_144]
+if (%gridmaster_tile47_unlockable = 1) {
+    if (%gridmaster_tile47_unlocked = 0) {
+        %gridmaster_tile47_unlocked = 1;
+        %gridmaster_tile47_unlockable = 0;
+    }
+}
+
+[if_button,gridmaster:com_145]
+if (%gridmaster_tile48_unlockable = 1) {
+    if (%gridmaster_tile48_unlocked = 0) {
+        %gridmaster_tile48_unlocked = 1;
+        %gridmaster_tile48_unlockable = 0;
+    }
+}

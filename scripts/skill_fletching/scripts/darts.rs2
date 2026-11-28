@@ -60,3 +60,9 @@ if ($darts_count > 1) {
 }
 stat_advance(fletching, multiply($darts_count, db_getfield($data, fletching_table:experience, 0)));
 inv_add(inv, $product, $darts_count);
+if ($product = "adamant_dart") {
+    if (%gridtask_fletch_adamant_dart = 1) {
+        %gridtask_fletch_adamant_dart = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_fletch_adamant_dart_id, "Fletch some adamant darts");
+    }
+}

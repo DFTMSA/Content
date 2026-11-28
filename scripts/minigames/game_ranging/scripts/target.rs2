@@ -42,6 +42,12 @@ if (%targetcount = 0) {
     stat_advance(ranged, calc(($points / 2) * 10));
     if_settext(target:com_120, ~get_targetstr);
     if_openmain(target);
+    if (%gridtask_win_target_practice = 1) {
+        if (%targetscore >= 900) {
+            %gridtask_win_target_practice = 2;
+            ~gridmaster_set_tile_unlockable(^gridtask_win_target_practice_id, "Obtain 900 points in target practice");
+        }
+    }
 } else if(%targetcount = 11) {   
     if(npc_find(coord, ranging_guild_competition_judge, 5, 0) = true) {
         @ranging_guild_competition_judge_reward_pts;

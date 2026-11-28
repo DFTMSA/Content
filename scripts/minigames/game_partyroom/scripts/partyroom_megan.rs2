@@ -18,6 +18,10 @@ switch_int(~p_choice3("One beer please Megan!", 1, "Can you dance, Megan?", 2, "
         ~chatplayer("<p,happy>Dance with me Megan!");
         anim(partyroom_dance, 0);
         npc_anim(partyroom_dance, 0);
+        if (%gridtask_dance_with_megan = 1) {
+            %gridtask_dance_with_megan = 2;
+            ~gridmaster_set_tile_unlockable(^gridtask_dance_with_megan_id, "Dance with Megan");
+        }
     case 3 :
         ~chatplayer("<p,neutral>Do you have any news?");
         ~chatnpc("<p,neutral>Not at the moment. I've heard that the known world is expanding as new places are discovered.");

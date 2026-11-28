@@ -114,6 +114,10 @@ if(last_useitem = sinister_key) {
     inv_add(inv, unidentified_avantoe, 1);
     inv_add(inv, unidentified_kwuarm, 1);
     inv_add(inv, unidentified_torstol, 1);
+    if (%gridtask_open_sinister_chest = 1){
+        %gridtask_open_sinister_chest = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_open_sinister_chest_id, "Open the sinister chest");
+    }
     // Temp note: dur updated
     loc_change(chestopen_inactive, 5);
     return;
