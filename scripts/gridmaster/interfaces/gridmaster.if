@@ -240,7 +240,7 @@ graphic=tradebacking,0
 
 [com_30]
 type=graphic
-x=452
+x=412
 y=0
 width=88
 height=60
@@ -248,7 +248,7 @@ graphic=tradebacking,0
 
 [com_31]
 type=graphic
-x=452
+x=412
 y=60
 width=88
 height=60
@@ -256,7 +256,7 @@ graphic=tradebacking,0
 
 [com_32]
 type=graphic
-x=452
+x=412
 y=120
 width=88
 height=60
@@ -264,7 +264,7 @@ graphic=tradebacking,0
 
 [com_33]
 type=graphic
-x=452
+x=412
 y=180
 width=88
 height=60
@@ -272,7 +272,7 @@ graphic=tradebacking,0
 
 [com_34]
 type=graphic
-x=452
+x=412
 y=240
 width=88
 height=60
@@ -280,7 +280,7 @@ graphic=tradebacking,0
 
 [com_35]
 type=graphic
-x=452
+x=412
 y=300
 width=88
 height=60
@@ -416,7 +416,7 @@ graphic=steelborder2,1
 
 [com_52]
 type=graphic
-x=73
+x=37
 y=-15
 width=36
 height=36
@@ -424,7 +424,7 @@ graphic=steelborder2,0
 
 [com_53]
 type=graphic
-x=109
+x=73
 y=-15
 width=36
 height=36
@@ -432,7 +432,7 @@ graphic=steelborder2,0
 
 [com_54]
 type=graphic
-x=145
+x=109
 y=-15
 width=36
 height=36
@@ -440,7 +440,7 @@ graphic=steelborder2,0
 
 [com_55]
 type=graphic
-x=181
+x=145
 y=-15
 width=36
 height=36
@@ -448,7 +448,7 @@ graphic=steelborder2,0
 
 [com_56]
 type=graphic
-x=217
+x=181
 y=-15
 width=36
 height=36
@@ -456,7 +456,7 @@ graphic=steelborder2,0
 
 [com_57]
 type=graphic
-x=253
+x=217
 y=-15
 width=36
 height=36
@@ -464,7 +464,7 @@ graphic=steelborder2,0
 
 [com_58]
 type=graphic
-x=289
+x=253
 y=-15
 width=36
 height=36
@@ -472,7 +472,7 @@ graphic=steelborder2,0
 
 [com_59]
 type=graphic
-x=325
+x=289
 y=-15
 width=36
 height=36
@@ -480,7 +480,7 @@ graphic=steelborder2,0
 
 [com_60]
 type=graphic
-x=361
+x=325
 y=-15
 width=36
 height=36
@@ -488,7 +488,7 @@ graphic=steelborder2,0
 
 [com_61]
 type=graphic
-x=397
+x=361
 y=-15
 width=36
 height=36
@@ -496,7 +496,7 @@ graphic=steelborder2,0
 
 [com_62]
 type=graphic
-x=433
+x=397
 y=-15
 width=36
 height=36
@@ -504,159 +504,159 @@ graphic=steelborder2,0
 
 [com_63]
 type=graphic
+x=433
+y=-15
+width=36
+height=36
+graphic=steelborder2,0
+
+[com_64]
+type=graphic
+x=439
+y=-15
+width=36
+height=36
+graphic=steelborder2,0
+
+[com_65]
+type=graphic
+x=37
+y=313
+width=36
+height=36
+graphic=miscgraphics,3
+
+[com_66]
+type=graphic
 x=73
 y=313
 width=36
 height=36
-graphic=miscgraphics3,3
+graphic=miscgraphics,3
 
-[com_64]
+[com_67]
 type=graphic
 x=109
 y=313
 width=36
 height=36
-graphic=miscgraphics3,3
+graphic=miscgraphics,3
 
-[com_65]
+[com_68]
 type=graphic
 x=145
 y=313
 width=36
 height=36
-graphic=miscgraphics3,3
+graphic=miscgraphics,3
 
-[com_66]
+[com_69]
 type=graphic
 x=181
 y=313
 width=36
 height=36
-graphic=miscgraphics3,3
+graphic=miscgraphics,3
 
-[com_67]
+[com_70]
 type=graphic
 x=217
 y=313
 width=36
 height=36
-graphic=miscgraphics3,3
+graphic=miscgraphics,3
 
-[com_68]
+[com_71]
 type=graphic
 x=253
 y=313
 width=36
 height=36
-graphic=miscgraphics3,3
+graphic=miscgraphics,3
 
-[com_69]
+[com_72]
 type=graphic
 x=289
 y=313
 width=36
 height=36
-graphic=miscgraphics3,3
+graphic=miscgraphics,3
 
-[com_70]
+[com_73]
 type=graphic
 x=325
 y=313
 width=36
 height=36
-graphic=miscgraphics3,3
+graphic=miscgraphics,3
 
-[com_71]
+[com_74]
 type=graphic
 x=361
 y=313
 width=36
 height=36
-graphic=miscgraphics3,3
+graphic=miscgraphics,3
 
-[com_72]
+[com_75]
 type=graphic
 x=397
 y=313
 width=36
 height=36
-graphic=miscgraphics3,3
+graphic=miscgraphics,3
 
-[com_73]
+[com_76]
 type=graphic
 x=433
 y=313
 width=36
 height=36
-graphic=miscgraphics3,3
-
-[com_74]
-type=graphic
-x=37
-y=14
-width=36
-height=36
-graphic=steelborder2,0
-
-[com_75]
-type=graphic
-x=73
-y=14
-width=36
-height=36
-graphic=steelborder2,0
-
-[com_76]
-type=graphic
-x=109
-y=14
-width=36
-height=36
-graphic=steelborder2,0
+graphic=miscgraphics,3
 
 [com_77]
 type=graphic
-x=145
-y=14
+x=439
+y=313
 width=36
 height=36
-graphic=steelborder2,0
+graphic=miscgraphics,3
 
 [com_78]
 type=graphic
-x=181
-y=14
-width=36
-height=36
-graphic=steelborder2,0
+x=12
+y=0
+width=25
+height=30
+graphic=steelborder,0
 
 [com_79]
 type=graphic
-x=217
-y=14
-width=36
-height=36
-graphic=steelborder2,0
+x=475
+y=0
+width=25
+height=30
+graphic=steelborder,1
 
 [com_80]
 type=graphic
-x=253
-y=14
-width=36
-height=36
-graphic=steelborder2,0
+x=12
+y=304
+width=25
+height=30
+graphic=steelborder,2
 
 [com_81]
 type=graphic
-x=289
-y=14
-width=36
-height=36
-graphic=steelborder2,0
+x=475
+y=304
+width=25
+height=30
+graphic=steelborder,3
 
 [com_82]
 type=graphic
-x=325
+x=17
 y=14
 width=36
 height=36
@@ -664,7 +664,7 @@ graphic=steelborder2,0
 
 [com_83]
 type=graphic
-x=361
+x=37
 y=14
 width=36
 height=36
@@ -672,16 +672,216 @@ graphic=steelborder2,0
 
 [com_84]
 type=graphic
-x=397
+x=73
 y=14
 width=36
 height=36
 graphic=steelborder2,0
 
 [com_85]
+type=graphic
+x=109
+y=14
+width=36
+height=36
+graphic=steelborder2,0
+
+[com_86]
+type=graphic
+x=145
+y=14
+width=36
+height=36
+graphic=steelborder2,0
+
+[com_87]
+type=graphic
+x=181
+y=14
+width=36
+height=36
+graphic=steelborder2,0
+
+[com_88]
+type=graphic
+x=217
+y=14
+width=36
+height=36
+graphic=steelborder2,0
+
+[com_89]
+type=graphic
+x=253
+y=14
+width=36
+height=36
+graphic=steelborder2,0
+
+[com_90]
+type=graphic
+x=289
+y=14
+width=36
+height=36
+graphic=steelborder2,0
+
+[com_91]
+type=graphic
+x=325
+y=14
+width=36
+height=36
+graphic=steelborder2,0
+
+[com_92]
+type=graphic
+x=361
+y=14
+width=36
+height=36
+graphic=steelborder2,0
+
+[com_93]
+type=graphic
+x=397
+y=14
+width=36
+height=36
+graphic=steelborder2,0
+
+[com_94]
+type=graphic
+x=433
+y=14
+width=36
+height=36
+graphic=steelborder2,0
+
+[com_95]
+type=graphic
+x=459
+y=14
+width=36
+height=36
+graphic=steelborder2,0
+
+[com_96]
+type=graphic
+x=296
+y=34
+width=36
+height=36
+graphic=steelborder2,1
+
+[com_97]
+type=graphic
+x=296
+y=70
+width=36
+height=36
+graphic=steelborder2,1
+
+[com_98]
+type=graphic
+x=296
+y=106
+width=36
+height=36
+graphic=steelborder2,1
+
+[com_99]
+type=graphic
+x=296
+y=142
+width=36
+height=36
+graphic=steelborder2,1
+
+[com_100]
+type=graphic
+x=296
+y=178
+width=36
+height=36
+graphic=steelborder2,1
+
+[com_101]
+type=graphic
+x=296
+y=214
+width=36
+height=36
+graphic=steelborder2,1
+
+[com_102]
+type=graphic
+x=296
+y=250
+width=36
+height=36
+graphic=steelborder2,1
+
+[com_103]
+type=graphic
+x=296
+y=286
+width=36
+height=36
+graphic=steelborder2,1
+
+[com_104]
+type=graphic
+x=296
+y=293
+width=36
+height=36
+graphic=steelborder2,1
+
+[com_105]
+type=graphic
+x=316
+y=132
+width=36
+height=36
+graphic=steelborder2,0
+
+[com_106]
+type=graphic
+x=352
+y=132
+width=36
+height=36
+graphic=steelborder2,0
+
+[com_107]
+type=graphic
+x=388
+y=132
+width=36
+height=36
+graphic=steelborder2,0
+
+[com_108]
+type=graphic
+x=424
+y=132
+width=36
+height=36
+graphic=steelborder2,0
+
+[com_109]
+type=graphic
+x=460
+y=132
+width=36
+height=36
+graphic=steelborder2,0
+
+[com_110]
 type=text
 x=216
-y=9
+y=10
 width=88
 height=14
 text=Grid Master 2004
@@ -690,7 +890,7 @@ font=b12
 shadowed=yes
 center=yes
 
-[com_86]
+[com_111]
 type=text
 x=420
 y=10
@@ -703,9 +903,9 @@ overcolour=0xFFFFFF
 shadowed=yes
 buttontype=close
 
-[com_87]
+[com_112]
 type=graphic
-x=135
+x=59
 y=35
 width=36
 height=36
@@ -715,9 +915,9 @@ script1op1=pushvar,gridmaster_tile0_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_88]
+[com_113]
 type=graphic
-x=171
+x=95
 y=35
 width=36
 height=36
@@ -727,9 +927,9 @@ script1op1=pushvar,gridmaster_tile1_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_89]
+[com_114]
 type=graphic
-x=207
+x=131
 y=35
 width=36
 height=36
@@ -739,9 +939,9 @@ script1op1=pushvar,gridmaster_tile2_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_90]
+[com_115]
 type=graphic
-x=243
+x=167
 y=35
 width=36
 height=36
@@ -751,9 +951,9 @@ script1op1=pushvar,gridmaster_tile3_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_91]
+[com_116]
 type=graphic
-x=279
+x=203
 y=35
 width=36
 height=36
@@ -763,9 +963,9 @@ script1op1=pushvar,gridmaster_tile4_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_92]
+[com_117]
 type=graphic
-x=315
+x=239
 y=35
 width=36
 height=36
@@ -775,9 +975,9 @@ script1op1=pushvar,gridmaster_tile5_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_93]
+[com_118]
 type=graphic
-x=351
+x=275
 y=35
 width=36
 height=36
@@ -787,9 +987,9 @@ script1op1=pushvar,gridmaster_tile6_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_94]
+[com_119]
 type=graphic
-x=135
+x=59
 y=71
 width=36
 height=36
@@ -799,9 +999,9 @@ script1op1=pushvar,gridmaster_tile7_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_95]
+[com_120]
 type=graphic
-x=171
+x=95
 y=71
 width=36
 height=36
@@ -811,9 +1011,9 @@ script1op1=pushvar,gridmaster_tile8_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_96]
+[com_121]
 type=graphic
-x=207
+x=131
 y=71
 width=36
 height=36
@@ -823,9 +1023,9 @@ script1op1=pushvar,gridmaster_tile9_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_97]
+[com_122]
 type=graphic
-x=243
+x=167
 y=71
 width=36
 height=36
@@ -835,9 +1035,9 @@ script1op1=pushvar,gridmaster_tile10_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_98]
+[com_123]
 type=graphic
-x=279
+x=203
 y=71
 width=36
 height=36
@@ -847,9 +1047,9 @@ script1op1=pushvar,gridmaster_tile11_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_99]
+[com_124]
 type=graphic
-x=315
+x=239
 y=71
 width=36
 height=36
@@ -859,9 +1059,9 @@ script1op1=pushvar,gridmaster_tile12_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_100]
+[com_125]
 type=graphic
-x=351
+x=275
 y=71
 width=36
 height=36
@@ -871,9 +1071,9 @@ script1op1=pushvar,gridmaster_tile13_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_101]
+[com_126]
 type=graphic
-x=135
+x=59
 y=107
 width=36
 height=36
@@ -883,9 +1083,9 @@ script1op1=pushvar,gridmaster_tile14_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_102]
+[com_127]
 type=graphic
-x=171
+x=95
 y=107
 width=36
 height=36
@@ -895,9 +1095,9 @@ script1op1=pushvar,gridmaster_tile15_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_103]
+[com_128]
 type=graphic
-x=207
+x=131
 y=107
 width=36
 height=36
@@ -907,9 +1107,9 @@ script1op1=pushvar,gridmaster_tile16_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_104]
+[com_129]
 type=graphic
-x=243
+x=167
 y=107
 width=36
 height=36
@@ -919,9 +1119,9 @@ script1op1=pushvar,gridmaster_tile17_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_105]
+[com_130]
 type=graphic
-x=279
+x=203
 y=107
 width=36
 height=36
@@ -931,9 +1131,9 @@ script1op1=pushvar,gridmaster_tile18_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_106]
+[com_131]
 type=graphic
-x=315
+x=239
 y=107
 width=36
 height=36
@@ -943,9 +1143,9 @@ script1op1=pushvar,gridmaster_tile19_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_107]
+[com_132]
 type=graphic
-x=351
+x=275
 y=107
 width=36
 height=36
@@ -955,9 +1155,9 @@ script1op1=pushvar,gridmaster_tile20_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_108]
+[com_133]
 type=graphic
-x=135
+x=59
 y=143
 width=36
 height=36
@@ -967,9 +1167,9 @@ script1op1=pushvar,gridmaster_tile21_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_109]
+[com_134]
 type=graphic
-x=171
+x=95
 y=143
 width=36
 height=36
@@ -979,9 +1179,9 @@ script1op1=pushvar,gridmaster_tile22_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_110]
+[com_135]
 type=graphic
-x=207
+x=131
 y=143
 width=36
 height=36
@@ -991,9 +1191,9 @@ script1op1=pushvar,gridmaster_tile23_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_111]
+[com_136]
 type=graphic
-x=243
+x=167
 y=143
 width=36
 height=36
@@ -1003,9 +1203,9 @@ script1op1=pushvar,gridmaster_tile24_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_112]
+[com_137]
 type=graphic
-x=279
+x=203
 y=143
 width=36
 height=36
@@ -1015,9 +1215,9 @@ script1op1=pushvar,gridmaster_tile25_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_113]
+[com_138]
 type=graphic
-x=315
+x=239
 y=143
 width=36
 height=36
@@ -1027,9 +1227,9 @@ script1op1=pushvar,gridmaster_tile26_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_114]
+[com_139]
 type=graphic
-x=351
+x=275
 y=143
 width=36
 height=36
@@ -1039,9 +1239,9 @@ script1op1=pushvar,gridmaster_tile27_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_115]
+[com_140]
 type=graphic
-x=135
+x=59
 y=179
 width=36
 height=36
@@ -1051,9 +1251,9 @@ script1op1=pushvar,gridmaster_tile28_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_116]
+[com_141]
 type=graphic
-x=171
+x=95
 y=179
 width=36
 height=36
@@ -1063,9 +1263,9 @@ script1op1=pushvar,gridmaster_tile29_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_117]
+[com_142]
 type=graphic
-x=207
+x=131
 y=179
 width=36
 height=36
@@ -1075,9 +1275,9 @@ script1op1=pushvar,gridmaster_tile30_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_118]
+[com_143]
 type=graphic
-x=243
+x=167
 y=179
 width=36
 height=36
@@ -1087,9 +1287,9 @@ script1op1=pushvar,gridmaster_tile31_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_119]
+[com_144]
 type=graphic
-x=279
+x=203
 y=179
 width=36
 height=36
@@ -1099,9 +1299,9 @@ script1op1=pushvar,gridmaster_tile32_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_120]
+[com_145]
 type=graphic
-x=315
+x=239
 y=179
 width=36
 height=36
@@ -1111,9 +1311,9 @@ script1op1=pushvar,gridmaster_tile33_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_121]
+[com_146]
 type=graphic
-x=351
+x=275
 y=179
 width=36
 height=36
@@ -1123,9 +1323,9 @@ script1op1=pushvar,gridmaster_tile34_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_122]
+[com_147]
 type=graphic
-x=135
+x=59
 y=215
 width=36
 height=36
@@ -1135,9 +1335,9 @@ script1op1=pushvar,gridmaster_tile35_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_123]
+[com_148]
 type=graphic
-x=171
+x=95
 y=215
 width=36
 height=36
@@ -1147,9 +1347,9 @@ script1op1=pushvar,gridmaster_tile36_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_124]
+[com_149]
 type=graphic
-x=207
+x=131
 y=215
 width=36
 height=36
@@ -1159,9 +1359,9 @@ script1op1=pushvar,gridmaster_tile37_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_125]
+[com_150]
 type=graphic
-x=243
+x=167
 y=215
 width=36
 height=36
@@ -1171,9 +1371,9 @@ script1op1=pushvar,gridmaster_tile38_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_126]
+[com_151]
 type=graphic
-x=279
+x=203
 y=215
 width=36
 height=36
@@ -1183,9 +1383,9 @@ script1op1=pushvar,gridmaster_tile39_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_127]
+[com_152]
 type=graphic
-x=315
+x=239
 y=215
 width=36
 height=36
@@ -1195,9 +1395,9 @@ script1op1=pushvar,gridmaster_tile40_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_128]
+[com_153]
 type=graphic
-x=351
+x=275
 y=215
 width=36
 height=36
@@ -1207,9 +1407,9 @@ script1op1=pushvar,gridmaster_tile41_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_129]
+[com_154]
 type=graphic
-x=135
+x=59
 y=251
 width=36
 height=36
@@ -1219,9 +1419,9 @@ script1op1=pushvar,gridmaster_tile42_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_130]
+[com_155]
 type=graphic
-x=171
+x=95
 y=251
 width=36
 height=36
@@ -1231,9 +1431,9 @@ script1op1=pushvar,gridmaster_tile43_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_131]
+[com_156]
 type=graphic
-x=207
+x=131
 y=251
 width=36
 height=36
@@ -1243,9 +1443,9 @@ script1op1=pushvar,gridmaster_tile44_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_132]
+[com_157]
 type=graphic
-x=243
+x=167
 y=251
 width=36
 height=36
@@ -1255,9 +1455,9 @@ script1op1=pushvar,gridmaster_tile45_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_133]
+[com_158]
 type=graphic
-x=279
+x=203
 y=251
 width=36
 height=36
@@ -1267,9 +1467,9 @@ script1op1=pushvar,gridmaster_tile46_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_134]
+[com_159]
 type=graphic
-x=315
+x=239
 y=251
 width=36
 height=36
@@ -1279,9 +1479,9 @@ script1op1=pushvar,gridmaster_tile47_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_135]
+[com_160]
 type=graphic
-x=351
+x=275
 y=251
 width=36
 height=36
@@ -1291,9 +1491,9 @@ script1op1=pushvar,gridmaster_tile48_unlocked
 script1=eq,1
 buttontype=normal
 
-[com_136]
+[com_161]
 type=graphic
-x=135
+x=59
 y=35
 width=36
 height=36
@@ -1301,11 +1501,10 @@ graphic=gridmaster_sprites,0
 activegraphic=gridmaster_sprites_active,0
 script1op1=pushvar,gridmaster_tile0_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_137]
+[com_162]
 type=graphic
-x=171
+x=95
 y=35
 width=36
 height=36
@@ -1313,11 +1512,10 @@ graphic=gridmaster_sprites,1
 activegraphic=gridmaster_sprites_active,1
 script1op1=pushvar,gridmaster_tile1_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_138]
+[com_163]
 type=graphic
-x=207
+x=131
 y=35
 width=36
 height=36
@@ -1325,11 +1523,10 @@ graphic=gridmaster_sprites,2
 activegraphic=gridmaster_sprites_active,2
 script1op1=pushvar,gridmaster_tile2_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_139]
+[com_164]
 type=graphic
-x=243
+x=167
 y=35
 width=36
 height=36
@@ -1337,11 +1534,10 @@ graphic=gridmaster_sprites,3
 activegraphic=gridmaster_sprites_active,3
 script1op1=pushvar,gridmaster_tile3_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_140]
+[com_165]
 type=graphic
-x=279
+x=203
 y=35
 width=36
 height=36
@@ -1349,11 +1545,10 @@ graphic=gridmaster_sprites,4
 activegraphic=gridmaster_sprites_active,4
 script1op1=pushvar,gridmaster_tile4_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_141]
+[com_166]
 type=graphic
-x=315
+x=239
 y=35
 width=36
 height=36
@@ -1361,11 +1556,10 @@ graphic=gridmaster_sprites,5
 activegraphic=gridmaster_sprites_active,5
 script1op1=pushvar,gridmaster_tile5_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_142]
+[com_167]
 type=graphic
-x=351
+x=275
 y=35
 width=36
 height=36
@@ -1373,11 +1567,10 @@ graphic=gridmaster_sprites,6
 activegraphic=gridmaster_sprites_active,6
 script1op1=pushvar,gridmaster_tile6_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_143]
+[com_168]
 type=graphic
-x=135
+x=59
 y=71
 width=36
 height=36
@@ -1385,11 +1578,10 @@ graphic=gridmaster_sprites,7
 activegraphic=gridmaster_sprites_active,7
 script1op1=pushvar,gridmaster_tile7_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_144]
+[com_169]
 type=graphic
-x=171
+x=95
 y=71
 width=36
 height=36
@@ -1397,11 +1589,10 @@ graphic=gridmaster_sprites,8
 activegraphic=gridmaster_sprites_active,8
 script1op1=pushvar,gridmaster_tile8_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_145]
+[com_170]
 type=graphic
-x=207
+x=131
 y=71
 width=36
 height=36
@@ -1409,11 +1600,10 @@ graphic=gridmaster_sprites,9
 activegraphic=gridmaster_sprites_active,9
 script1op1=pushvar,gridmaster_tile9_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_146]
+[com_171]
 type=graphic
-x=243
+x=167
 y=71
 width=36
 height=36
@@ -1421,11 +1611,10 @@ graphic=gridmaster_sprites,10
 activegraphic=gridmaster_sprites_active,10
 script1op1=pushvar,gridmaster_tile10_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_147]
+[com_172]
 type=graphic
-x=279
+x=203
 y=71
 width=36
 height=36
@@ -1433,11 +1622,10 @@ graphic=gridmaster_sprites,11
 activegraphic=gridmaster_sprites_active,11
 script1op1=pushvar,gridmaster_tile11_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_148]
+[com_173]
 type=graphic
-x=315
+x=239
 y=71
 width=36
 height=36
@@ -1445,11 +1633,10 @@ graphic=gridmaster_sprites,12
 activegraphic=gridmaster_sprites_active,12
 script1op1=pushvar,gridmaster_tile12_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_149]
+[com_174]
 type=graphic
-x=351
+x=275
 y=71
 width=36
 height=36
@@ -1457,11 +1644,10 @@ graphic=gridmaster_sprites,13
 activegraphic=gridmaster_sprites_active,13
 script1op1=pushvar,gridmaster_tile13_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_150]
+[com_175]
 type=graphic
-x=135
+x=59
 y=107
 width=36
 height=36
@@ -1469,11 +1655,10 @@ graphic=gridmaster_sprites,14
 activegraphic=gridmaster_sprites_active,14
 script1op1=pushvar,gridmaster_tile14_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_151]
+[com_176]
 type=graphic
-x=171
+x=95
 y=107
 width=36
 height=36
@@ -1481,11 +1666,10 @@ graphic=gridmaster_sprites,15
 activegraphic=gridmaster_sprites_active,15
 script1op1=pushvar,gridmaster_tile15_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_152]
+[com_177]
 type=graphic
-x=207
+x=131
 y=107
 width=36
 height=36
@@ -1493,11 +1677,10 @@ graphic=gridmaster_sprites,16
 activegraphic=gridmaster_sprites_active,16
 script1op1=pushvar,gridmaster_tile16_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_153]
+[com_178]
 type=graphic
-x=243
+x=167
 y=107
 width=36
 height=36
@@ -1505,11 +1688,10 @@ graphic=gridmaster_sprites,17
 activegraphic=gridmaster_sprites_active,17
 script1op1=pushvar,gridmaster_tile17_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_154]
+[com_179]
 type=graphic
-x=279
+x=203
 y=107
 width=36
 height=36
@@ -1517,11 +1699,10 @@ graphic=gridmaster_sprites,18
 activegraphic=gridmaster_sprites_active,18
 script1op1=pushvar,gridmaster_tile18_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_155]
+[com_180]
 type=graphic
-x=315
+x=239
 y=107
 width=36
 height=36
@@ -1529,11 +1710,10 @@ graphic=gridmaster_sprites,19
 activegraphic=gridmaster_sprites_active,19
 script1op1=pushvar,gridmaster_tile19_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_156]
+[com_181]
 type=graphic
-x=351
+x=275
 y=107
 width=36
 height=36
@@ -1541,11 +1721,10 @@ graphic=gridmaster_sprites,20
 activegraphic=gridmaster_sprites_active,20
 script1op1=pushvar,gridmaster_tile20_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_157]
+[com_182]
 type=graphic
-x=135
+x=59
 y=143
 width=36
 height=36
@@ -1553,11 +1732,10 @@ graphic=gridmaster_sprites,21
 activegraphic=gridmaster_sprites_active,21
 script1op1=pushvar,gridmaster_tile21_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_158]
+[com_183]
 type=graphic
-x=171
+x=95
 y=143
 width=36
 height=36
@@ -1565,11 +1743,10 @@ graphic=gridmaster_sprites,22
 activegraphic=gridmaster_sprites_active,22
 script1op1=pushvar,gridmaster_tile22_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_159]
+[com_184]
 type=graphic
-x=207
+x=131
 y=143
 width=36
 height=36
@@ -1577,11 +1754,10 @@ graphic=gridmaster_sprites,23
 activegraphic=gridmaster_sprites_active,23
 script1op1=pushvar,gridmaster_tile23_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_160]
+[com_185]
 type=graphic
-x=243
+x=167
 y=143
 width=36
 height=36
@@ -1589,11 +1765,10 @@ graphic=gridmaster_sprites,24
 activegraphic=gridmaster_sprites_active,24
 script1op1=pushvar,gridmaster_tile24_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_161]
+[com_186]
 type=graphic
-x=279
+x=203
 y=143
 width=36
 height=36
@@ -1601,11 +1776,10 @@ graphic=gridmaster_sprites,25
 activegraphic=gridmaster_sprites_active,25
 script1op1=pushvar,gridmaster_tile25_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_162]
+[com_187]
 type=graphic
-x=315
+x=239
 y=143
 width=36
 height=36
@@ -1613,11 +1787,10 @@ graphic=gridmaster_sprites,26
 activegraphic=gridmaster_sprites_active,26
 script1op1=pushvar,gridmaster_tile26_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_163]
+[com_188]
 type=graphic
-x=351
+x=275
 y=143
 width=36
 height=36
@@ -1625,11 +1798,10 @@ graphic=gridmaster_sprites,27
 activegraphic=gridmaster_sprites_active,27
 script1op1=pushvar,gridmaster_tile27_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_164]
+[com_189]
 type=graphic
-x=135
+x=59
 y=179
 width=36
 height=36
@@ -1637,11 +1809,10 @@ graphic=gridmaster_sprites,28
 activegraphic=gridmaster_sprites_active,28
 script1op1=pushvar,gridmaster_tile28_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_165]
+[com_190]
 type=graphic
-x=171
+x=95
 y=179
 width=36
 height=36
@@ -1649,11 +1820,10 @@ graphic=gridmaster_sprites,29
 activegraphic=gridmaster_sprites_active,29
 script1op1=pushvar,gridmaster_tile29_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_166]
+[com_191]
 type=graphic
-x=207
+x=131
 y=179
 width=36
 height=36
@@ -1661,11 +1831,10 @@ graphic=gridmaster_sprites,30
 activegraphic=gridmaster_sprites_active,30
 script1op1=pushvar,gridmaster_tile30_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_167]
+[com_192]
 type=graphic
-x=243
+x=167
 y=179
 width=36
 height=36
@@ -1673,11 +1842,10 @@ graphic=gridmaster_sprites,31
 activegraphic=gridmaster_sprites_active,31
 script1op1=pushvar,gridmaster_tile31_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_168]
+[com_193]
 type=graphic
-x=279
+x=203
 y=179
 width=36
 height=36
@@ -1685,11 +1853,10 @@ graphic=gridmaster_sprites,32
 activegraphic=gridmaster_sprites_active,32
 script1op1=pushvar,gridmaster_tile32_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_169]
+[com_194]
 type=graphic
-x=315
+x=239
 y=179
 width=36
 height=36
@@ -1697,11 +1864,10 @@ graphic=gridmaster_sprites,33
 activegraphic=gridmaster_sprites_active,33
 script1op1=pushvar,gridmaster_tile33_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_170]
+[com_195]
 type=graphic
-x=351
+x=275
 y=179
 width=36
 height=36
@@ -1709,11 +1875,10 @@ graphic=gridmaster_sprites,34
 activegraphic=gridmaster_sprites_active,34
 script1op1=pushvar,gridmaster_tile34_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_171]
+[com_196]
 type=graphic
-x=135
+x=59
 y=215
 width=36
 height=36
@@ -1721,11 +1886,10 @@ graphic=gridmaster_sprites,35
 activegraphic=gridmaster_sprites_active,35
 script1op1=pushvar,gridmaster_tile35_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_172]
+[com_197]
 type=graphic
-x=171
+x=95
 y=215
 width=36
 height=36
@@ -1733,11 +1897,10 @@ graphic=gridmaster_sprites,36
 activegraphic=gridmaster_sprites_active,36
 script1op1=pushvar,gridmaster_tile36_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_173]
+[com_198]
 type=graphic
-x=207
+x=131
 y=215
 width=36
 height=36
@@ -1745,11 +1908,10 @@ graphic=gridmaster_sprites,37
 activegraphic=gridmaster_sprites_active,37
 script1op1=pushvar,gridmaster_tile37_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_174]
+[com_199]
 type=graphic
-x=243
+x=167
 y=215
 width=36
 height=36
@@ -1757,11 +1919,10 @@ graphic=gridmaster_sprites,38
 activegraphic=gridmaster_sprites_active,38
 script1op1=pushvar,gridmaster_tile38_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_175]
+[com_200]
 type=graphic
-x=279
+x=203
 y=215
 width=36
 height=36
@@ -1769,11 +1930,10 @@ graphic=gridmaster_sprites,39
 activegraphic=gridmaster_sprites_active,39
 script1op1=pushvar,gridmaster_tile39_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_176]
+[com_201]
 type=graphic
-x=315
+x=239
 y=215
 width=36
 height=36
@@ -1781,11 +1941,10 @@ graphic=gridmaster_sprites,40
 activegraphic=gridmaster_sprites_active,40
 script1op1=pushvar,gridmaster_tile40_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_177]
+[com_202]
 type=graphic
-x=351
+x=275
 y=215
 width=36
 height=36
@@ -1793,11 +1952,10 @@ graphic=gridmaster_sprites,41
 activegraphic=gridmaster_sprites_active,41
 script1op1=pushvar,gridmaster_tile41_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_178]
+[com_203]
 type=graphic
-x=135
+x=59
 y=251
 width=36
 height=36
@@ -1805,11 +1963,10 @@ graphic=gridmaster_sprites,42
 activegraphic=gridmaster_sprites_active,42
 script1op1=pushvar,gridmaster_tile42_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_179]
+[com_204]
 type=graphic
-x=171
+x=95
 y=251
 width=36
 height=36
@@ -1817,11 +1974,10 @@ graphic=gridmaster_sprites,43
 activegraphic=gridmaster_sprites_active,43
 script1op1=pushvar,gridmaster_tile43_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_180]
+[com_205]
 type=graphic
-x=207
+x=131
 y=251
 width=36
 height=36
@@ -1829,11 +1985,10 @@ graphic=gridmaster_sprites,44
 activegraphic=gridmaster_sprites_active,44
 script1op1=pushvar,gridmaster_tile44_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_181]
+[com_206]
 type=graphic
-x=243
+x=167
 y=251
 width=36
 height=36
@@ -1841,11 +1996,10 @@ graphic=gridmaster_sprites,45
 activegraphic=gridmaster_sprites_active,45
 script1op1=pushvar,gridmaster_tile45_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_182]
+[com_207]
 type=graphic
-x=279
+x=203
 y=251
 width=36
 height=36
@@ -1853,11 +2007,10 @@ graphic=gridmaster_sprites,46
 activegraphic=gridmaster_sprites_active,46
 script1op1=pushvar,gridmaster_tile46_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_183]
+[com_208]
 type=graphic
-x=315
+x=239
 y=251
 width=36
 height=36
@@ -1865,11 +2018,10 @@ graphic=gridmaster_sprites,47
 activegraphic=gridmaster_sprites_active,47
 script1op1=pushvar,gridmaster_tile47_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_184]
+[com_209]
 type=graphic
-x=351
+x=275
 y=251
 width=36
 height=36
@@ -1877,173 +2029,326 @@ graphic=gridmaster_sprites,48
 activegraphic=gridmaster_sprites_active,48
 script1op1=pushvar,gridmaster_tile48_unlockable
 script1=eq,1
-buttontype=normal
 
-[com_185]
+[com_210]
 type=graphic
-x=94
+x=18
 y=35
 width=36
 height=36
 graphic=gridmaster_tiles,0
 activegraphic=gridmaster_tiles,1
-script1op1=None
-script1=None
+script1op1=pushvar,gridmaster_reward_row1_unlocked
+script1=eq,1
 buttontype=normal
 
-[com_186]
+[com_211]
 type=graphic
-x=94
+x=18
 y=71
 width=36
 height=36
 graphic=gridmaster_tiles,0
 activegraphic=gridmaster_tiles,1
-script1op1=None
-script1=None
+script1op1=pushvar,gridmaster_reward_row2_unlocked
+script1=eq,1
 buttontype=normal
 
-[com_187]
+[com_212]
 type=graphic
-x=94
+x=18
 y=107
 width=36
 height=36
 graphic=gridmaster_tiles,0
 activegraphic=gridmaster_tiles,1
-script1op1=None
-script1=None
+script1op1=pushvar,gridmaster_reward_row3_unlocked
+script1=eq,1
 buttontype=normal
 
-[com_188]
+[com_213]
 type=graphic
-x=94
+x=18
 y=143
 width=36
 height=36
 graphic=gridmaster_tiles,0
 activegraphic=gridmaster_tiles,1
-script1op1=None
-script1=None
+script1op1=pushvar,gridmaster_reward_row4_unlocked
+script1=eq,1
 buttontype=normal
 
-[com_189]
+[com_214]
 type=graphic
-x=94
+x=18
 y=179
 width=36
 height=36
 graphic=gridmaster_tiles,0
 activegraphic=gridmaster_tiles,1
-script1op1=None
-script1=None
+script1op1=pushvar,gridmaster_reward_row5_unlocked
+script1=eq,1
 buttontype=normal
 
-[com_190]
+[com_215]
 type=graphic
-x=94
+x=18
 y=215
 width=36
 height=36
 graphic=gridmaster_tiles,0
 activegraphic=gridmaster_tiles,1
-script1op1=None
-script1=None
+script1op1=pushvar,gridmaster_reward_row6_unlocked
+script1=eq,1
 buttontype=normal
 
-[com_191]
+[com_216]
 type=graphic
-x=94
+x=18
 y=251
 width=36
 height=36
 graphic=gridmaster_tiles,0
 activegraphic=gridmaster_tiles,1
-script1op1=None
-script1=None
+script1op1=pushvar,gridmaster_reward_row7_unlocked
+script1=eq,1
 buttontype=normal
 
-[com_192]
+[com_217]
 type=graphic
-x=135
-y=71
+x=59
+y=292
 width=36
 height=36
 graphic=gridmaster_tiles,0
 activegraphic=gridmaster_tiles,1
-script1op1=None
-script1=None
+script1op1=pushvar,gridmaster_reward_col1_unlocked
+script1=eq,1
 buttontype=normal
 
-[com_193]
+[com_218]
 type=graphic
-x=171
-y=71
+x=95
+y=292
 width=36
 height=36
 graphic=gridmaster_tiles,0
 activegraphic=gridmaster_tiles,1
-script1op1=None
-script1=None
+script1op1=pushvar,gridmaster_reward_col2_unlocked
+script1=eq,1
 buttontype=normal
 
-[com_194]
+[com_219]
 type=graphic
-x=207
-y=71
+x=131
+y=292
 width=36
 height=36
 graphic=gridmaster_tiles,0
 activegraphic=gridmaster_tiles,1
-script1op1=None
-script1=None
+script1op1=pushvar,gridmaster_reward_col3_unlocked
+script1=eq,1
 buttontype=normal
 
-[com_195]
+[com_220]
 type=graphic
-x=243
-y=71
+x=167
+y=292
 width=36
 height=36
 graphic=gridmaster_tiles,0
 activegraphic=gridmaster_tiles,1
-script1op1=None
-script1=None
+script1op1=pushvar,gridmaster_reward_col4_unlocked
+script1=eq,1
 buttontype=normal
 
-[com_196]
+[com_221]
 type=graphic
-x=279
-y=71
+x=203
+y=292
 width=36
 height=36
 graphic=gridmaster_tiles,0
 activegraphic=gridmaster_tiles,1
-script1op1=None
-script1=None
+script1op1=pushvar,gridmaster_reward_col5_unlocked
+script1=eq,1
 buttontype=normal
 
-[com_197]
+[com_222]
 type=graphic
-x=315
-y=71
+x=239
+y=292
 width=36
 height=36
 graphic=gridmaster_tiles,0
 activegraphic=gridmaster_tiles,1
-script1op1=None
-script1=None
+script1op1=pushvar,gridmaster_reward_col6_unlocked
+script1=eq,1
 buttontype=normal
 
-[com_198]
+[com_223]
 type=graphic
-x=351
-y=71
+x=275
+y=292
 width=36
 height=36
 graphic=gridmaster_tiles,0
 activegraphic=gridmaster_tiles,1
-script1op1=None
-script1=None
+script1op1=pushvar,gridmaster_reward_col7_unlocked
+script1=eq,1
 buttontype=normal
+
+[com_224]
+type=text
+x=323
+y=43
+width=101
+height=14
+text=Summary
+colour=0xF99B15
+font=b12
+shadowed=yes
+
+[com_225]
+type=text
+x=323
+y=68
+width=101
+height=14
+text=Tasks completed:
+colour=0xF99B15
+font=p12
+shadowed=yes
+
+[tiles_unlocked]
+type=text
+x=434
+y=68
+width=101
+height=14
+text=0/49
+colour=0xF99B15
+font=p12
+shadowed=yes
+
+[com_226]
+type=text
+x=323
+y=93
+width=101
+height=14
+text=XP multiplier:
+colour=0xF99B15
+font=p12
+shadowed=yes
+
+[xp_multiplier]
+type=text
+x=434
+y=93
+width=101
+height=14
+text=x5
+colour=0xF99B15
+font=p12
+shadowed=yes
+
+[com_227]
+type=text
+x=323
+y=118
+width=101
+height=14
+text=Combat masteries:
+colour=0xF99B15
+font=p12
+shadowed=yes
+
+[combat_masteries]
+type=text
+x=434
+y=118
+width=101
+height=14
+text=0/6
+colour=0xF99B15
+font=p12
+shadowed=yes
+
+[com_228]
+type=text
+x=323
+y=168
+width=101
+height=14
+text=Task:
+colour=0xF99B15
+font=b12
+shadowed=yes
+
+[task_desc1]
+type=text
+x=323
+y=186
+width=101
+height=14
+text=No task selected
+colour=0xF99B15
+font=p12
+shadowed=yes
+
+[task_desc2]
+type=text
+x=323
+y=204
+width=101
+height=14
+text=
+colour=0xF99B15
+font=p12
+shadowed=yes
+
+[com_229]
+type=text
+x=323
+y=240
+width=101
+height=14
+text=Reward:
+colour=0xF99B15
+font=b12
+shadowed=yes
+
+[reward_desc1]
+type=text
+x=323
+y=258
+width=101
+height=14
+text=No task selected
+colour=0xF99B15
+font=p12
+shadowed=yes
+
+[reward_desc2]
+type=text
+x=323
+y=276
+width=101
+height=14
+text=
+colour=0xF99B15
+font=p12
+shadowed=yes
+
+[reward_desc3]
+type=text
+x=323
+y=294
+width=101
+height=14
+text=
+colour=0xF99B15
+font=p12
+shadowed=yes
 

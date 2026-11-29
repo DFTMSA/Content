@@ -102,6 +102,31 @@ if_openmain(gridmaster);
 %gridmaster_tile48_unlockable = 0;
 %gridmaster_tile48_unlocked = 0;
 
+%gridmaster_reward_row1_unlockable = 0;
+%gridmaster_reward_row1_unlocked = 0;
+%gridmaster_reward_col1_unlockable = 0;
+%gridmaster_reward_col1_unlocked = 0;
+%gridmaster_reward_row2_unlockable = 0;
+%gridmaster_reward_row2_unlocked = 0;
+%gridmaster_reward_col2_unlockable = 0;
+%gridmaster_reward_col2_unlocked = 0;
+%gridmaster_reward_row3_unlockable = 0;
+%gridmaster_reward_row3_unlocked = 0;
+%gridmaster_reward_col3_unlockable = 0;
+%gridmaster_reward_col3_unlocked = 0;
+%gridmaster_reward_row4_unlockable = 0;
+%gridmaster_reward_row4_unlocked = 0;
+%gridmaster_reward_col4_unlockable = 0;
+%gridmaster_reward_col4_unlocked = 0;
+%gridmaster_reward_row5_unlockable = 0;
+%gridmaster_reward_row5_unlocked = 0;
+%gridmaster_reward_col5_unlockable = 0;
+%gridmaster_reward_col5_unlocked = 0;
+%gridmaster_reward_row6_unlockable = 0;
+%gridmaster_reward_row6_unlocked = 0;
+%gridmaster_reward_col6_unlockable = 0;
+%gridmaster_reward_col6_unlocked = 0;
+
 %gridtask_reach_500_total = 1;
 %gridtask_reach_1000_total = 1;
 %gridtask_reach_1500_total = 1;
@@ -255,395 +280,1046 @@ switch_int($tile_id) {
 }
 mes("You completed a gridmaster task: <$message>.");
 
-[if_button,gridmaster:com_87]
-if (%gridmaster_tile0_unlockable = 1) {
-    if (%gridmaster_tile0_unlocked = 0) {
+[if_button,gridmaster:com_112]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 0));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 0));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 0));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 0));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 0));
+if (%gridmaster_tile0_unlocked = 0) {
+    if (%gridmaster_tile0_unlockable = 1) {
         %gridmaster_tile0_unlocked = 1;
         %gridmaster_tile0_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_88]
-if (%gridmaster_tile1_unlockable = 1) {
-    if (%gridmaster_tile1_unlocked = 0) {
-        %gridmaster_tile1_unlocked = 1;
-        %gridmaster_tile1_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_89]
-if (%gridmaster_tile2_unlockable = 1) {
-    if (%gridmaster_tile2_unlocked = 0) {
-        %gridmaster_tile2_unlocked = 1;
-        %gridmaster_tile2_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_90]
-if (%gridmaster_tile3_unlockable = 1) {
-    if (%gridmaster_tile3_unlocked = 0) {
-        %gridmaster_tile3_unlocked = 1;
-        %gridmaster_tile3_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_91]
-if (%gridmaster_tile4_unlockable = 1) {
-    if (%gridmaster_tile4_unlocked = 0) {
-        %gridmaster_tile4_unlocked = 1;
-        %gridmaster_tile4_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_92]
-if (%gridmaster_tile5_unlockable = 1) {
-    if (%gridmaster_tile5_unlocked = 0) {
-        %gridmaster_tile5_unlocked = 1;
-        %gridmaster_tile5_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_93]
-if (%gridmaster_tile6_unlockable = 1) {
-    if (%gridmaster_tile6_unlocked = 0) {
-        %gridmaster_tile6_unlocked = 1;
-        %gridmaster_tile6_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_94]
-if (%gridmaster_tile7_unlockable = 1) {
-    if (%gridmaster_tile7_unlocked = 0) {
-        %gridmaster_tile7_unlocked = 1;
-        %gridmaster_tile7_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_95]
-if (%gridmaster_tile8_unlockable = 1) {
-    if (%gridmaster_tile8_unlocked = 0) {
-        %gridmaster_tile8_unlocked = 1;
-        %gridmaster_tile8_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_96]
-if (%gridmaster_tile9_unlockable = 1) {
-    if (%gridmaster_tile9_unlocked = 0) {
-        %gridmaster_tile9_unlocked = 1;
-        %gridmaster_tile9_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_97]
-if (%gridmaster_tile10_unlockable = 1) {
-    if (%gridmaster_tile10_unlocked = 0) {
-        %gridmaster_tile10_unlocked = 1;
-        %gridmaster_tile10_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_98]
-if (%gridmaster_tile11_unlockable = 1) {
-    if (%gridmaster_tile11_unlocked = 0) {
-        %gridmaster_tile11_unlocked = 1;
-        %gridmaster_tile11_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_99]
-if (%gridmaster_tile12_unlockable = 1) {
-    if (%gridmaster_tile12_unlocked = 0) {
-        %gridmaster_tile12_unlocked = 1;
-        %gridmaster_tile12_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_100]
-if (%gridmaster_tile13_unlockable = 1) {
-    if (%gridmaster_tile13_unlocked = 0) {
-        %gridmaster_tile13_unlocked = 1;
-        %gridmaster_tile13_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_101]
-if (%gridmaster_tile14_unlockable = 1) {
-    if (%gridmaster_tile14_unlocked = 0) {
-        %gridmaster_tile14_unlocked = 1;
-        %gridmaster_tile14_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_102]
-if (%gridmaster_tile15_unlockable = 1) {
-    if (%gridmaster_tile15_unlocked = 0) {
-        %gridmaster_tile15_unlocked = 1;
-        %gridmaster_tile15_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_103]
-if (%gridmaster_tile16_unlockable = 1) {
-    if (%gridmaster_tile16_unlocked = 0) {
-        %gridmaster_tile16_unlocked = 1;
-        %gridmaster_tile16_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_104]
-if (%gridmaster_tile17_unlockable = 1) {
-    if (%gridmaster_tile17_unlocked = 0) {
-        %gridmaster_tile17_unlocked = 1;
-        %gridmaster_tile17_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_105]
-if (%gridmaster_tile18_unlockable = 1) {
-    if (%gridmaster_tile18_unlocked = 0) {
-        %gridmaster_tile18_unlocked = 1;
-        %gridmaster_tile18_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_106]
-if (%gridmaster_tile19_unlockable = 1) {
-    if (%gridmaster_tile19_unlocked = 0) {
-        %gridmaster_tile19_unlocked = 1;
-        %gridmaster_tile19_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_107]
-if (%gridmaster_tile20_unlockable = 1) {
-    if (%gridmaster_tile20_unlocked = 0) {
-        %gridmaster_tile20_unlocked = 1;
-        %gridmaster_tile20_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_108]
-if (%gridmaster_tile21_unlockable = 1) {
-    if (%gridmaster_tile21_unlocked = 0) {
-        %gridmaster_tile21_unlocked = 1;
-        %gridmaster_tile21_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_109]
-if (%gridmaster_tile22_unlockable = 1) {
-    if (%gridmaster_tile22_unlocked = 0) {
-        %gridmaster_tile22_unlocked = 1;
-        %gridmaster_tile22_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_110]
-if (%gridmaster_tile23_unlockable = 1) {
-    if (%gridmaster_tile23_unlocked = 0) {
-        %gridmaster_tile23_unlocked = 1;
-        %gridmaster_tile23_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_111]
-if (%gridmaster_tile24_unlockable = 1) {
-    if (%gridmaster_tile24_unlocked = 0) {
-        %gridmaster_tile24_unlocked = 1;
-        %gridmaster_tile24_unlockable = 0;
-    }
-}
-
-[if_button,gridmaster:com_112]
-if (%gridmaster_tile25_unlockable = 1) {
-    if (%gridmaster_tile25_unlocked = 0) {
-        %gridmaster_tile25_unlocked = 1;
-        %gridmaster_tile25_unlockable = 0;
+        ~check_row1;
+        ~check_col1;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_113]
-if (%gridmaster_tile26_unlockable = 1) {
-    if (%gridmaster_tile26_unlocked = 0) {
-        %gridmaster_tile26_unlocked = 1;
-        %gridmaster_tile26_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 1));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 1));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 1));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 1));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 1));
+if (%gridmaster_tile1_unlocked = 0) {
+    if (%gridmaster_tile1_unlockable = 1) {
+        %gridmaster_tile1_unlocked = 1;
+        %gridmaster_tile1_unlockable = 0;
+        ~check_row1;
+        ~check_col2;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_114]
-if (%gridmaster_tile27_unlockable = 1) {
-    if (%gridmaster_tile27_unlocked = 0) {
-        %gridmaster_tile27_unlocked = 1;
-        %gridmaster_tile27_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 2));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 2));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 2));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 2));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 2));
+if (%gridmaster_tile2_unlocked = 0) {
+    if (%gridmaster_tile2_unlockable = 1) {
+        %gridmaster_tile2_unlocked = 1;
+        %gridmaster_tile2_unlockable = 0;
+        ~check_row1;
+        ~check_col3;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_115]
-if (%gridmaster_tile28_unlockable = 1) {
-    if (%gridmaster_tile28_unlocked = 0) {
-        %gridmaster_tile28_unlocked = 1;
-        %gridmaster_tile28_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 3));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 3));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 3));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 3));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 3));
+if (%gridmaster_tile3_unlocked = 0) {
+    if (%gridmaster_tile3_unlockable = 1) {
+        %gridmaster_tile3_unlocked = 1;
+        %gridmaster_tile3_unlockable = 0;
+        ~check_row1;
+        ~check_col4;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_116]
-if (%gridmaster_tile29_unlockable = 1) {
-    if (%gridmaster_tile29_unlocked = 0) {
-        %gridmaster_tile29_unlocked = 1;
-        %gridmaster_tile29_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 4));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 4));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 4));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 4));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 4));
+if (%gridmaster_tile4_unlocked = 0) {
+    if (%gridmaster_tile4_unlockable = 1) {
+        %gridmaster_tile4_unlocked = 1;
+        %gridmaster_tile4_unlockable = 0;
+        ~check_row1;
+        ~check_col5;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_117]
-if (%gridmaster_tile30_unlockable = 1) {
-    if (%gridmaster_tile30_unlocked = 0) {
-        %gridmaster_tile30_unlocked = 1;
-        %gridmaster_tile30_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 5));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 5));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 5));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 5));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 5));
+if (%gridmaster_tile5_unlocked = 0) {
+    if (%gridmaster_tile5_unlockable = 1) {
+        %gridmaster_tile5_unlocked = 1;
+        %gridmaster_tile5_unlockable = 0;
+        ~check_row1;
+        ~check_col6;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_118]
-if (%gridmaster_tile31_unlockable = 1) {
-    if (%gridmaster_tile31_unlocked = 0) {
-        %gridmaster_tile31_unlocked = 1;
-        %gridmaster_tile31_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 6));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 6));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 6));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 6));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 6));
+if (%gridmaster_tile6_unlocked = 0) {
+    if (%gridmaster_tile6_unlockable = 1) {
+        %gridmaster_tile6_unlocked = 1;
+        %gridmaster_tile6_unlockable = 0;
+        ~check_row1;
+        ~check_col7;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_119]
-if (%gridmaster_tile32_unlockable = 1) {
-    if (%gridmaster_tile32_unlocked = 0) {
-        %gridmaster_tile32_unlocked = 1;
-        %gridmaster_tile32_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 7));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 7));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 7));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 7));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 7));
+if (%gridmaster_tile7_unlocked = 0) {
+    if (%gridmaster_tile7_unlockable = 1) {
+        %gridmaster_tile7_unlocked = 1;
+        %gridmaster_tile7_unlockable = 0;
+        ~check_row2;
+        ~check_col1;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_120]
-if (%gridmaster_tile33_unlockable = 1) {
-    if (%gridmaster_tile33_unlocked = 0) {
-        %gridmaster_tile33_unlocked = 1;
-        %gridmaster_tile33_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 8));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 8));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 8));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 8));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 8));
+if (%gridmaster_tile8_unlocked = 0) {
+    if (%gridmaster_tile8_unlockable = 1) {
+        %gridmaster_tile8_unlocked = 1;
+        %gridmaster_tile8_unlockable = 0;
+        ~check_row2;
+        ~check_col2;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_121]
-if (%gridmaster_tile34_unlockable = 1) {
-    if (%gridmaster_tile34_unlocked = 0) {
-        %gridmaster_tile34_unlocked = 1;
-        %gridmaster_tile34_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 9));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 9));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 9));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 9));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 9));
+if (%gridmaster_tile9_unlocked = 0) {
+    if (%gridmaster_tile9_unlockable = 1) {
+        %gridmaster_tile9_unlocked = 1;
+        %gridmaster_tile9_unlockable = 0;
+        ~check_row2;
+        ~check_col3;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_122]
-if (%gridmaster_tile35_unlockable = 1) {
-    if (%gridmaster_tile35_unlocked = 0) {
-        %gridmaster_tile35_unlocked = 1;
-        %gridmaster_tile35_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 10));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 10));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 10));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 10));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 10));
+if (%gridmaster_tile10_unlocked = 0) {
+    if (%gridmaster_tile10_unlockable = 1) {
+        %gridmaster_tile10_unlocked = 1;
+        %gridmaster_tile10_unlockable = 0;
+        ~check_row2;
+        ~check_col4;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_123]
-if (%gridmaster_tile36_unlockable = 1) {
-    if (%gridmaster_tile36_unlocked = 0) {
-        %gridmaster_tile36_unlocked = 1;
-        %gridmaster_tile36_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 11));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 11));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 11));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 11));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 11));
+if (%gridmaster_tile11_unlocked = 0) {
+    if (%gridmaster_tile11_unlockable = 1) {
+        %gridmaster_tile11_unlocked = 1;
+        %gridmaster_tile11_unlockable = 0;
+        ~check_row2;
+        ~check_col5;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_124]
-if (%gridmaster_tile37_unlockable = 1) {
-    if (%gridmaster_tile37_unlocked = 0) {
-        %gridmaster_tile37_unlocked = 1;
-        %gridmaster_tile37_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 12));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 12));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 12));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 12));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 12));
+if (%gridmaster_tile12_unlocked = 0) {
+    if (%gridmaster_tile12_unlockable = 1) {
+        %gridmaster_tile12_unlocked = 1;
+        %gridmaster_tile12_unlockable = 0;
+        ~check_row2;
+        ~check_col6;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_125]
-if (%gridmaster_tile38_unlockable = 1) {
-    if (%gridmaster_tile38_unlocked = 0) {
-        %gridmaster_tile38_unlocked = 1;
-        %gridmaster_tile38_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 13));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 13));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 13));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 13));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 13));
+if (%gridmaster_tile13_unlocked = 0) {
+    if (%gridmaster_tile13_unlockable = 1) {
+        %gridmaster_tile13_unlocked = 1;
+        %gridmaster_tile13_unlockable = 0;
+        ~check_row2;
+        ~check_col7;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_126]
-if (%gridmaster_tile39_unlockable = 1) {
-    if (%gridmaster_tile39_unlocked = 0) {
-        %gridmaster_tile39_unlocked = 1;
-        %gridmaster_tile39_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 14));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 14));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 14));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 14));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 14));
+if (%gridmaster_tile14_unlocked = 0) {
+    if (%gridmaster_tile14_unlockable = 1) {
+        %gridmaster_tile14_unlocked = 1;
+        %gridmaster_tile14_unlockable = 0;
+        ~check_row3;
+        ~check_col1;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_127]
-if (%gridmaster_tile40_unlockable = 1) {
-    if (%gridmaster_tile40_unlocked = 0) {
-        %gridmaster_tile40_unlocked = 1;
-        %gridmaster_tile40_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 15));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 15));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 15));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 15));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 15));
+if (%gridmaster_tile15_unlocked = 0) {
+    if (%gridmaster_tile15_unlockable = 1) {
+        %gridmaster_tile15_unlocked = 1;
+        %gridmaster_tile15_unlockable = 0;
+        ~check_row3;
+        ~check_col2;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_128]
-if (%gridmaster_tile41_unlockable = 1) {
-    if (%gridmaster_tile41_unlocked = 0) {
-        %gridmaster_tile41_unlocked = 1;
-        %gridmaster_tile41_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 16));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 16));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 16));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 16));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 16));
+if (%gridmaster_tile16_unlocked = 0) {
+    if (%gridmaster_tile16_unlockable = 1) {
+        %gridmaster_tile16_unlocked = 1;
+        %gridmaster_tile16_unlockable = 0;
+        ~check_row3;
+        ~check_col3;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_129]
-if (%gridmaster_tile42_unlockable = 1) {
-    if (%gridmaster_tile42_unlocked = 0) {
-        %gridmaster_tile42_unlocked = 1;
-        %gridmaster_tile42_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 17));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 17));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 17));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 17));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 17));
+if (%gridmaster_tile17_unlocked = 0) {
+    if (%gridmaster_tile17_unlockable = 1) {
+        %gridmaster_tile17_unlocked = 1;
+        %gridmaster_tile17_unlockable = 0;
+        ~check_row3;
+        ~check_col4;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_130]
-if (%gridmaster_tile43_unlockable = 1) {
-    if (%gridmaster_tile43_unlocked = 0) {
-        %gridmaster_tile43_unlocked = 1;
-        %gridmaster_tile43_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 18));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 18));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 18));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 18));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 18));
+if (%gridmaster_tile18_unlocked = 0) {
+    if (%gridmaster_tile18_unlockable = 1) {
+        %gridmaster_tile18_unlocked = 1;
+        %gridmaster_tile18_unlockable = 0;
+        ~check_row3;
+        ~check_col5;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_131]
-if (%gridmaster_tile44_unlockable = 1) {
-    if (%gridmaster_tile44_unlocked = 0) {
-        %gridmaster_tile44_unlocked = 1;
-        %gridmaster_tile44_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 19));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 19));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 19));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 19));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 19));
+if (%gridmaster_tile19_unlocked = 0) {
+    if (%gridmaster_tile19_unlockable = 1) {
+        %gridmaster_tile19_unlocked = 1;
+        %gridmaster_tile19_unlockable = 0;
+        ~check_row3;
+        ~check_col6;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_132]
-if (%gridmaster_tile45_unlockable = 1) {
-    if (%gridmaster_tile45_unlocked = 0) {
-        %gridmaster_tile45_unlocked = 1;
-        %gridmaster_tile45_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 20));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 20));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 20));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 20));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 20));
+if (%gridmaster_tile20_unlocked = 0) {
+    if (%gridmaster_tile20_unlockable = 1) {
+        %gridmaster_tile20_unlocked = 1;
+        %gridmaster_tile20_unlockable = 0;
+        ~check_row3;
+        ~check_col7;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_133]
-if (%gridmaster_tile46_unlockable = 1) {
-    if (%gridmaster_tile46_unlocked = 0) {
-        %gridmaster_tile46_unlocked = 1;
-        %gridmaster_tile46_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 21));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 21));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 21));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 21));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 21));
+if (%gridmaster_tile21_unlocked = 0) {
+    if (%gridmaster_tile21_unlockable = 1) {
+        %gridmaster_tile21_unlocked = 1;
+        %gridmaster_tile21_unlockable = 0;
+        ~check_row4;
+        ~check_col1;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_134]
-if (%gridmaster_tile47_unlockable = 1) {
-    if (%gridmaster_tile47_unlocked = 0) {
-        %gridmaster_tile47_unlocked = 1;
-        %gridmaster_tile47_unlockable = 0;
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 22));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 22));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 22));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 22));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 22));
+if (%gridmaster_tile22_unlocked = 0) {
+    if (%gridmaster_tile22_unlockable = 1) {
+        %gridmaster_tile22_unlocked = 1;
+        %gridmaster_tile22_unlockable = 0;
+        ~check_row4;
+        ~check_col2;
+    } else {
+          mes("You have not completed this task yet.");
     }
 }
 
 [if_button,gridmaster:com_135]
-if (%gridmaster_tile48_unlockable = 1) {
-    if (%gridmaster_tile48_unlocked = 0) {
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 23));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 23));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 23));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 23));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 23));
+if (%gridmaster_tile23_unlocked = 0) {
+    if (%gridmaster_tile23_unlockable = 1) {
+        %gridmaster_tile23_unlocked = 1;
+        %gridmaster_tile23_unlockable = 0;
+        ~check_row4;
+        ~check_col3;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_136]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 24));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 24));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 24));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 24));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 24));
+if (%gridmaster_tile24_unlocked = 0) {
+    if (%gridmaster_tile24_unlockable = 1) {
+        %gridmaster_tile24_unlocked = 1;
+        %gridmaster_tile24_unlockable = 0;
+        ~check_row4;
+        ~check_col4;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_137]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 25));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 25));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 25));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 25));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 25));
+if (%gridmaster_tile25_unlocked = 0) {
+    if (%gridmaster_tile25_unlockable = 1) {
+        %gridmaster_tile25_unlocked = 1;
+        %gridmaster_tile25_unlockable = 0;
+        ~check_row4;
+        ~check_col5;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_138]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 26));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 26));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 26));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 26));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 26));
+if (%gridmaster_tile26_unlocked = 0) {
+    if (%gridmaster_tile26_unlockable = 1) {
+        %gridmaster_tile26_unlocked = 1;
+        %gridmaster_tile26_unlockable = 0;
+        ~check_row4;
+        ~check_col6;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_139]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 27));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 27));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 27));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 27));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 27));
+if (%gridmaster_tile27_unlocked = 0) {
+    if (%gridmaster_tile27_unlockable = 1) {
+        %gridmaster_tile27_unlocked = 1;
+        %gridmaster_tile27_unlockable = 0;
+        ~check_row4;
+        ~check_col7;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_140]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 28));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 28));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 28));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 28));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 28));
+if (%gridmaster_tile28_unlocked = 0) {
+    if (%gridmaster_tile28_unlockable = 1) {
+        %gridmaster_tile28_unlocked = 1;
+        %gridmaster_tile28_unlockable = 0;
+        ~check_row5;
+        ~check_col1;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_141]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 29));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 29));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 29));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 29));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 29));
+if (%gridmaster_tile29_unlocked = 0) {
+    if (%gridmaster_tile29_unlockable = 1) {
+        %gridmaster_tile29_unlocked = 1;
+        %gridmaster_tile29_unlockable = 0;
+        ~check_row5;
+        ~check_col2;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_142]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 30));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 30));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 30));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 30));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 30));
+if (%gridmaster_tile30_unlocked = 0) {
+    if (%gridmaster_tile30_unlockable = 1) {
+        %gridmaster_tile30_unlocked = 1;
+        %gridmaster_tile30_unlockable = 0;
+        ~check_row5;
+        ~check_col3;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_143]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 31));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 31));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 31));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 31));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 31));
+if (%gridmaster_tile31_unlocked = 0) {
+    if (%gridmaster_tile31_unlockable = 1) {
+        %gridmaster_tile31_unlocked = 1;
+        %gridmaster_tile31_unlockable = 0;
+        ~check_row5;
+        ~check_col4;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_144]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 32));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 32));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 32));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 32));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 32));
+if (%gridmaster_tile32_unlocked = 0) {
+    if (%gridmaster_tile32_unlockable = 1) {
+        %gridmaster_tile32_unlocked = 1;
+        %gridmaster_tile32_unlockable = 0;
+        ~check_row5;
+        ~check_col5;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_145]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 33));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 33));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 33));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 33));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 33));
+if (%gridmaster_tile33_unlocked = 0) {
+    if (%gridmaster_tile33_unlockable = 1) {
+        %gridmaster_tile33_unlocked = 1;
+        %gridmaster_tile33_unlockable = 0;
+        ~check_row5;
+        ~check_col6;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_146]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 34));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 34));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 34));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 34));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 34));
+if (%gridmaster_tile34_unlocked = 0) {
+    if (%gridmaster_tile34_unlockable = 1) {
+        %gridmaster_tile34_unlocked = 1;
+        %gridmaster_tile34_unlockable = 0;
+        ~check_row5;
+        ~check_col7;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_147]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 35));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 35));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 35));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 35));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 35));
+if (%gridmaster_tile35_unlocked = 0) {
+    if (%gridmaster_tile35_unlockable = 1) {
+        %gridmaster_tile35_unlocked = 1;
+        %gridmaster_tile35_unlockable = 0;
+        ~check_row6;
+        ~check_col1;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_148]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 36));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 36));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 36));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 36));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 36));
+if (%gridmaster_tile36_unlocked = 0) {
+    if (%gridmaster_tile36_unlockable = 1) {
+        %gridmaster_tile36_unlocked = 1;
+        %gridmaster_tile36_unlockable = 0;
+        ~check_row6;
+        ~check_col2;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_149]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 37));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 37));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 37));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 37));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 37));
+if (%gridmaster_tile37_unlocked = 0) {
+    if (%gridmaster_tile37_unlockable = 1) {
+        %gridmaster_tile37_unlocked = 1;
+        %gridmaster_tile37_unlockable = 0;
+        ~check_row6;
+        ~check_col3;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_150]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 38));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 38));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 38));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 38));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 38));
+if (%gridmaster_tile38_unlocked = 0) {
+    if (%gridmaster_tile38_unlockable = 1) {
+        %gridmaster_tile38_unlocked = 1;
+        %gridmaster_tile38_unlockable = 0;
+        ~check_row6;
+        ~check_col4;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_151]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 39));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 39));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 39));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 39));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 39));
+if (%gridmaster_tile39_unlocked = 0) {
+    if (%gridmaster_tile39_unlockable = 1) {
+        %gridmaster_tile39_unlocked = 1;
+        %gridmaster_tile39_unlockable = 0;
+        ~check_row6;
+        ~check_col5;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_152]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 40));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 40));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 40));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 40));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 40));
+if (%gridmaster_tile40_unlocked = 0) {
+    if (%gridmaster_tile40_unlockable = 1) {
+        %gridmaster_tile40_unlocked = 1;
+        %gridmaster_tile40_unlockable = 0;
+        ~check_row6;
+        ~check_col6;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_153]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 41));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 41));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 41));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 41));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 41));
+if (%gridmaster_tile41_unlocked = 0) {
+    if (%gridmaster_tile41_unlockable = 1) {
+        %gridmaster_tile41_unlocked = 1;
+        %gridmaster_tile41_unlockable = 0;
+        ~check_row6;
+        ~check_col7;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_154]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 42));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 42));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 42));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 42));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 42));
+if (%gridmaster_tile42_unlocked = 0) {
+    if (%gridmaster_tile42_unlockable = 1) {
+        %gridmaster_tile42_unlocked = 1;
+        %gridmaster_tile42_unlockable = 0;
+        ~check_row7;
+        ~check_col1;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_155]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 43));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 43));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 43));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 43));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 43));
+if (%gridmaster_tile43_unlocked = 0) {
+    if (%gridmaster_tile43_unlockable = 1) {
+        %gridmaster_tile43_unlocked = 1;
+        %gridmaster_tile43_unlockable = 0;
+        ~check_row7;
+        ~check_col2;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_156]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 44));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 44));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 44));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 44));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 44));
+if (%gridmaster_tile44_unlocked = 0) {
+    if (%gridmaster_tile44_unlockable = 1) {
+        %gridmaster_tile44_unlocked = 1;
+        %gridmaster_tile44_unlockable = 0;
+        ~check_row7;
+        ~check_col3;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_157]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 45));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 45));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 45));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 45));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 45));
+if (%gridmaster_tile45_unlocked = 0) {
+    if (%gridmaster_tile45_unlockable = 1) {
+        %gridmaster_tile45_unlocked = 1;
+        %gridmaster_tile45_unlockable = 0;
+        ~check_row7;
+        ~check_col4;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_158]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 46));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 46));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 46));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 46));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 46));
+if (%gridmaster_tile46_unlocked = 0) {
+    if (%gridmaster_tile46_unlockable = 1) {
+        %gridmaster_tile46_unlocked = 1;
+        %gridmaster_tile46_unlockable = 0;
+        ~check_row7;
+        ~check_col5;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_159]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 47));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 47));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 47));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 47));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 47));
+if (%gridmaster_tile47_unlocked = 0) {
+    if (%gridmaster_tile47_unlockable = 1) {
+        %gridmaster_tile47_unlocked = 1;
+        %gridmaster_tile47_unlockable = 0;
+        ~check_row7;
+        ~check_col6;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[if_button,gridmaster:com_160]
+if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 48));
+if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 48));
+if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 48));
+if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 48));
+if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 48));
+if (%gridmaster_tile48_unlocked = 0) {
+    if (%gridmaster_tile48_unlockable = 1) {
         %gridmaster_tile48_unlocked = 1;
         %gridmaster_tile48_unlockable = 0;
+        ~check_row7;
+        ~check_col7;
+    } else {
+          mes("You have not completed this task yet.");
+    }
+}
+
+[proc,check_row1]
+if (%gridmaster_tile0_unlocked = 1 & %gridmaster_tile1_unlocked = 1 & %gridmaster_tile2_unlocked = 1 & %gridmaster_tile3_unlocked = 1 & %gridmaster_tile4_unlocked = 1 & %gridmaster_tile5_unlocked = 1 & %gridmaster_tile6_unlocked = 1) {
+    %gridmaster_reward_row1_unlockable = 1;
+}
+
+[proc,check_row2]
+if (%gridmaster_tile7_unlocked = 1 & %gridmaster_tile8_unlocked = 1 & %gridmaster_tile9_unlocked = 1 & %gridmaster_tile10_unlocked = 1 & %gridmaster_tile11_unlocked = 1 & %gridmaster_tile12_unlocked = 1 & %gridmaster_tile13_unlocked = 1) {
+    %gridmaster_reward_row2_unlockable = 1;
+}
+
+[proc,check_row3]
+if (%gridmaster_tile14_unlocked = 1 & %gridmaster_tile15_unlocked = 1 & %gridmaster_tile16_unlocked = 1 & %gridmaster_tile17_unlocked = 1 & %gridmaster_tile18_unlocked = 1 & %gridmaster_tile19_unlocked = 1 & %gridmaster_tile20_unlocked = 1) {
+    %gridmaster_reward_row3_unlockable = 1;
+}
+
+[proc,check_row4]
+if (%gridmaster_tile21_unlocked = 1 & %gridmaster_tile22_unlocked = 1 & %gridmaster_tile23_unlocked = 1 & %gridmaster_tile24_unlocked = 1 & %gridmaster_tile25_unlocked = 1 & %gridmaster_tile26_unlocked = 1 & %gridmaster_tile27_unlocked = 1) {
+    %gridmaster_reward_row4_unlockable = 1;
+}
+
+[proc,check_row5]
+if (%gridmaster_tile28_unlocked = 1 & %gridmaster_tile29_unlocked = 1 & %gridmaster_tile30_unlocked = 1 & %gridmaster_tile31_unlocked = 1 & %gridmaster_tile32_unlocked = 1 & %gridmaster_tile33_unlocked = 1 & %gridmaster_tile34_unlocked = 1) {
+    %gridmaster_reward_row5_unlockable = 1;
+}
+
+[proc,check_row6]
+if (%gridmaster_tile35_unlocked = 1 & %gridmaster_tile36_unlocked = 1 & %gridmaster_tile37_unlocked = 1 & %gridmaster_tile38_unlocked = 1 & %gridmaster_tile39_unlocked = 1 & %gridmaster_tile40_unlocked = 1 & %gridmaster_tile41_unlocked = 1) {
+    %gridmaster_reward_row6_unlockable = 1;
+}
+
+[proc,check_row7]
+if (%gridmaster_tile42_unlocked = 1 & %gridmaster_tile43_unlocked = 1 & %gridmaster_tile44_unlocked = 1 & %gridmaster_tile45_unlocked = 1 & %gridmaster_tile46_unlocked = 1 & %gridmaster_tile47_unlocked = 1 & %gridmaster_tile48_unlocked = 1) {
+    %gridmaster_reward_row7_unlockable = 1;
+}
+
+[proc,check_col1]
+if (%gridmaster_tile0_unlocked = 1 & %gridmaster_tile7_unlocked = 1 & %gridmaster_tile14_unlocked = 1 & %gridmaster_tile21_unlocked = 1 & %gridmaster_tile28_unlocked = 1 & %gridmaster_tile35_unlocked = 1 & %gridmaster_tile42_unlocked = 1) {
+    %gridmaster_reward_col1_unlockable = 1;
+}
+
+[proc,check_col2]
+if (%gridmaster_tile1_unlocked = 1 & %gridmaster_tile8_unlocked = 1 & %gridmaster_tile15_unlocked = 1 & %gridmaster_tile22_unlocked = 1 & %gridmaster_tile29_unlocked = 1 & %gridmaster_tile36_unlocked = 1 & %gridmaster_tile43_unlocked = 1) {
+    %gridmaster_reward_col2_unlockable = 1;
+}
+
+[proc,check_col3]
+if (%gridmaster_tile2_unlocked = 1 & %gridmaster_tile9_unlocked = 1 & %gridmaster_tile16_unlocked = 1 & %gridmaster_tile23_unlocked = 1 & %gridmaster_tile30_unlocked = 1 & %gridmaster_tile37_unlocked = 1 & %gridmaster_tile44_unlocked = 1) {
+    %gridmaster_reward_col3_unlockable = 1;
+}
+
+[proc,check_col4]
+if (%gridmaster_tile3_unlocked = 1 & %gridmaster_tile10_unlocked = 1 & %gridmaster_tile17_unlocked = 1 & %gridmaster_tile24_unlocked = 1 & %gridmaster_tile31_unlocked = 1 & %gridmaster_tile38_unlocked = 1 & %gridmaster_tile45_unlocked = 1) {
+    %gridmaster_reward_col4_unlockable = 1;
+}
+
+[proc,check_col5]
+if (%gridmaster_tile4_unlocked = 1 & %gridmaster_tile11_unlocked = 1 & %gridmaster_tile18_unlocked = 1 & %gridmaster_tile25_unlocked = 1 & %gridmaster_tile32_unlocked = 1 & %gridmaster_tile39_unlocked = 1 & %gridmaster_tile46_unlocked = 1) {
+    %gridmaster_reward_col5_unlockable = 1;
+}
+
+[proc,check_col6]
+if (%gridmaster_tile5_unlocked = 1 & %gridmaster_tile12_unlocked = 1 & %gridmaster_tile19_unlocked = 1 & %gridmaster_tile26_unlocked = 1 & %gridmaster_tile33_unlocked = 1 & %gridmaster_tile40_unlocked = 1 & %gridmaster_tile47_unlocked = 1) {
+    %gridmaster_reward_col6_unlockable = 1;
+}
+
+[proc,check_col7]
+if (%gridmaster_tile6_unlocked = 1 & %gridmaster_tile13_unlocked = 1 & %gridmaster_tile20_unlocked = 1 & %gridmaster_tile27_unlocked = 1 & %gridmaster_tile34_unlocked = 1 & %gridmaster_tile41_unlocked = 1 & %gridmaster_tile48_unlocked = 1) {
+    %gridmaster_reward_col7_unlockable = 1;
+}
+
+[if_button,gridmaster:com_210]
+if (%gridmaster_reward_row1_unlocked = 0) {
+    if (%gridmaster_reward_row1_unlockable = 1) {
+        %gridmaster_reward_row1_unlocked = 1;
+        %gridmaster_reward_row1_unlockable = 0;
+    } else {
+          mes("You have not completed this row yet.");
+    }
+}
+
+[if_button,gridmaster:com_211]
+if (%gridmaster_reward_row2_unlocked = 0) {
+    if (%gridmaster_reward_row2_unlockable = 1) {
+        %gridmaster_reward_row2_unlocked = 1;
+        %gridmaster_reward_row2_unlockable = 0;
+    } else {
+          mes("You have not completed this row yet.");
+    }
+}
+
+[if_button,gridmaster:com_212]
+if (%gridmaster_reward_row3_unlocked = 0) {
+    if (%gridmaster_reward_row3_unlockable = 1) {
+        %gridmaster_reward_row3_unlocked = 1;
+        %gridmaster_reward_row3_unlockable = 0;
+    } else {
+          mes("You have not completed this row yet.");
+    }
+}
+
+[if_button,gridmaster:com_213]
+if (%gridmaster_reward_row4_unlocked = 0) {
+    if (%gridmaster_reward_row4_unlockable = 1) {
+        %gridmaster_reward_row4_unlocked = 1;
+        %gridmaster_reward_row4_unlockable = 0;
+    } else {
+          mes("You have not completed this row yet.");
+    }
+}
+
+[if_button,gridmaster:com_214]
+if (%gridmaster_reward_row5_unlocked = 0) {
+    if (%gridmaster_reward_row5_unlockable = 1) {
+        %gridmaster_reward_row5_unlocked = 1;
+        %gridmaster_reward_row5_unlockable = 0;
+    } else {
+          mes("You have not completed this row yet.");
+    }
+}
+
+[if_button,gridmaster:com_215]
+if (%gridmaster_reward_row6_unlocked = 0) {
+    if (%gridmaster_reward_row6_unlockable = 1) {
+        %gridmaster_reward_row6_unlocked = 1;
+        %gridmaster_reward_row6_unlockable = 0;
+    } else {
+          mes("You have not completed this row yet.");
+    }
+}
+
+[if_button,gridmaster:com_216]
+if (%gridmaster_reward_row7_unlocked = 0) {
+    if (%gridmaster_reward_row7_unlockable = 1) {
+        %gridmaster_reward_row7_unlocked = 1;
+        %gridmaster_reward_row7_unlockable = 0;
+    } else {
+          mes("You have not completed this row yet.");
+    }
+}
+
+[if_button,gridmaster:com_217]
+if (%gridmaster_reward_col1_unlocked = 0) {
+    if (%gridmaster_reward_col1_unlockable = 1) {
+        %gridmaster_reward_col1_unlocked = 1;
+        %gridmaster_reward_col1_unlockable = 0;
+    } else {
+          mes("You have not completed this column yet.");
+    }
+}
+
+[if_button,gridmaster:com_218]
+if (%gridmaster_reward_col2_unlocked = 0) {
+    if (%gridmaster_reward_col2_unlockable = 1) {
+        %gridmaster_reward_col2_unlocked = 1;
+        %gridmaster_reward_col2_unlockable = 0;
+    } else {
+          mes("You have not completed this column yet.");
+    }
+}
+
+[if_button,gridmaster:com_219]
+if (%gridmaster_reward_col3_unlocked = 0) {
+    if (%gridmaster_reward_col3_unlockable = 1) {
+        %gridmaster_reward_col3_unlocked = 1;
+        %gridmaster_reward_col3_unlockable = 0;
+    } else {
+          mes("You have not completed this column yet.");
+    }
+}
+
+[if_button,gridmaster:com_220]
+if (%gridmaster_reward_col4_unlocked = 0) {
+    if (%gridmaster_reward_col4_unlockable = 1) {
+        %gridmaster_reward_col4_unlocked = 1;
+        %gridmaster_reward_col4_unlockable = 0;
+    } else {
+          mes("You have not completed this column yet.");
+    }
+}
+
+[if_button,gridmaster:com_221]
+if (%gridmaster_reward_col5_unlocked = 0) {
+    if (%gridmaster_reward_col5_unlockable = 1) {
+        %gridmaster_reward_col5_unlocked = 1;
+        %gridmaster_reward_col5_unlockable = 0;
+    } else {
+          mes("You have not completed this column yet.");
+    }
+}
+
+[if_button,gridmaster:com_222]
+if (%gridmaster_reward_col6_unlocked = 0) {
+    if (%gridmaster_reward_col6_unlockable = 1) {
+        %gridmaster_reward_col6_unlocked = 1;
+        %gridmaster_reward_col6_unlockable = 0;
+    } else {
+          mes("You have not completed this column yet.");
+    }
+}
+
+[if_button,gridmaster:com_223]
+if (%gridmaster_reward_col7_unlocked = 0) {
+    if (%gridmaster_reward_col7_unlockable = 1) {
+        %gridmaster_reward_col7_unlocked = 1;
+        %gridmaster_reward_col7_unlockable = 0;
+    } else {
+          mes("You have not completed this column yet.");
     }
 }
 

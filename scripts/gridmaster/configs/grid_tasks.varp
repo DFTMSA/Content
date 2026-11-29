@@ -16,9 +16,6 @@ scope=perm
 [gridtask_mine_gemstone]
 scope=perm
 
-[gridtask_chop_oak_logs]
-scope=perm
-
 [gridtask_catch_anchovies]
 scope=perm
 
@@ -29,6 +26,9 @@ scope=perm
 scope=perm
 
 [gridtask_cook_manta_ray]
+scope=perm
+
+[gridtask_chop_oak_logs]
 scope=perm
 
 [gridtask_craft_orb]
@@ -109,12 +109,6 @@ scope=perm
 [gridtask_equip_god_rune_armour]
 scope=perm
 
-[gridtask_enter_zanaris]
-scope=perm
-
-[gridtask_place_dwarf_cannon]
-scope=perm
-
 [gridtask_use_coal_truck]
 scope=perm
 
@@ -136,6 +130,12 @@ scope=perm
 [gridtask_open_sinister_chest]
 scope=perm
 
+[gridtask_enter_zanaris]
+scope=perm
+
+[gridtask_place_dwarf_cannon]
+scope=perm
+
 [gridtask_win_target_practice]
 scope=perm
 
@@ -144,3 +144,4 @@ scope=perm
 
 [gridtask_complete_medium_clue]
 scope=perm
+
