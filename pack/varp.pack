@@ -472,3 +472,7 @@
 471=gridmaster_current_task
 472=gridmaster_current_reward
 473=gridmaster_current_reward1
+474=gridmaster_xp_multiplier
+475=gridmaster_combat_mastery
+476=gridmaster_tasks_unlocked
+477=gridmaster_tasks_completed

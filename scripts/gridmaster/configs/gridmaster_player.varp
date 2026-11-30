@@ -1,0 +1,12 @@
+[gridmaster_xp_multiplier]
+scope=perm
+transmit=yes
+
+[gridmaster_combat_mastery]
+scope=perm
+transmit=yes
+
+[gridmaster_tasks_completed]
+scope=perm
+transmit=yes
+
