@@ -279,6 +279,7 @@ switch_int($tile_id) {
         if (%gridmaster_tile48_unlockable = 0) %gridmaster_tile48_unlockable = 1;
 }
 mes("You completed a gridmaster task: <$message>.");
+midi_jingle(^dice_win_jingle, ^dice_win_jingle_millis);
 
 [if_button,gridmaster:com_112]
 if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 0));
