@@ -2208,7 +2208,6 @@ graphic=gridmaster_rewards,0
 activegraphic=gridmaster_rewards,0
 script1op1=pushvar,gridmaster_reward_row1_unlockable
 script1=eq,1
-buttontype=normal
 
 [com_162]
 type=graphic
@@ -2216,11 +2215,10 @@ x=18
 y=71
 width=36
 height=36
-graphic=gridmaster_rewards,1
-activegraphic=gridmaster_rewards,1
+graphic=gridmaster_rewards,0
+activegraphic=gridmaster_rewards,0
 script1op1=pushvar,gridmaster_reward_row2_unlockable
 script1=eq,1
-buttontype=normal
 
 [com_163]
 type=graphic
@@ -2228,11 +2226,10 @@ x=18
 y=107
 width=36
 height=36
-graphic=gridmaster_rewards,2
-activegraphic=gridmaster_rewards,2
+graphic=gridmaster_rewards,1
+activegraphic=gridmaster_rewards,1
 script1op1=pushvar,gridmaster_reward_row3_unlockable
 script1=eq,1
-buttontype=normal
 
 [com_164]
 type=graphic
@@ -2240,11 +2237,10 @@ x=18
 y=143
 width=36
 height=36
-graphic=gridmaster_rewards,3
-activegraphic=gridmaster_rewards,3
+graphic=gridmaster_rewards,0
+activegraphic=gridmaster_rewards,0
 script1op1=pushvar,gridmaster_reward_row4_unlockable
 script1=eq,1
-buttontype=normal
 
 [com_165]
 type=graphic
@@ -2252,11 +2248,10 @@ x=18
 y=179
 width=36
 height=36
-graphic=gridmaster_rewards,4
-activegraphic=gridmaster_rewards,4
+graphic=gridmaster_rewards,1
+activegraphic=gridmaster_rewards,1
 script1op1=pushvar,gridmaster_reward_row5_unlockable
 script1=eq,1
-buttontype=normal
 
 [com_166]
 type=graphic
@@ -2264,11 +2259,10 @@ x=18
 y=215
 width=36
 height=36
-graphic=gridmaster_rewards,5
-activegraphic=gridmaster_rewards,5
+graphic=gridmaster_rewards,0
+activegraphic=gridmaster_rewards,0
 script1op1=pushvar,gridmaster_reward_row6_unlockable
 script1=eq,1
-buttontype=normal
 
 [com_167]
 type=graphic
@@ -2276,11 +2270,10 @@ x=18
 y=251
 width=36
 height=36
-graphic=gridmaster_rewards,6
-activegraphic=gridmaster_rewards,6
+graphic=gridmaster_rewards,0
+activegraphic=gridmaster_rewards,0
 script1op1=pushvar,gridmaster_reward_row7_unlockable
 script1=eq,1
-buttontype=normal
 
 [com_168]
 type=graphic
@@ -2288,11 +2281,10 @@ x=59
 y=292
 width=36
 height=36
-graphic=gridmaster_rewards,7
-activegraphic=gridmaster_rewards,7
+graphic=gridmaster_rewards,0
+activegraphic=gridmaster_rewards,0
 script1op1=pushvar,gridmaster_reward_col1_unlockable
 script1=eq,1
-buttontype=normal
 
 [com_169]
 type=graphic
@@ -2300,11 +2292,10 @@ x=95
 y=292
 width=36
 height=36
-graphic=gridmaster_rewards,8
-activegraphic=gridmaster_rewards,8
+graphic=gridmaster_rewards,0
+activegraphic=gridmaster_rewards,0
 script1op1=pushvar,gridmaster_reward_col2_unlockable
 script1=eq,1
-buttontype=normal
 
 [com_170]
 type=graphic
@@ -2312,11 +2303,10 @@ x=131
 y=292
 width=36
 height=36
-graphic=gridmaster_rewards,9
-activegraphic=gridmaster_rewards,9
+graphic=gridmaster_rewards,1
+activegraphic=gridmaster_rewards,1
 script1op1=pushvar,gridmaster_reward_col3_unlockable
 script1=eq,1
-buttontype=normal
 
 [com_171]
 type=graphic
@@ -2324,11 +2314,10 @@ x=167
 y=292
 width=36
 height=36
-graphic=gridmaster_rewards,10
-activegraphic=gridmaster_rewards,10
+graphic=gridmaster_rewards,0
+activegraphic=gridmaster_rewards,0
 script1op1=pushvar,gridmaster_reward_col4_unlockable
 script1=eq,1
-buttontype=normal
 
 [com_172]
 type=graphic
@@ -2336,11 +2325,10 @@ x=203
 y=292
 width=36
 height=36
-graphic=gridmaster_rewards,11
-activegraphic=gridmaster_rewards,11
+graphic=gridmaster_rewards,1
+activegraphic=gridmaster_rewards,1
 script1op1=pushvar,gridmaster_reward_col5_unlockable
 script1=eq,1
-buttontype=normal
 
 [com_173]
 type=graphic
@@ -2348,11 +2336,10 @@ x=239
 y=292
 width=36
 height=36
-graphic=gridmaster_rewards,12
-activegraphic=gridmaster_rewards,12
+graphic=gridmaster_rewards,0
+activegraphic=gridmaster_rewards,0
 script1op1=pushvar,gridmaster_reward_col6_unlockable
 script1=eq,1
-buttontype=normal
 
 [com_174]
 type=graphic
@@ -2360,11 +2347,10 @@ x=275
 y=292
 width=36
 height=36
-graphic=gridmaster_rewards,13
-activegraphic=gridmaster_rewards,13
+graphic=gridmaster_rewards,0
+activegraphic=gridmaster_rewards,0
 script1op1=pushvar,gridmaster_reward_col7_unlockable
 script1=eq,1
-buttontype=normal
 
 [com_175]
 type=text
@@ -2388,7 +2374,7 @@ colour=0xF99B15
 font=p12
 shadowed=yes
 
-[tiles_unlocked]
+[tasks_completed]
 type=text
 x=434
 y=68

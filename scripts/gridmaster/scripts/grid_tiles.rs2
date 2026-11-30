@@ -101,8 +101,8 @@ switch_int($tile_id) {
 }
 mes("You completed a gridmaster task: <$message>.");
 midi_jingle(^dice_win_jingle, ^dice_win_jingle_millis);
-%gridmaster_tiles_unlocked = calc(%gridmaster_tiles_unlocked + 1);
-if_settext(gridmaster:tiles_unlocked, "<%gridmaster_tasks_completed>/49");
+%gridmaster_tasks_completed = calc(%gridmaster_tasks_completed + 1);
+if_settext(gridmaster:tasks_completed, "<tostring(%gridmaster_tasks_completed)>/49");
 
 [if_button,gridmaster:tile_0]
 if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 0));
@@ -114,7 +114,7 @@ if (%gridmaster_tile0_unlocked = 0) {
     if (%gridmaster_tile0_unlockable = 1) {
         %gridmaster_tile0_unlocked = 1;
         %gridmaster_tile0_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile0);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 0));
         ~check_row1;
         ~check_col1;
     }
@@ -130,7 +130,7 @@ if (%gridmaster_tile1_unlocked = 0) {
     if (%gridmaster_tile1_unlockable = 1) {
         %gridmaster_tile1_unlocked = 1;
         %gridmaster_tile1_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile1);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 1));
         ~check_row1;
         ~check_col2;
     }
@@ -146,7 +146,7 @@ if (%gridmaster_tile2_unlocked = 0) {
     if (%gridmaster_tile2_unlockable = 1) {
         %gridmaster_tile2_unlocked = 1;
         %gridmaster_tile2_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile2);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 2));
         ~check_row1;
         ~check_col3;
     }
@@ -162,7 +162,7 @@ if (%gridmaster_tile3_unlocked = 0) {
     if (%gridmaster_tile3_unlockable = 1) {
         %gridmaster_tile3_unlocked = 1;
         %gridmaster_tile3_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile3);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 3));
         ~check_row1;
         ~check_col4;
     }
@@ -178,7 +178,7 @@ if (%gridmaster_tile4_unlocked = 0) {
     if (%gridmaster_tile4_unlockable = 1) {
         %gridmaster_tile4_unlocked = 1;
         %gridmaster_tile4_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile4);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 4));
         ~check_row1;
         ~check_col5;
     }
@@ -194,7 +194,7 @@ if (%gridmaster_tile5_unlocked = 0) {
     if (%gridmaster_tile5_unlockable = 1) {
         %gridmaster_tile5_unlocked = 1;
         %gridmaster_tile5_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile5);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 5));
         ~check_row1;
         ~check_col6;
     }
@@ -210,7 +210,7 @@ if (%gridmaster_tile6_unlocked = 0) {
     if (%gridmaster_tile6_unlockable = 1) {
         %gridmaster_tile6_unlocked = 1;
         %gridmaster_tile6_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile6);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 6));
         ~check_row1;
         ~check_col7;
     }
@@ -226,7 +226,7 @@ if (%gridmaster_tile7_unlocked = 0) {
     if (%gridmaster_tile7_unlockable = 1) {
         %gridmaster_tile7_unlocked = 1;
         %gridmaster_tile7_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile7);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 7));
         ~check_row2;
         ~check_col1;
     }
@@ -242,7 +242,7 @@ if (%gridmaster_tile8_unlocked = 0) {
     if (%gridmaster_tile8_unlockable = 1) {
         %gridmaster_tile8_unlocked = 1;
         %gridmaster_tile8_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile8);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 8));
         ~check_row2;
         ~check_col2;
     }
@@ -258,7 +258,7 @@ if (%gridmaster_tile9_unlocked = 0) {
     if (%gridmaster_tile9_unlockable = 1) {
         %gridmaster_tile9_unlocked = 1;
         %gridmaster_tile9_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile9);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 9));
         ~check_row2;
         ~check_col3;
     }
@@ -274,7 +274,7 @@ if (%gridmaster_tile10_unlocked = 0) {
     if (%gridmaster_tile10_unlockable = 1) {
         %gridmaster_tile10_unlocked = 1;
         %gridmaster_tile10_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile10);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 10));
         ~check_row2;
         ~check_col4;
     }
@@ -290,7 +290,7 @@ if (%gridmaster_tile11_unlocked = 0) {
     if (%gridmaster_tile11_unlockable = 1) {
         %gridmaster_tile11_unlocked = 1;
         %gridmaster_tile11_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile11);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 11));
         ~check_row2;
         ~check_col5;
     }
@@ -306,7 +306,7 @@ if (%gridmaster_tile12_unlocked = 0) {
     if (%gridmaster_tile12_unlockable = 1) {
         %gridmaster_tile12_unlocked = 1;
         %gridmaster_tile12_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile12);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 12));
         ~check_row2;
         ~check_col6;
     }
@@ -322,7 +322,7 @@ if (%gridmaster_tile13_unlocked = 0) {
     if (%gridmaster_tile13_unlockable = 1) {
         %gridmaster_tile13_unlocked = 1;
         %gridmaster_tile13_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile13);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 13));
         ~check_row2;
         ~check_col7;
     }
@@ -338,7 +338,7 @@ if (%gridmaster_tile14_unlocked = 0) {
     if (%gridmaster_tile14_unlockable = 1) {
         %gridmaster_tile14_unlocked = 1;
         %gridmaster_tile14_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile14);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 14));
         ~check_row3;
         ~check_col1;
     }
@@ -354,7 +354,7 @@ if (%gridmaster_tile15_unlocked = 0) {
     if (%gridmaster_tile15_unlockable = 1) {
         %gridmaster_tile15_unlocked = 1;
         %gridmaster_tile15_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile15);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 15));
         ~check_row3;
         ~check_col2;
     }
@@ -370,7 +370,7 @@ if (%gridmaster_tile16_unlocked = 0) {
     if (%gridmaster_tile16_unlockable = 1) {
         %gridmaster_tile16_unlocked = 1;
         %gridmaster_tile16_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile16);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 16));
         ~check_row3;
         ~check_col3;
     }
@@ -386,7 +386,7 @@ if (%gridmaster_tile17_unlocked = 0) {
     if (%gridmaster_tile17_unlockable = 1) {
         %gridmaster_tile17_unlocked = 1;
         %gridmaster_tile17_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile17);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 17));
         ~check_row3;
         ~check_col4;
     }
@@ -402,7 +402,7 @@ if (%gridmaster_tile18_unlocked = 0) {
     if (%gridmaster_tile18_unlockable = 1) {
         %gridmaster_tile18_unlocked = 1;
         %gridmaster_tile18_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile18);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 18));
         ~check_row3;
         ~check_col5;
     }
@@ -418,7 +418,7 @@ if (%gridmaster_tile19_unlocked = 0) {
     if (%gridmaster_tile19_unlockable = 1) {
         %gridmaster_tile19_unlocked = 1;
         %gridmaster_tile19_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile19);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 19));
         ~check_row3;
         ~check_col6;
     }
@@ -434,7 +434,7 @@ if (%gridmaster_tile20_unlocked = 0) {
     if (%gridmaster_tile20_unlockable = 1) {
         %gridmaster_tile20_unlocked = 1;
         %gridmaster_tile20_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile20);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 20));
         ~check_row3;
         ~check_col7;
     }
@@ -450,7 +450,7 @@ if (%gridmaster_tile21_unlocked = 0) {
     if (%gridmaster_tile21_unlockable = 1) {
         %gridmaster_tile21_unlocked = 1;
         %gridmaster_tile21_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile21);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 21));
         ~check_row4;
         ~check_col1;
     }
@@ -466,7 +466,7 @@ if (%gridmaster_tile22_unlocked = 0) {
     if (%gridmaster_tile22_unlockable = 1) {
         %gridmaster_tile22_unlocked = 1;
         %gridmaster_tile22_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile22);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 22));
         ~check_row4;
         ~check_col2;
     }
@@ -482,7 +482,7 @@ if (%gridmaster_tile23_unlocked = 0) {
     if (%gridmaster_tile23_unlockable = 1) {
         %gridmaster_tile23_unlocked = 1;
         %gridmaster_tile23_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile23);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 23));
         ~check_row4;
         ~check_col3;
     }
@@ -498,7 +498,7 @@ if (%gridmaster_tile24_unlocked = 0) {
     if (%gridmaster_tile24_unlockable = 1) {
         %gridmaster_tile24_unlocked = 1;
         %gridmaster_tile24_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile24);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 24));
         ~check_row4;
         ~check_col4;
     }
@@ -514,7 +514,7 @@ if (%gridmaster_tile25_unlocked = 0) {
     if (%gridmaster_tile25_unlockable = 1) {
         %gridmaster_tile25_unlocked = 1;
         %gridmaster_tile25_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile25);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 25));
         ~check_row4;
         ~check_col5;
     }
@@ -530,7 +530,7 @@ if (%gridmaster_tile26_unlocked = 0) {
     if (%gridmaster_tile26_unlockable = 1) {
         %gridmaster_tile26_unlocked = 1;
         %gridmaster_tile26_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile26);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 26));
         ~check_row4;
         ~check_col6;
     }
@@ -546,7 +546,7 @@ if (%gridmaster_tile27_unlocked = 0) {
     if (%gridmaster_tile27_unlockable = 1) {
         %gridmaster_tile27_unlocked = 1;
         %gridmaster_tile27_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile27);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 27));
         ~check_row4;
         ~check_col7;
     }
@@ -562,7 +562,7 @@ if (%gridmaster_tile28_unlocked = 0) {
     if (%gridmaster_tile28_unlockable = 1) {
         %gridmaster_tile28_unlocked = 1;
         %gridmaster_tile28_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile28);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 28));
         ~check_row5;
         ~check_col1;
     }
@@ -578,7 +578,7 @@ if (%gridmaster_tile29_unlocked = 0) {
     if (%gridmaster_tile29_unlockable = 1) {
         %gridmaster_tile29_unlocked = 1;
         %gridmaster_tile29_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile29);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 29));
         ~check_row5;
         ~check_col2;
     }
@@ -594,7 +594,7 @@ if (%gridmaster_tile30_unlocked = 0) {
     if (%gridmaster_tile30_unlockable = 1) {
         %gridmaster_tile30_unlocked = 1;
         %gridmaster_tile30_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile30);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 30));
         ~check_row5;
         ~check_col3;
     }
@@ -610,7 +610,7 @@ if (%gridmaster_tile31_unlocked = 0) {
     if (%gridmaster_tile31_unlockable = 1) {
         %gridmaster_tile31_unlocked = 1;
         %gridmaster_tile31_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile31);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 31));
         ~check_row5;
         ~check_col4;
     }
@@ -626,7 +626,7 @@ if (%gridmaster_tile32_unlocked = 0) {
     if (%gridmaster_tile32_unlockable = 1) {
         %gridmaster_tile32_unlocked = 1;
         %gridmaster_tile32_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile32);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 32));
         ~check_row5;
         ~check_col5;
     }
@@ -642,7 +642,7 @@ if (%gridmaster_tile33_unlocked = 0) {
     if (%gridmaster_tile33_unlockable = 1) {
         %gridmaster_tile33_unlocked = 1;
         %gridmaster_tile33_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile33);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 33));
         ~check_row5;
         ~check_col6;
     }
@@ -658,7 +658,7 @@ if (%gridmaster_tile34_unlocked = 0) {
     if (%gridmaster_tile34_unlockable = 1) {
         %gridmaster_tile34_unlocked = 1;
         %gridmaster_tile34_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile34);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 34));
         ~check_row5;
         ~check_col7;
     }
@@ -674,7 +674,7 @@ if (%gridmaster_tile35_unlocked = 0) {
     if (%gridmaster_tile35_unlockable = 1) {
         %gridmaster_tile35_unlocked = 1;
         %gridmaster_tile35_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile35);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 35));
         ~check_row6;
         ~check_col1;
     }
@@ -690,7 +690,7 @@ if (%gridmaster_tile36_unlocked = 0) {
     if (%gridmaster_tile36_unlockable = 1) {
         %gridmaster_tile36_unlocked = 1;
         %gridmaster_tile36_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile36);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 36));
         ~check_row6;
         ~check_col2;
     }
@@ -706,7 +706,7 @@ if (%gridmaster_tile37_unlocked = 0) {
     if (%gridmaster_tile37_unlockable = 1) {
         %gridmaster_tile37_unlocked = 1;
         %gridmaster_tile37_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile37);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 37));
         ~check_row6;
         ~check_col3;
     }
@@ -722,7 +722,7 @@ if (%gridmaster_tile38_unlocked = 0) {
     if (%gridmaster_tile38_unlockable = 1) {
         %gridmaster_tile38_unlocked = 1;
         %gridmaster_tile38_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile38);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 38));
         ~check_row6;
         ~check_col4;
     }
@@ -738,7 +738,7 @@ if (%gridmaster_tile39_unlocked = 0) {
     if (%gridmaster_tile39_unlockable = 1) {
         %gridmaster_tile39_unlocked = 1;
         %gridmaster_tile39_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile39);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 39));
         ~check_row6;
         ~check_col5;
     }
@@ -754,7 +754,7 @@ if (%gridmaster_tile40_unlocked = 0) {
     if (%gridmaster_tile40_unlockable = 1) {
         %gridmaster_tile40_unlocked = 1;
         %gridmaster_tile40_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile40);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 40));
         ~check_row6;
         ~check_col6;
     }
@@ -770,7 +770,7 @@ if (%gridmaster_tile41_unlocked = 0) {
     if (%gridmaster_tile41_unlockable = 1) {
         %gridmaster_tile41_unlocked = 1;
         %gridmaster_tile41_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile41);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 41));
         ~check_row6;
         ~check_col7;
     }
@@ -786,7 +786,7 @@ if (%gridmaster_tile42_unlocked = 0) {
     if (%gridmaster_tile42_unlockable = 1) {
         %gridmaster_tile42_unlocked = 1;
         %gridmaster_tile42_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile42);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 42));
         ~check_row7;
         ~check_col1;
     }
@@ -802,7 +802,7 @@ if (%gridmaster_tile43_unlocked = 0) {
     if (%gridmaster_tile43_unlockable = 1) {
         %gridmaster_tile43_unlocked = 1;
         %gridmaster_tile43_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile43);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 43));
         ~check_row7;
         ~check_col2;
     }
@@ -818,7 +818,7 @@ if (%gridmaster_tile44_unlocked = 0) {
     if (%gridmaster_tile44_unlockable = 1) {
         %gridmaster_tile44_unlocked = 1;
         %gridmaster_tile44_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile44);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 44));
         ~check_row7;
         ~check_col3;
     }
@@ -834,7 +834,7 @@ if (%gridmaster_tile45_unlocked = 0) {
     if (%gridmaster_tile45_unlockable = 1) {
         %gridmaster_tile45_unlocked = 1;
         %gridmaster_tile45_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile45);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 45));
         ~check_row7;
         ~check_col4;
     }
@@ -850,7 +850,7 @@ if (%gridmaster_tile46_unlocked = 0) {
     if (%gridmaster_tile46_unlockable = 1) {
         %gridmaster_tile46_unlocked = 1;
         %gridmaster_tile46_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile46);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 46));
         ~check_row7;
         ~check_col5;
     }
@@ -866,7 +866,7 @@ if (%gridmaster_tile47_unlocked = 0) {
     if (%gridmaster_tile47_unlockable = 1) {
         %gridmaster_tile47_unlocked = 1;
         %gridmaster_tile47_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile47);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 47));
         ~check_row7;
         ~check_col6;
     }
@@ -882,7 +882,7 @@ if (%gridmaster_tile48_unlocked = 0) {
     if (%gridmaster_tile48_unlockable = 1) {
         %gridmaster_tile48_unlocked = 1;
         %gridmaster_tile48_unlockable = 0;
-        ~gridmaster_tile_reward(^reward_tile48);
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_rewards_enum, 48));
         ~check_row7;
         ~check_col7;
     }
@@ -959,184 +959,198 @@ if (%gridmaster_tile6_unlocked = 1 & %gridmaster_tile13_unlocked = 1 & %gridmast
 }
 
 [if_button,gridmaster:row_1]
-if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 48));
-if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 48));
-if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 48));
-if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 48));
-if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 48));
+if_settext(gridmaster:task_desc1, "Complete row 1");
+if_settext(gridmaster:task_desc2, "");
+if_settext(gridmaster:reward_desc1, "TBD");
+if_settext(gridmaster:reward_desc2, "");
+if_settext(gridmaster:reward_desc3, "");
 if (%gridmaster_reward_row1_unlocked = 0) {
     if (%gridmaster_reward_row1_unlockable = 1) {
         %gridmaster_reward_row1_unlocked = 1;
         %gridmaster_reward_row1_unlockable = 0;
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 1));
     }
 }
 
 [if_button,gridmaster:row_2]
-if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 48));
-if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 48));
-if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 48));
-if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 48));
-if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 48));
+if_settext(gridmaster:task_desc1, "Complete row 2");
+if_settext(gridmaster:task_desc2, "");
+if_settext(gridmaster:reward_desc1, "Boots");
+if_settext(gridmaster:reward_desc2, "");
+if_settext(gridmaster:reward_desc3, "");
 if (%gridmaster_reward_row2_unlocked = 0) {
     if (%gridmaster_reward_row2_unlockable = 1) {
         %gridmaster_reward_row2_unlocked = 1;
         %gridmaster_reward_row2_unlockable = 0;
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 2));
     }
 }
 
 [if_button,gridmaster:row_3]
-if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 48));
-if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 48));
-if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 48));
-if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 48));
-if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 48));
+if_settext(gridmaster:task_desc1, "Complete row 3");
+if_settext(gridmaster:task_desc2, "");
+if_settext(gridmaster:reward_desc1, "Increases combat mastery");
+if_settext(gridmaster:reward_desc2, "by one level");
+if_settext(gridmaster:reward_desc3, "");
 if (%gridmaster_reward_row3_unlocked = 0) {
     if (%gridmaster_reward_row3_unlockable = 1) {
         %gridmaster_reward_row3_unlocked = 1;
         %gridmaster_reward_row3_unlockable = 0;
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 3));
     }
 }
 
 [if_button,gridmaster:row_4]
-if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 48));
-if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 48));
-if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 48));
-if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 48));
-if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 48));
+if_settext(gridmaster:task_desc1, "Complete row 4");
+if_settext(gridmaster:task_desc2, "");
+if_settext(gridmaster:reward_desc1, "Increases XP multiplier");
+if_settext(gridmaster:reward_desc2, "");
+if_settext(gridmaster:reward_desc3, "");
 if (%gridmaster_reward_row4_unlocked = 0) {
     if (%gridmaster_reward_row4_unlockable = 1) {
         %gridmaster_reward_row4_unlocked = 1;
         %gridmaster_reward_row4_unlockable = 0;
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 4));
     }
 }
 
 [if_button,gridmaster:row_5]
-if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 48));
-if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 48));
-if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 48));
-if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 48));
-if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 48));
+if_settext(gridmaster:task_desc1, "Complete row 5");
+if_settext(gridmaster:task_desc2, "");
+if_settext(gridmaster:reward_desc1, "Increases combat mastery");
+if_settext(gridmaster:reward_desc2, "by one level");
+if_settext(gridmaster:reward_desc3, "");
 if (%gridmaster_reward_row5_unlocked = 0) {
     if (%gridmaster_reward_row5_unlockable = 1) {
         %gridmaster_reward_row5_unlocked = 1;
         %gridmaster_reward_row5_unlockable = 0;
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 5));
     }
 }
 
 [if_button,gridmaster:row_6]
-if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 48));
-if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 48));
-if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 48));
-if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 48));
-if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 48));
+if_settext(gridmaster:task_desc1, "Complete row 6");
+if_settext(gridmaster:task_desc2, "");
+if_settext(gridmaster:reward_desc1, "Gloves");
+if_settext(gridmaster:reward_desc2, "");
+if_settext(gridmaster:reward_desc3, "");
 if (%gridmaster_reward_row6_unlocked = 0) {
     if (%gridmaster_reward_row6_unlockable = 1) {
         %gridmaster_reward_row6_unlocked = 1;
         %gridmaster_reward_row6_unlockable = 0;
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 6));
     }
 }
 
 [if_button,gridmaster:row_7]
-if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 48));
-if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 48));
-if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 48));
-if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 48));
-if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 48));
+if_settext(gridmaster:task_desc1, "Complete row 7");
+if_settext(gridmaster:task_desc2, "");
+if_settext(gridmaster:reward_desc1, "TBD");
+if_settext(gridmaster:reward_desc2, "");
+if_settext(gridmaster:reward_desc3, "");
 if (%gridmaster_reward_row7_unlocked = 0) {
     if (%gridmaster_reward_row7_unlockable = 1) {
         %gridmaster_reward_row7_unlocked = 1;
         %gridmaster_reward_row7_unlockable = 0;
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 7));
     }
 }
 
 [if_button,gridmaster:col_1]
-if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 48));
-if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 48));
-if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 48));
-if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 48));
-if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 48));
+if_settext(gridmaster:task_desc1, "Complete column 1");
+if_settext(gridmaster:task_desc2, "");
+if_settext(gridmaster:reward_desc1, "TBD");
+if_settext(gridmaster:reward_desc2, "");
+if_settext(gridmaster:reward_desc3, "");
 if (%gridmaster_reward_col1_unlocked = 0) {
     if (%gridmaster_reward_col1_unlockable = 1) {
         %gridmaster_reward_col1_unlocked = 1;
         %gridmaster_reward_col1_unlockable = 0;
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 8));
     }
 }
 
 [if_button,gridmaster:col_2]
-if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 48));
-if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 48));
-if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 48));
-if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 48));
-if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 48));
+if_settext(gridmaster:task_desc1, "Complete column 2");
+if_settext(gridmaster:task_desc2, "");
+if_settext(gridmaster:reward_desc1, "Cape");
+if_settext(gridmaster:reward_desc2, "");
+if_settext(gridmaster:reward_desc3, "");
 if (%gridmaster_reward_col2_unlocked = 0) {
     if (%gridmaster_reward_col2_unlockable = 1) {
         %gridmaster_reward_col2_unlocked = 1;
         %gridmaster_reward_col2_unlockable = 0;
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 9));
     }
 }
 
 [if_button,gridmaster:col_3]
-if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 48));
-if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 48));
-if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 48));
-if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 48));
-if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 48));
+if_settext(gridmaster:task_desc1, "Complete column 3");
+if_settext(gridmaster:task_desc2, "");
+if_settext(gridmaster:reward_desc1, "Increases combat mastery");
+if_settext(gridmaster:reward_desc2, "by one level");
+if_settext(gridmaster:reward_desc3, "");
 if (%gridmaster_reward_col3_unlocked = 0) {
     if (%gridmaster_reward_col3_unlockable = 1) {
         %gridmaster_reward_col3_unlocked = 1;
         %gridmaster_reward_col3_unlockable = 0;
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 10));
     }
 }
 
 [if_button,gridmaster:col_4]
-if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 48));
-if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 48));
-if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 48));
-if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 48));
-if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 48));
+if_settext(gridmaster:task_desc1, "Complete column 4");
+if_settext(gridmaster:task_desc2, "");
+if_settext(gridmaster:reward_desc1, "Increases XP multiplier");
+if_settext(gridmaster:reward_desc2, "");
+if_settext(gridmaster:reward_desc3, "");
 if (%gridmaster_reward_col4_unlocked = 0) {
     if (%gridmaster_reward_col4_unlockable = 1) {
         %gridmaster_reward_col4_unlocked = 1;
         %gridmaster_reward_col4_unlockable = 0;
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 11));
     }
 }
 
 [if_button,gridmaster:col_5]
-if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 48));
-if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 48));
-if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 48));
-if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 48));
-if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 48));
+if_settext(gridmaster:task_desc1, "Complete column 5");
+if_settext(gridmaster:task_desc2, "");
+if_settext(gridmaster:reward_desc1, "Increases combat mastery");
+if_settext(gridmaster:reward_desc2, "by one level");
+if_settext(gridmaster:reward_desc3, "");
 if (%gridmaster_reward_col5_unlocked = 0) {
     if (%gridmaster_reward_col5_unlockable = 1) {
         %gridmaster_reward_col5_unlocked = 1;
         %gridmaster_reward_col5_unlockable = 0;
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 12));
     }
 }
 
 [if_button,gridmaster:col_6]
-if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 48));
-if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 48));
-if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 48));
-if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 48));
-if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 48));
+if_settext(gridmaster:task_desc1, "Complete column 6");
+if_settext(gridmaster:task_desc2, "");
+if_settext(gridmaster:reward_desc1, "Ring");
+if_settext(gridmaster:reward_desc2, "");
+if_settext(gridmaster:reward_desc3, "");
 if (%gridmaster_reward_col6_unlocked = 0) {
     if (%gridmaster_reward_col6_unlockable = 1) {
         %gridmaster_reward_col6_unlocked = 1;
         %gridmaster_reward_col6_unlockable = 0;
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 13));
     }
 }
 
 [if_button,gridmaster:col_7]
-if_settext(gridmaster:task_desc1, enum(int, string, gridmaster_tasks1_enum, 48));
-if_settext(gridmaster:task_desc2, enum(int, string, gridmaster_tasks2_enum, 48));
-if_settext(gridmaster:reward_desc1, enum(int, string, gridmaster_rewards1_enum, 48));
-if_settext(gridmaster:reward_desc2, enum(int, string, gridmaster_rewards2_enum, 48));
-if_settext(gridmaster:reward_desc3, enum(int, string, gridmaster_rewards3_enum, 48));
+if_settext(gridmaster:task_desc1, "Complete column 7");
+if_settext(gridmaster:task_desc2, "");
+if_settext(gridmaster:reward_desc1, "Spells do not require runes");
+if_settext(gridmaster:reward_desc2, "anymore");
+if_settext(gridmaster:reward_desc3, "");
 if (%gridmaster_reward_col7_unlocked = 0) {
     if (%gridmaster_reward_col7_unlockable = 1) {
         %gridmaster_reward_col7_unlocked = 1;
         %gridmaster_reward_col7_unlockable = 0;
+        ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 14));
     }
 }
 

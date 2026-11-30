@@ -7,8 +7,8 @@ switch_int($reward) {
             %gridmaster_xp_multiplier = 8;
         } else {
             %gridmaster_xp_multiplier = calc(%gridmaster_xp_multiplier + 2);
-            if_settext(gridmaster:xp_multiplier, "x<tostring(%gridmaster_xp_multiplier)>");
         }
+        if_settext(gridmaster:xp_multiplier, "x<tostring(%gridmaster_xp_multiplier)>");
     case ^gridmaster_reward_combat_mastery :
         %gridmaster_combat_mastery = calc(%gridmaster_combat_mastery + 1);
         if_settext(gridmaster:combat_masteries, "<tostring(%gridmaster_combat_mastery)>/6");
