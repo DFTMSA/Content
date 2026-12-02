@@ -128,3 +128,12 @@ if (%action_delay > map_clock) {
 // https://oldschool.runescape.wiki/w/Update:Halloween_2016, when check was added for preventing attacking when an npc is being pickpocketed
 
 ~pick_pocket($data);
+
+if (%relic_larcenist = true) {
+    weakqueue*(repeat_pickpocket, 3)(npc_uid);
+}
+
+[queue,repeat_pickpocket](npc_uid $nid)
+if(npc_finduid($nid) = true & busy2 = false) {
+    p_opnpc(3);
+}

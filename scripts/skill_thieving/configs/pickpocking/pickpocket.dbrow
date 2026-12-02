@@ -11,6 +11,7 @@ data=stun_ticks,13
 data=stun_damage,1
 data=success_chance,180,240
 data=loot,coins,3,3,128
+data=loot_cert,coins,3,3,128
 data=pocket,man's pocket
 
 [pickpocket_woman]
@@ -25,6 +26,7 @@ data=stun_ticks,13
 data=stun_damage,1
 data=success_chance,180,240
 data=loot,coins,3,3,128
+data=loot_cert,coins,3,3,128
 data=pocket,woman's pocket
 
 [pickpocket_farmer]
@@ -36,6 +38,7 @@ data=stun_ticks,13
 data=stun_damage,1
 data=success_chance,150,240
 data=loot,coins,9,9,123
+data=loot_cert,coins,9,9,123
 data=pocket,farmer's pocket
 
 [pickpocket_warrior]
@@ -48,6 +51,7 @@ data=stun_ticks,13
 data=stun_damage,2
 data=success_chance,100,240
 data=loot,coins,18,18,128
+data=loot_cert,coins,18,18,128
 data=pocket,warrior's pocket
 
 [pickpocket_rogue]
@@ -63,6 +67,11 @@ data=loot,airrune,8,8,8
 data=loot,jug_wine,1,1,6
 data=loot,lockpick,1,1,5
 data=loot,iron_dagger_p,1,1,1
+data=loot_cert,coins,25,40,108
+data=loot_cert,airrune,8,8,8
+data=loot_cert,cert_jug_wine,1,1,6
+data=loot_cert,cert_lockpick,1,1,5
+data=loot_cert,cert_iron_dagger_p,1,1,1
 data=pocket,rogue's pocket
 
 [pickpocket_guard]
@@ -76,6 +85,7 @@ data=stun_ticks,13
 data=stun_damage,2
 data=success_chance,50,240
 data=loot,coins,30,30,128
+data=loot_cert,coins,30,30,128
 data=pocket,guard's pocket
 
 [pickpocket_knight_of_ardougne]
@@ -88,6 +98,7 @@ data=stun_ticks,13
 data=stun_damage,3
 data=success_chance,50,240
 data=loot,coins,50,50,128
+data=loot_cert,coins,50,50,128
 data=pocket,knight's pocket
 
 [pickpocket_watchman]
@@ -100,6 +111,8 @@ data=stun_damage,3
 data=success_chance,15,160
 data=loot,coins,60,60,128
 data=loot,bread,1,1,128
+data=loot_cert,coins,60,60,128
+data=loot_cert,cert_bread,1,1,128
 data=pocket,watchman's pocket
 
 [pickpocket_paladin]
@@ -112,6 +125,8 @@ data=stun_damage,3
 data=success_chance,50,150
 data=loot,coins,80,80,128
 data=loot,chaosrune,2,2,128
+data=loot_cert,coins,80,80,128
+data=loot_cert,chaosrune,2,2,128
 data=pocket,paladin's pocket
 
 [pickpocket_gnome]
@@ -135,6 +150,12 @@ data=loot,swamp_toad,1,1,28
 data=loot,gold_ore,1,1,8
 data=loot,earthrune,1,1,5
 data=loot,fire_orb,1,1,2
+data=loot_cert,cert_king_worm,1,1,55
+data=loot_cert,coins,300,300,30
+data=loot_cert,cert_swamp_toad,1,1,28
+data=loot_cert,cert_gold_ore,1,1,8
+data=loot_cert,earthrune,1,1,5
+data=loot_cert,cert_fire_orb,1,1,2
 data=pocket,gnome's pocket
 
 [pickpocket_hero]
@@ -152,4 +173,11 @@ data=loot,bloodrune,1,1,5
 data=loot,fire_orb,1,1,2
 data=loot,diamond,1,1,1
 data=loot,gold_ore,1,1,1
+data=loot_cert,coins,200,300,105
+data=loot_cert,deathrune,2,2,8
+data=loot_cert,cert_jug_wine,1,1,6
+data=loot_cert,bloodrune,1,1,5
+data=loot_cert,cert_fire_orb,1,1,2
+data=loot_cert,cert_diamond,1,1,1
+data=loot_cert,cert_gold_ore,1,1,1
 data=pocket,hero's pocket

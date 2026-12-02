@@ -81,6 +81,7 @@ def_dbrow $data = db_findnext;
 def_int $thieving_level = db_getfield($data, trapped_chest:level, 0);
 def_int $experience = db_getfield($data, trapped_chest:experience, 0);
 def_int $respawn_ticks = db_getfield($data, trapped_chest:respawn_ticks, 0);
+if (%relic_larcenist = true) $respawn_ticks = 1;
 def_int $current_level = stat(thieving);
 mes("You attempt to pick the lock.");
 if ($current_level < $thieving_level) {
@@ -106,6 +107,13 @@ stat_advance(thieving, $experience);
 loc_change(loc_2574, 4); //opened chest
 p_delay(2);
 loc_change(loc_2572, $respawn_ticks); //looted chest
+
+if (%relic_larcenist = true) weakqueue*(repeat_attempt_locked_chest, 1)(loc_coord);
+
+
+[queue,repeat_attempt_locked_chest](coord $loc_coord)
+if (loc_find($loc_coord, chest_steel_arrowtips) = true & busy2 = false) p_oploc(2);
+
 
 [oploc1,loc_2572]
 mes("It looks like this chest has already been looted.");

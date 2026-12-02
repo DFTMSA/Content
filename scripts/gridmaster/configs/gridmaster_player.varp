@@ -10,3 +10,6 @@ transmit=yes
 scope=perm
 transmit=yes
 
+[relic_larcenist]
+type=boolean
+scope=perm

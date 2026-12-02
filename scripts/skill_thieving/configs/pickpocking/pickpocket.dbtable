@@ -6,4 +6,5 @@ column=stun_ticks,int
 column=stun_damage,int
 column=success_chance,int,int
 column=loot,namedobj,int,int,int,LIST
+column=loot_cert,namedobj,int,int,int,LIST
 column=pocket,string

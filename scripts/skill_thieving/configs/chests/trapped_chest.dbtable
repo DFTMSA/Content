@@ -4,4 +4,5 @@ column=level,int
 column=experience,int
 column=respawn_ticks,int
 column=loot,namedobj,int,int,int,LIST
+column=loot_cert,namedobj,int,int,int,LIST
 column=tele_coord,coord

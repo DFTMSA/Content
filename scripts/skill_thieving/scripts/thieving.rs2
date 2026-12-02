@@ -9,11 +9,13 @@ if(npc_stat(hitpoints) = 0) {
     mes("Too late, they're dead.");
     return;
 }
-if (~check_if_success_pick_pocket($data) = false) {
-    def_int $stun_ticks = db_getfield($data, pickpocket:stun_ticks, 0);
-    def_int $stun_damage = db_getfield($data, pickpocket:stun_damage, 0);
-    ~fail_pick_pocket($stun_damage, $stun_ticks, $pocket);
-    return;
+if (%relic_larcenist = false) {
+    if (~check_if_success_pick_pocket($data) = false) {
+        def_int $stun_ticks = db_getfield($data, pickpocket:stun_ticks, 0);
+        def_int $stun_damage = db_getfield($data, pickpocket:stun_damage, 0);
+        ~fail_pick_pocket($stun_damage, $stun_ticks, $pocket);
+        return;
+    }
 }
 
 def_int $experience = db_getfield($data, pickpocket:experience, 0);
@@ -57,15 +59,18 @@ walktrigger(stunned);
 
 [proc,steal_from_stall](dbrow $data, coord $loc_coord, int $loc_angle, locshape $loc_shape)
 // if guard sees (for first time), stop player from stealing.
-// guards proioritize over sellers
-if (~stealing_check_for_guard($data) = true) {
+// guards prioritize over sellers
+if (%relic_larcenist = false) {
+    if (~stealing_check_for_guard($data) = true) {
+        return;
+    } else if (~stealing_check_for_owner($data) = true) {
     return;
-} else if (~stealing_check_for_owner($data) = true) {
-   return;
+    }
 }
 def_int $experience = db_getfield($data, stealing:experience, 0);
 // osrs is 2x respawn speed, since they removed the scale by playercount
-def_int $respawn_ticks = ~scale_by_playercount(db_getfield($data, stealing:respawn_ticks, 0));
+def_int $respawn_ticks = db_getfield($data, stealing:respawn_ticks, 0);
+if (%relic_larcenist = true) $respawn_ticks = 1;
 anim(human_pickuptable, 0);
 sound_synth(pick, 0, 0);
 switch_loc (loc_type) {
@@ -129,32 +134,53 @@ anim(human_openchest, 0);
 def_int $experience = db_getfield($data, trapped_chest:experience, 0);
 stat_advance(thieving, $experience);
 def_int $respawn_ticks = ~scale_by_playercount(db_getfield($data, trapped_chest:respawn_ticks, 0));
+if (%relic_larcenist = true) $respawn_ticks = 1;
 loc_change(loc_2574, 4); //opened chest
 p_delay(2);
-if (db_getfieldcount($data, trapped_chest:tele_coord) > 0) {
-    mes("Suddenly a second magical trap triggers.");
-    sound_synth(lever, 0, 0);
-    p_teleport(db_getfield($data, trapped_chest:tele_coord, 0));
+if (%relic_larcenist = false) {
+    if (db_getfieldcount($data, trapped_chest:tele_coord) > 0) {
+        mes("Suddenly a second magical trap triggers.");
+        sound_synth(lever, 0, 0);
+        p_teleport(db_getfield($data, trapped_chest:tele_coord, 0));
+    }
 }
 loc_change(loc_2572, $respawn_ticks); //looted chest
+if (%relic_larcenist = true) weakqueue*(repeat_steal_trapped_chest, 1)($loc, $loc_coord);
+
+
+[queue,repeat_steal_trapped_chest](loc $loc_type, coord $loc_coord)
+if (loc_find($loc_coord, $loc_type) = true & busy2 = false) p_oploc(2);
 
 
 [proc,pick_pocket_check_for_reward](dbrow $data)
 def_int $count = calc(db_getfieldcount($data, pickpocket:loot) - 1);
+if (%relic_larcenist = true) $count = calc(db_getfieldcount($data, pickpocket:loot_cert) - 1);
 def_int $reward_rarity_denominator = 128;
 while ($count >= 0) {
     def_namedobj $reward;
     def_int $reward_quantity_min;
     def_int $reward_quantity_max;
     def_int $reward_rarity_numerator;
-    $reward, $reward_quantity_min, $reward_quantity_max, $reward_rarity_numerator = db_getfield($data, pickpocket:loot, $count);
+
+    if (%relic_larcenist = true) {
+        $reward, $reward_quantity_min, $reward_quantity_max, $reward_rarity_numerator = db_getfield($data, pickpocket:loot_cert, $count);
+    } else {
+        $reward, $reward_quantity_min, $reward_quantity_max, $reward_rarity_numerator = db_getfield($data, pickpocket:loot, $count);
+    }
+
 
     def_int $roll = random($reward_rarity_denominator);
     $reward_rarity_denominator = sub($reward_rarity_denominator, $reward_rarity_numerator);
     if ($roll >= $reward_rarity_denominator) {
         def_int $quantity_roll = ~random_range($reward_quantity_min, $reward_quantity_max);
+
+        if (%relic_larcenist = true) {
+            $quantity_roll = calc(10 * $quantity_roll);
+        }
+
         // Pickpocketing can reward more than 1.
         inv_add(inv, $reward, $quantity_roll);
+
     }
 
     $count = calc($count - 1);
@@ -172,14 +198,20 @@ while ($count >= 0) {
     def_int $reward_rarity_numerator;
     def_string $reward_message;
 
-    $reward, $min, $max, $reward_rarity_numerator, $reward_message = db_getfield($data, stealing:loot, $count);
+    if (%relic_larcenist = true) {
+        $reward, $min, $max, $reward_rarity_numerator, $reward_message = db_getfield($data, stealing:loot_cert, $count);
+    } else {
+        $reward, $min, $max, $reward_rarity_numerator, $reward_message = db_getfield($data, stealing:loot, $count);
+    }
+
     def_int $reward_count = ~random_range($min, $max);
+    if (%relic_larcenist = true) $reward_count = calc(10 * $reward_count);
     def_int $rand = random($reward_rarity_denominator);
     $reward_rarity_denominator = sub($reward_rarity_denominator, $reward_rarity_numerator);
     if ($rand >= $reward_rarity_denominator) {
         // https://youtu.be/ZyiWFTAt_1o?t=2
         // extra sound is only from bread? (osrs)
-        if ($reward = bread) {
+        if ($reward = bread | $reward = cert_bread) {
             sound_synth(pick, 0, 0);
         }
         inv_add(inv, $reward, $reward_count);
@@ -197,12 +229,17 @@ while ($count >= 0) {
     def_int $reward_quantity_min;
     def_int $reward_quantity_max;
     def_int $reward_rarity_numerator;
-    $reward, $reward_quantity_min, $reward_quantity_max, $reward_rarity_numerator = db_getfield($data, trapped_chest:loot, $count);
+    if (%relic_larcenist = true) {
+        $reward, $reward_quantity_min, $reward_quantity_max, $reward_rarity_numerator = db_getfield($data, trapped_chest:loot_cert, $count);
+    } else {
+        $reward, $reward_quantity_min, $reward_quantity_max, $reward_rarity_numerator = db_getfield($data, trapped_chest:loot, $count);
+    }
 
     def_int $roll = random($reward_rarity_denominator);
     $reward_rarity_denominator = sub($reward_rarity_denominator, $reward_rarity_numerator);
     if ($roll >= $reward_rarity_denominator) {
         def_int $quantity_roll = ~random_range($reward_quantity_min, $reward_quantity_max);
+        if (%relic_larcenist = true) $quantity_roll = calc(10 * $quantity_roll);
         // Trapped chests can reward more than 1.
         inv_add(inv, $reward, $quantity_roll);
         if ($reward = "naturerune") {

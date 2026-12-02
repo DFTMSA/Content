@@ -3,6 +3,8 @@ if_close;
 if_openmain(gridmaster);
 
 [proc,init_gridmaster]
+%relic_larcenist = true;
+
 %gridmaster_tile0_unlockable = 0;
 %gridmaster_tile0_unlocked = 0;
 %gridmaster_tile1_unlockable = 0;

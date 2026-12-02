@@ -71,6 +71,12 @@ if ($free_space = 0) {
 
 ~steal_from_stall($data, $loc_coord, $loc_angle, $loc_shape);
 
+if (%relic_larcenist = true) weakqueue*(steal_from_stall_repeat, 3)($loc, $loc_coord, $loc_angle, $loc_shape);
+
+[queue,steal_from_stall_repeat](loc $loc_type, coord $loc_coord, int $loc_angle, locshape $loc_shape)
+if (loc_find($loc_coord, $loc_type) = true & busy2 = false) p_oploc(2);
+
+
 [proc,stealing_check_for_guard](dbrow $data)(boolean)
 def_int $npc_count = db_getfieldcount($data, stealing:guard);
 def_npc $npc1 = db_getfield($data, stealing:guard, min(0, $npc_count));
