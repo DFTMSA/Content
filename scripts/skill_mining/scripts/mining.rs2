@@ -125,47 +125,32 @@ if (random($chance) = ^true) {
         $data = db_findnext;
         mes("You just found <~add_article(oc_name(db_getfield($data, gem_cutting_table:cut_gem, 0)))>!");
     }
-} else {
-    def_int $mine_chance_low;
-    def_int $mine_chance_high;
-    $mine_chance_low, $mine_chance_high = db_getfield($data, mining_table:rock_successchance, 0);
-    if (%relic_power_miner = true) {
-        $mine_chance_low = 300;
-        $mine_chance_high = 400;
+} else if (%relic_power_miner = true | stat_random(mining, db_getfield($data, mining_table:rock_successchance, 0)) = true) {
+    // deplete
+    def_int $respawn = ~scale_by_playercount(db_getfield($data, mining_table:rock_respawnrate, 0));
+    // Temp note: dur does not need updated
+    if (%relic_power_miner = false) {
+        loc_change(loc_param(next_loc_stage_mining), $respawn);
+        sound_synth(sound_230, 0, 0); // Sudden says its sound_230
+        anim(null, 0);
     }
 
-    if (stat_random(mining, $mine_chance_low, $mine_chance_high) = true) {
-        // deplete
-        def_int $respawn = ~scale_by_playercount(db_getfield($data, mining_table:rock_respawnrate, 0));
-        // Temp note: dur does not need updated
-        if (%relic_power_miner = false) {
-            loc_change(loc_param(next_loc_stage_mining), $respawn);
-            sound_synth(sound_230, 0, 0); // Sudden says its sound_230
-            anim(null, 0);
-        }
-
-        // The 'perfect' gold rocks in Family Crest are the same ID as regular gold rocks, so check to
-        // give out the right ore if we're in that location. Only gold rocks are in this room.
-        def_namedobj $output = db_getfield($data, mining_table:rock_output, 0);
-        if(inzone(^crest_perfect_mine_lower_bound, ^crest_perfect_mine_upper_bound, coord) = true) {
-            $output = perfect_gold_ore;
-        }
-        inv_add(inv, $output, 1);
-        stat_advance(mining, db_getfield($data, mining_table:rock_exp, 0));
-        mes("You manage to mine some <db_getfield($data, mining_table:ore_name, 0)>.");
-        if ($output = "iron_ore") {
-            if (%gridtask_mine_iron_ore = 1) {
-                %gridtask_mine_iron_ore = 2;
-                ~gridmaster_set_tile_unlockable(^gridtask_mine_iron_ore_id, "Mine some iron ore");
-            }
-        } else if ($output = "runite_ore") {
-            if (%gridtask_mine_runite_ore = 1) {
-                %gridtask_mine_runite_ore = 2;
-                ~gridmaster_set_tile_unlockable(^gridtask_mine_runite_ore_id, "Mine some runite ore");
-            }
-        }
-        //return;
+    // The 'perfect' gold rocks in Family Crest are the same ID as regular gold rocks, so check to
+    // give out the right ore if we're in that location. Only gold rocks are in this room.
+    def_namedobj $output = db_getfield($data, mining_table:rock_output, 0);
+    if(inzone(^crest_perfect_mine_lower_bound, ^crest_perfect_mine_upper_bound, coord) = true) {
+        $output = perfect_gold_ore;
     }
+    inv_add(inv, $output, 1);
+    stat_advance(mining, db_getfield($data, mining_table:rock_exp, 0));
+    mes("You manage to mine some <db_getfield($data, mining_table:ore_name, 0)>.");
+    if ($output = "runite_ore") {
+        if (%gridtask_mine_runite_ore = 1) {
+            %gridtask_mine_runite_ore = 2;
+            ~gridmaster_set_tile_unlockable(^gridtask_mine_runite_ore_id, "Mine some runite ore");
+        }
+    }
+    if (%relic_power_miner = false) return;
 }
 p_oploc(3);
 
@@ -192,40 +177,25 @@ if (random($chance) = ^true) {
         $data = db_findnext;
         mes("You just found <~add_article(oc_name(db_getfield($data, gem_cutting_table:cut_gem, 0)))>!");
     }
-} else {
-    def_int $mine_chance_low;
-    def_int $mine_chance_high;
-    $mine_chance_low, $mine_chance_high = db_getfield($data, mining_table:rock_successchance, 0);
-    if (%relic_power_miner = true) {
-        $mine_chance_low = 300;
-        $mine_chance_high = 400;
+} else if (%relic_power_miner = true | stat_random(mining, db_getfield($data, mining_table:rock_successchance, 0)) = true) {
+    // deplete
+    def_int $respawn = ~scale_by_playercount(db_getfield($data, mining_table:rock_respawnrate, 0));
+    // Temp note: dur does not need updated
+    if (%relic_power_miner = false) {
+        loc_change(loc_param(next_loc_stage_mining), $respawn);
+        sound_synth(sound_230, 0, 0); // Sudden says its sound_230
+        anim(null, 0);
     }
-
-    if (stat_random(mining, $mine_chance_low, $mine_chance_high) = true) {
-        // deplete
-        def_int $respawn = ~scale_by_playercount(db_getfield($data, mining_table:rock_respawnrate, 0));
-        // Temp note: dur does not need updated
-        if (%relic_power_miner = false) {
-            loc_change(loc_param(next_loc_stage_mining), $respawn);
-            sound_synth(sound_230, 0, 0); // Sudden says its sound_230
-            anim(null, 0);
+    inv_add(inv, db_getfield($data, mining_table:rock_output, 0), 1);
+    stat_advance(mining, db_getfield($data, mining_table:rock_exp, 0));
+    mes("You manage to mine some <db_getfield($data, mining_table:ore_name, 0)>.");
+    if (db_getfield($data, mining_table:rock_output, 0) = "iron_ore") {
+        if (%gridtask_mine_iron_ore = 1) {
+            %gridtask_mine_iron_ore = 2;
+            ~gridmaster_set_tile_unlockable(^gridtask_mine_iron_ore_id, "Mine some iron ore");
         }
-        inv_add(inv, db_getfield($data, mining_table:rock_output, 0), 1);
-        stat_advance(mining, db_getfield($data, mining_table:rock_exp, 0));
-        mes("You manage to mine some <db_getfield($data, mining_table:ore_name, 0)>.");
-        if (db_getfield($data, mining_table:rock_output, 0) = "iron_ore") {
-            if (%gridtask_mine_iron_ore = 1) {
-                %gridtask_mine_iron_ore = 2;
-                ~gridmaster_set_tile_unlockable(^gridtask_mine_iron_ore_id, "Mine some iron ore");
-            }
-        } else if (db_getfield($data, mining_table:rock_output, 0) = "runite_ore") {
-            if (%gridtask_mine_runite_ore = 1) {
-                %gridtask_mine_runite_ore = 2;
-                ~gridmaster_set_tile_unlockable(^gridtask_mine_runite_ore_id, "Mine some runite ore");
-            }
-        }
-        //return;
     }
+    if (%relic_power_miner = false) return;
 }
 p_oploc(3);
 
