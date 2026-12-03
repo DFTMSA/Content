@@ -4,6 +4,7 @@ if_openmain(gridmaster);
 
 [proc,init_gridmaster]
 %relic_larcenist = true;
+%relic_power_chopper = true;
 
 %gridmaster_tile0_unlockable = 0;
 %gridmaster_tile0_unlocked = 0;

@@ -119,6 +119,10 @@ p_oploc(3);
 def_int $tree_chance_low;
 def_int $tree_chance_high;
 $tree_chance_low, $tree_chance_high = ~woodcutting_successchance($data, $axe);
+if (%relic_power_chopper = true) {
+    $tree_chance_low = calc(300);
+    $tree_chance_high = calc(400);
+}
 def_int $respawnrate = db_getfield($data, woodcutting_trees:respawnrate, 0);
 def_int $deplete_chance = 8; // 1/8 chance to deplete
 // if normal tree, add some variance
@@ -138,12 +142,15 @@ if (stat_random(woodcutting, $tree_chance_low, $tree_chance_high) = true) {
             ~gridmaster_set_tile_unlockable(^gridtask_chop_oak_logs_id, "Chop some oak logs");
         }
     }
-    if (random($deplete_chance) = 0) {
-        $respawnrate = ~scale_by_playercount($respawnrate);
-        loc_change(loc_param(next_loc_stage), $respawnrate);
-        anim(null, 0);
-        return;
+    if (%relic_power_chopper = false) {
+        if (random($deplete_chance) = 0) {
+            $respawnrate = ~scale_by_playercount($respawnrate);
+            loc_change(loc_param(next_loc_stage), $respawnrate);
+            anim(null, 0);
+            return;
+        }
     }
+
 }
 p_oploc(3);
 

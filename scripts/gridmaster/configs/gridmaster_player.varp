@@ -13,3 +13,7 @@ transmit=yes
 [relic_larcenist]
 type=boolean
 scope=perm
+
+[relic_power_chopper]
+type=boolean
+scope=perm
