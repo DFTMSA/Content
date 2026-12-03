@@ -17,3 +17,7 @@ scope=perm
 [relic_power_chopper]
 type=boolean
 scope=perm
+
+[relic_power_miner]
+type=boolean
+scope=perm
