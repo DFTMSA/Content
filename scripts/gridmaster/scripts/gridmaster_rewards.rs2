@@ -26,4 +26,6 @@ switch_int($reward) {
         %relic_power_chopper = true;
     case ^gridmaster_reward_power_fisher :
         %relic_power_fisher = true;
+    case ^gridmaster_reward_corner_cutter :
+        %relic_corner_cutter = true;
 }
