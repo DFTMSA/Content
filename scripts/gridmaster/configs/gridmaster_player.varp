@@ -29,3 +29,7 @@ scope=perm
 [relic_corner_cutter]
 type=boolean
 scope=perm
+
+[relic_coal_efficiency]
+type=boolean
+scope=perm

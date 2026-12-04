@@ -21,7 +21,9 @@ p_arrivedelay();
 // find the bar that the ore smelts to
 def_namedobj $bar = oc_param($last, smeltsto);
 // using coal on furnace assumes steel bar. If using iron on furnace and player has 2 or more coal, then assume steel bar
-if (($last = iron_ore & inv_total(inv, coal) >= 2 & stat(smithing) >= 30) | $last = coal) {
+def_int $coal_req = 2;
+if (%relic_coal_efficiency = true) $coal_req = 1;
+if (($last = iron_ore & inv_total(inv, coal) >= $coal_req & stat(smithing) >= 30) | $last = coal) {
     $bar = steel_bar;
 }
 // for some reason jagex has blankrune and clay in the ores category
@@ -39,10 +41,18 @@ def_int $primary_total = inv_total(inv, struct_param($struct, ingredient));
 def_int $secondary_total = inv_total(inv, struct_param($struct, ingredient_secondary));
 // If not enough ores
 if ($primary_total < struct_param($struct, bar_count)) {
-    ~mesbox(struct_param($struct, processfailure));
+    if (%relic_coal_efficiency = true & struct_param($struct, ingredient_secondary) = coal) {
+        ~mesbox(struct_param($struct, processfailure_relic));
+    } else {
+        ~mesbox(struct_param($struct, processfailure));
+    }
     return;
 }
-if ($secondary_total < struct_param($struct, ingredient_secondary_count)) {
+def_int $secondary_count = struct_param($struct, ingredient_secondary_count);
+if (%relic_coal_efficiency = true) {
+    if (struct_param($struct, ingredient_secondary) = coal) $secondary_count = 1;
+}
+if ($secondary_total < $secondary_count) {
     ~mesbox(struct_param($struct, processfailure));
     return;
 }
@@ -55,7 +65,11 @@ anim(human_furnace, 0);
 sound_synth(furnace, 0, 0);
 
 // display process message
-mes(struct_param($struct, processmessage));
+if (%relic_coal_efficiency = true & struct_param($struct, ingredient_secondary) = coal) {
+    mes(struct_param($struct, processmessage_relic));
+} else {
+    mes(struct_param($struct, processmessage));
+}
 
 p_delay(3);
 
@@ -63,7 +77,7 @@ p_delay(3);
 inv_del(inv, struct_param($struct, ingredient), struct_param($struct, bar_count));
 // delete secondary ore
 if (struct_param($struct, ingredient_secondary) ! null) {
-    inv_del(inv, struct_param($struct, ingredient_secondary), struct_param($struct, ingredient_secondary_count));
+    inv_del(inv, struct_param($struct, ingredient_secondary), $secondary_count);
 }
 
 if ($bar = iron_bar) {

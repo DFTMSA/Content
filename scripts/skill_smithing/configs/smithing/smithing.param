@@ -30,6 +30,10 @@ default=null
 type=string
 default=null
 
+[processfailure_relic]
+type=string
+default=null
+
 [bar_count]
 type=int
 default=1

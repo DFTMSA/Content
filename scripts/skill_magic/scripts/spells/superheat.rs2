@@ -36,7 +36,11 @@ def_int $ore_count1 = inv_total(inv, $ore1);
 def_namedobj $ore2 = struct_param($bar_struct, ingredient_secondary);
 def_int $ore_count2 = inv_total(inv, $ore2);
 if ($ore_count1 < 1 | $ore_count2 < struct_param($bar_struct, ingredient_secondary_count)) {
-    mes(struct_param($bar_struct, processfailure_superheat));
+    if (%relic_coal_efficiency = true & $ore2 = coal) {
+        mes(struct_param($bar_struct, processfailure_superheat_relic));
+    } else {
+        mes(struct_param($bar_struct, processfailure_superheat));
+    }
     return;
 }
 // play sound and anim
