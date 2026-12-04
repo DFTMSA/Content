@@ -72,3 +72,16 @@ iop1=Rub
 tradeable=no
 param=unbankable,^true
 category=xp_lamp
+
+[bankers_note]
+name=Banker's note
+desc=Note and unnote items at your convenience.
+model=model_2600_obj
+2dxof=1
+2dyof=7
+2dzoom=1040
+2dyan=120
+2dxan=380
+weight=20g
+tradeable=no
+category=gridmaster_relic

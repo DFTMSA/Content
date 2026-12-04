@@ -18,5 +18,12 @@ switch_int($reward) {
         inv_add(inv, xp_lamp_30k, 1);
     case ^gridmaster_reward_xp_lamp_100k :
         inv_add(inv, xp_lamp_100k, 1);
-
+    case ^gridmaster_reward_bankers_note :
+        inv_add(inv, bankers_note, 1);
+    case ^gridmaster_reward_power_miner :
+        %relic_power_miner = true;
+    case ^gridmaster_reward_power_chopper :
+        %relic_power_chopper = true;
+    case ^gridmaster_reward_power_fisher :
+        %relic_power_fisher = true;
 }

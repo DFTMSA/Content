@@ -1,0 +1,48 @@
+[opheldu,bankers_note]
+def_obj $item_to_process;
+def_int $item_slot;
+
+if (last_item = bankers_note) {
+    $item_to_process = last_useitem;
+} else {
+    $item_to_process = last_item;
+}
+
+if ($item_to_process = bankers_note) {
+    mes("That does not seem like a good idea.");
+    return;
+}
+
+def_obj $noted_version = oc_cert($item_to_process);
+def_obj $unnoted_version = oc_uncert($item_to_process);
+
+if ($noted_version = $unnoted_version) {
+    mes("This item cannot be noted.");
+    return;
+}
+
+def_int $amount;
+
+// Note
+if ($item_to_process = $unnoted_version) {
+    $amount = inv_total(inv, $item_to_process);
+    inv_moveitem_cert(inv, inv, $unnoted_version, $amount);
+    return;
+}
+
+// Unnote
+// Calculate amount of free inv space
+// Unnote amount depending on stack and free inv space
+if ($item_to_process = $noted_version) {
+    $amount = min(inv_total(inv, $item_to_process), inv_freespace(inv));
+    if ($amount > 0) {
+        inv_moveitem_uncert(inv, inv, $noted_version, $amount);
+    } else if ($amount = 0) {
+        if (inv_total(inv, $item_to_process) = 1) {
+            inv_moveitem_uncert(inv, inv, $noted_version, 1);
+        } else {
+            mes("You do not have enough inventory space to do that.");
+        }
+    }
+    return;
+}
