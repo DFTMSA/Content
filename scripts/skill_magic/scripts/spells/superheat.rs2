@@ -35,7 +35,9 @@ if (stat(smithing) < struct_param($bar_struct, levelrequired)) {
 def_int $ore_count1 = inv_total(inv, $ore1);
 def_namedobj $ore2 = struct_param($bar_struct, ingredient_secondary);
 def_int $ore_count2 = inv_total(inv, $ore2);
-if ($ore_count1 < 1 | $ore_count2 < struct_param($bar_struct, ingredient_secondary_count)) {
+def_int $ore_needed2 = struct_param($bar_struct, ingredient_secondary_count);
+if (%relic_coal_efficiency = true & $ore2 = coal) $ore_needed2 = 1;
+if ($ore_count1 < 1 | $ore_count2 < $ore_needed2) {
     if (%relic_coal_efficiency = true & $ore2 = coal) {
         mes(struct_param($bar_struct, processfailure_superheat_relic));
     } else {
@@ -58,7 +60,7 @@ stat_advance(smithing, $smith_xp);
 // delete ores and give bar
 inv_del(inv, $ore1, 1);
 if ($ore2 ! null) {
-    inv_del(inv, $ore2, struct_param($bar_struct, ingredient_secondary_count));
+    inv_del(inv, $ore2, $ore_needed2);
 }
 inv_add(inv, $bar, 1);
 p_delay(1);
