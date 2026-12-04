@@ -6,6 +6,7 @@ if_openmain(gridmaster);
 %relic_larcenist = true;
 %relic_power_chopper = true;
 %relic_power_miner = true;
+%relic_power_fisher = true;
 
 %gridmaster_tile0_unlockable = 0;
 %gridmaster_tile0_unlocked = 0;

@@ -19,6 +19,13 @@ switch_obj(last_useitem) {
 
 
 [label,attempt_fish_lobster]
+def_int $fish_rate;
+if (%relic_power_fisher = true) {
+    $fish_rate = 2;
+    npc_settimer(100);
+} else {
+    $fish_rate = 4;
+}
 // check level
 if (stat(fishing) < 40) {
     anim(null, 0);
@@ -37,10 +44,10 @@ if (inv_freespace(inv) < 1) {
     return;
 }
 if (%action_delay < map_clock) {
-    %action_delay = calc(map_clock + 4);
+    %action_delay = calc(map_clock + $fish_rate);
     p_opnpc(1);
     return;
-} else if (%action_delay = calc(map_clock + 3)) {
+} else if (%action_delay = calc(map_clock + calc($fish_rate - 1))) {
     anim(human_lobster, 0);
     sound_synth(fishing_cast, 0, 20);
     // https://youtu.be/WGq6FZpnH7Y?t=70
@@ -56,6 +63,13 @@ if (afk_event = ^true & npc_param(is_whirlpool) = ^false) {
 
 
 [label,fish_lobster]
+def_int $fish_rate;
+if (%relic_power_fisher = true) {
+    $fish_rate = 2;
+    npc_settimer(100);
+} else {
+    $fish_rate = 5;
+}
 // check level
 if (stat(fishing) < 40) {
     anim(null, 0);
@@ -73,7 +87,7 @@ if (inv_freespace(inv) < 1) {
     return;
 }
 if (%action_delay < map_clock) {
-    %action_delay = calc(map_clock + 5);
+    %action_delay = calc(map_clock + $fish_rate);
 } else if (%action_delay = map_clock) {
     anim(human_lobster, 0);
     ~fish_roll(raw_lobster, null, lobster_pot, null);
@@ -82,6 +96,13 @@ p_opnpc(4);
 
 //--- Tuna and swordfish
 [label,attempt_fish_swordfish]
+def_int $fish_rate;
+if (%relic_power_fisher = true) {
+    $fish_rate = 2;
+    npc_settimer(100);
+} else {
+    $fish_rate = 5;
+}
 // check level for tuna
 if (stat(fishing) < 35) {
     anim(null, 0);
@@ -99,10 +120,10 @@ if (inv_freespace(inv) < 1) {
     return;
 }
 if (%action_delay < map_clock) {
-    %action_delay = calc(map_clock + 5);
+    %action_delay = calc(map_clock + $fish_rate);
     p_opnpc(3);
     return;
-} else if (%action_delay = calc(map_clock + 4)) {
+} else if (%action_delay = calc(map_clock + calc($fish_rate - 1))) {
     mes("You start Harpooning fish.");
     anim(human_harpoon, 0);
     sound_synth(fishing_cast, 0, 0);
@@ -120,6 +141,13 @@ if (afk_event = ^true & npc_param(is_whirlpool) = ^false) {
 }
 
 [label,fish_swordfish]
+def_int $fish_rate;
+if (%relic_power_fisher = true) {
+    $fish_rate = 2;
+    npc_settimer(100);
+} else {
+    $fish_rate = 5;
+}
 // check level for tuna
 if (stat(fishing) < 35) {
     anim(null, 0);
@@ -137,7 +165,7 @@ if (inv_freespace(inv) < 1) {
     return;
 }
 if (%action_delay < map_clock) {
-    %action_delay = calc(map_clock + 5);
+    %action_delay = calc(map_clock + $fish_rate);
 } else if (%action_delay = map_clock) {
     anim(human_harpoon, 0);
     if (stat(fishing) >= 50) {

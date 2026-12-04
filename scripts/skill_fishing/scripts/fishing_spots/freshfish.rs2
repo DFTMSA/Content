@@ -23,6 +23,13 @@ switch_obj(last_useitem) {
 
 // trout and salmon
 [label,attempt_fish_trout_salmon]
+def_int $fish_rate;
+if (%relic_power_fisher = true) {
+    $fish_rate = 2;
+    npc_settimer(100);
+} else {
+    $fish_rate = 4;
+}
 // check level
 if (stat(fishing) < 20) {
     anim(null, 0);
@@ -35,11 +42,11 @@ if (~check_fish_equipment(fly_fishing_rod) = false) {
 }
 // matches this video 1:1 https://youtu.be/neAoU0yiGFY?t=16
 if (%action_delay < map_clock) {
-    %action_delay = calc(map_clock + 4);
+    %action_delay = calc(map_clock + $fish_rate);
     p_opnpc(1);
     return;
 }
-if (%action_delay = calc(map_clock + 3)) {
+if (%action_delay = calc(map_clock + calc($fish_rate - 1))) {
     anim(human_fishing_casting, 0);
     mes("You cast out your line...");
     p_opnpc(1);
@@ -57,6 +64,13 @@ if (afk_event = ^true & npc_param(is_whirlpool) = ^false) {
 
 
 [label,fish_trout_salmon]
+def_int $fish_rate;
+if (%relic_power_fisher = true) {
+    $fish_rate = 2;
+    npc_settimer(100);
+} else {
+    $fish_rate = 4;
+}
 // check level
 if (stat(fishing) < 20) {
     anim(null, 0);
@@ -75,7 +89,7 @@ if (inv_freespace(inv) = 0 & inv_total(inv, feather) > 1) {
     return;
 }
 if (%action_delay < map_clock) {
-    %action_delay = calc(map_clock + 4);
+    %action_delay = calc(map_clock + $fish_rate);
 } else if (%action_delay = map_clock) {
     if (stat(fishing) >= 30) {
         ~fish_roll(raw_trout, raw_salmon, fly_fishing_rod, feather);
@@ -89,6 +103,13 @@ p_opnpc(4);
 
 // pike
 [label,attempt_fish_pike]
+def_int $fish_rate;
+if (%relic_power_fisher = true) {
+    $fish_rate = 2;
+    npc_settimer(100);
+} else {
+    $fish_rate = 4;
+}
 // check level
 if (stat(fishing) < 25) {
     anim(null, 0);
@@ -100,11 +121,11 @@ if (~check_fish_equipment(fishing_rod) = false) {
     return;
 }
 if (%action_delay < map_clock) {
-    %action_delay = calc(map_clock + 4);
+    %action_delay = calc(map_clock + $fish_rate);
     p_opnpc(3);
     return;
 }
-if (%action_delay = calc(map_clock + 3)) {
+if (%action_delay = calc(map_clock + calc($fish_rate - 1))) {
     anim(human_fishing_casting, 0);
     mes("You cast out your line...");
     p_opnpc(3);
@@ -121,6 +142,13 @@ if (afk_event = ^true & npc_param(is_whirlpool) = ^false) {
 
 
 [label,fish_pike]
+def_int $fish_rate;
+if (%relic_power_fisher = true) {
+    $fish_rate = 2;
+    npc_settimer(100);
+} else {
+    $fish_rate = 4;
+}
 // check level
 if (stat(fishing) < 25) {
     anim(null, 0);
@@ -138,7 +166,7 @@ if (inv_freespace(inv) = 0 & inv_total(inv, fishing_bait) > 1) {
     return;
 }
 if (%action_delay < map_clock) {
-    %action_delay = calc(map_clock + 4);
+    %action_delay = calc(map_clock + $fish_rate);
 } else if (%action_delay = map_clock) {
     anim(human_fish_onspot, 0);
     ~fish_roll(raw_pike, null, fishing_rod, fishing_bait);

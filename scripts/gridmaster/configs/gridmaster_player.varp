@@ -21,3 +21,7 @@ scope=perm
 [relic_power_miner]
 type=boolean
 scope=perm
+
+[relic_power_fisher]
+type=boolean
+scope=perm
