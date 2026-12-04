@@ -1,0 +1,74 @@
+[xp_lamp_10k]
+name=Tiny lamp
+desc=Wonder what happens if I rub it...
+model=model_3348_obj
+2dxof=2
+2dyof=-2
+2dzoom=1040
+2dyan=228
+2dxan=28
+weight=100g
+iop1=Rub
+tradeable=no
+param=unbankable,^true
+category=xp_lamp
+
+[xp_lamp_30k]
+name=Small lamp
+desc=Wonder what happens if I rub it...
+model=model_3348_obj
+2dxof=2
+2dyof=-2
+2dzoom=940
+2dyan=228
+2dxan=28
+weight=100g
+iop1=Rub
+tradeable=no
+param=unbankable,^true
+category=xp_lamp
+
+[xp_lamp_50k]
+name=Medium lamp
+desc=Wonder what happens if I rub it...
+model=model_3348_obj
+2dxof=2
+2dyof=-2
+2dzoom=840
+2dyan=228
+2dxan=28
+weight=100g
+iop1=Rub
+tradeable=no
+param=unbankable,^true
+category=xp_lamp
+
+[xp_lamp_75k]
+name=Large lamp
+desc=Wonder what happens if I rub it...
+model=model_3348_obj
+2dxof=2
+2dyof=-2
+2dzoom=740
+2dyan=228
+2dxan=28
+weight=100g
+iop1=Rub
+tradeable=no
+param=unbankable,^true
+category=xp_lamp
+
+[xp_lamp_100k]
+name=Huge lamp
+desc=Wonder what happens if I rub it...
+model=model_3348_obj
+2dxof=2
+2dyof=-2
+2dzoom=680
+2dyan=228
+2dxan=28
+weight=100g
+iop1=Rub
+tradeable=no
+param=unbankable,^true
+category=xp_lamp

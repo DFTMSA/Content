@@ -12,9 +12,11 @@ switch_int($reward) {
     case ^gridmaster_reward_combat_mastery :
         %gridmaster_combat_mastery = calc(%gridmaster_combat_mastery + 1);
         if_settext(gridmaster:combat_masteries, "<tostring(%gridmaster_combat_mastery)>/6");
-    //case ^xp_lamp_10k :
-    //
-    //case ^xp_lamp_30k :
-    //
-    //case ^xp_l
+    case ^gridmaster_reward_xp_lamp_10k :
+        inv_add(inv, xp_lamp_10k, 1);
+    case ^gridmaster_reward_xp_lamp_30k :
+        inv_add(inv, xp_lamp_30k, 1);
+    case ^gridmaster_reward_xp_lamp_100k :
+        inv_add(inv, xp_lamp_100k, 1);
+
 }

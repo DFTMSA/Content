@@ -1,5 +1,6 @@
-[opheld1,macro_genilamp]
+[opheld1,_xp_lamp]
 %xplamp = ^xplamp_none;
+%xp_lamp_type = last_item;
 if_openmain(xplamp);
 
 [if_button,xplamp:attack] @xplamp_select(attack);
@@ -23,6 +24,7 @@ if_openmain(xplamp);
 [if_button,xplamp:fletching] @xplamp_select(fletching);
 
 [if_button,xplamp:confirm]
+
 switch_int (%xplamp) {
     case ^xplamp_none :
         mes("You need to choose which skill you wish to be advanced.");
@@ -104,11 +106,27 @@ if (map_members = ^false & ~stat_members($stat) = ^true) {
 }
 
 if_close;
-inv_del(inv, macro_genilamp, 1);
+inv_del(inv, %xp_lamp_type, 1);
 %xplamp = ^xplamp_none;
 
-def_int $base_level = stat_base($stat);
-stat_advance($stat, multiply($base_level, 100)); // stat level * 10
+def_int $xp_gain;
+switch_obj (%xp_lamp_type) {
+    case macro_genilamp :
+        def_int $base_level = stat_base($stat);
+        $xp_gain = multiply($base_level, 100); // stat level * 10
+    case xp_lamp_10k :
+        $xp_gain = 100000;
+    case xp_lamp_30k :
+        $xp_gain = 300000;
+    case xp_lamp_50k :
+        $xp_gain = 500000;
+    case xp_lamp_75k :
+        $xp_gain = 750000;
+    case xp_lamp_100k :
+        $xp_gain = 1000000;
+}
+stat_advance($stat, $xp_gain);
+
 sound_synth(found_gem, 0, 0);
 
-~mesbox("Your wish has been granted!|You have been awarded <tostring(multiply($base_level, 10))> <enum(stat, string, stat_names, $stat)> experience!");
+~mesbox("Your wish has been granted!|You have been awarded <tostring(calc($xp_gain / 10))> <enum(stat, string, stat_names, $stat)> experience!");

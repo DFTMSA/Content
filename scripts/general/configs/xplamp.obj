@@ -11,3 +11,5 @@ weight=100g
 iop1=Rub
 tradeable=no
 param=unbankable,^true
+category=xp_lamp
+
