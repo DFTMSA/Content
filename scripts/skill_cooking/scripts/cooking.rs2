@@ -100,14 +100,19 @@ if (inv_total(worn, gauntlets_of_cooking) > 0 & ($low_gauntlets > null | $high_g
     $high = $high_cookomatic;
 }
 def_boolean $passes_roll;
-// field can specify 0 to always burn, or 1 to always cook
-if ($low = 0 & $high = 0) {
-    $passes_roll = false;
-} else if ($low = 1 & $high = 1) {
+if (%relic_masterchef = true) {
     $passes_roll = true;
 } else {
-    $passes_roll = stat_random(cooking, $low, $high);
+    // field can specify 0 to always burn, or 1 to always cook
+    if ($low = 0 & $high = 0) {
+        $passes_roll = false;
+    } else if ($low = 1 & $high = 1) {
+        $passes_roll = true;
+    } else {
+        $passes_roll = stat_random(cooking, $low, $high);
+    }
 }
+
 def_namedobj $burnt_item = db_getfield($data,cooking_generic:burnt,0);
 def_namedobj $additional_item = db_getfield($data,cooking_generic:additional,0);
 def_int $experience = db_getfield($data,cooking_generic:experience,0);

@@ -33,3 +33,7 @@ scope=perm
 [relic_coal_efficiency]
 type=boolean
 scope=perm
+
+[relic_masterchef]
+type=boolean
+scope=perm

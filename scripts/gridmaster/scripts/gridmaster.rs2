@@ -9,6 +9,7 @@ if_openmain(gridmaster);
 %relic_power_fisher = true;
 %relic_corner_cutter = true;
 %relic_coal_efficiency = true;
+%relic_masterchef = true;
 
 %gridmaster_tile0_unlockable = 0;
 %gridmaster_tile0_unlocked = 0;
