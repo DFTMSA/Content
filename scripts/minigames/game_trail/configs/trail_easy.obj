@@ -63,6 +63,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the chest in the|Duke of Lumbridge's bedroom.
+param=trail_teleport,1_50_50_9_18
 tradeable=no
 
 [trail_clue_easy_simple002]
@@ -79,6 +80,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the crate in the left-|hand tower of Lumbridge Castle.
+param=trail_teleport,1_50_50_28_16
 tradeable=no
 
 [trail_clue_easy_simple003]
@@ -95,6 +97,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the boxes in the goblin|house near Lumbridge.
+param=trail_teleport,0_50_50_48_46
 tradeable=no
 
 [trail_clue_easy_simple004]
@@ -111,6 +114,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the chests upstairs in|Al Kharid Palace.
+param=trail_teleport,1_51_49_37_33
 tradeable=no
 
 [trail_clue_easy_simple005]
@@ -127,6 +131,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Speak to Hans to|solve the clue.
+param=trail_teleport,0_50_50_21_19
 tradeable=no
 
 [trail_clue_easy_simple006]
@@ -143,6 +148,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the crates in the|most north-western house in Al Kharid.
+param=trail_teleport,0_51_50_25_2
 tradeable=no
 
 [trail_clue_easy_simple007]
@@ -159,6 +165,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Talk to Zeke in Al Kharid.
+param=trail_teleport,0_51_49_23_53
 tradeable=no
 
 [trail_clue_easy_simple008]
@@ -175,6 +182,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Speak to the tanner|in Al Kharid.
+param=trail_teleport,0_51_49_9_55
 tradeable=no
 
 [trail_clue_easy_simple009]
@@ -191,6 +199,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the boxes in|the house near the|south entrance to Varrock.
+param=trail_teleport,0_50_52_3_56
 tradeable=no
 
 [trail_clue_easy_simple010]
@@ -207,6 +216,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Speak to the bartender of the|Blue Moon Inn in Varrock.
+param=trail_teleport,0_50_53_22_6
 tradeable=no
 
 [trail_clue_easy_simple011]
@@ -223,6 +233,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the drawers, upstairs|in the bank to|the East of Varrock.
+param=trail_teleport,1_50_53_50_28
 tradeable=no
 
 [trail_clue_easy_simple012]
@@ -239,6 +250,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the crates|in Horvik's armoury.
+param=trail_teleport,0_50_53_28_41
 tradeable=no
 
 [trail_clue_easy_simple013]
@@ -255,6 +267,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the drawers in|one of Gertrude's bedrooms.
+param=trail_teleport,0_49_53_20_14
 tradeable=no
 
 [trail_clue_easy_simple014]
@@ -271,6 +284,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the boxes in the|Barbarian Village helmet shop.
+param=trail_teleport,0_48_53_1_38
 tradeable=no
 
 [trail_clue_easy_simple015]
@@ -287,6 +301,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the drawers upstairs|in Falador's shield shop.
+param=trail_teleport,1_46_52_27_58
 tradeable=no
 
 [trail_clue_easy_simple016]
@@ -303,6 +318,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the boxes of|Falador's general store.
+param=trail_teleport,0_46_52_11_62
 tradeable=no
 
 [trail_clue_easy_simple017]
@@ -319,6 +335,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Talk to the Squire in the|White Knights' castle in Falador.
+param=trail_teleport,0_46_52_27_13
 tradeable=no
 
 [trail_clue_easy_simple018]
@@ -335,6 +352,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the drawers in|Falador's chain mail shop.
+param=trail_teleport,0_46_51_25_46
 tradeable=no
 
 [trail_clue_easy_simple019]
@@ -351,6 +369,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the crates in the|Port Sarim Fishing shop.
+param=trail_teleport,0_47_50_4_22
 tradeable=no
 
 [trail_clue_easy_simple020]
@@ -367,6 +386,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Talk to the bartender of the|Rusty Anchor in Port Sarim.
+param=trail_teleport,0_47_50_39_57
 tradeable=no
 
 [trail_clue_easy_simple021]
@@ -383,6 +403,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Speak to Ned in|Draynor Village.
+param=trail_teleport,0_48_50_27_58
 tradeable=no
 
 [trail_clue_easy_simple022]
@@ -399,6 +420,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Speak to Doric, who|lives north of Falador.
+param=trail_teleport,0_46_53_8_59
 tradeable=no
 
 [trail_clue_easy_simple023]
@@ -415,6 +437,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Speak to Gaius in Taverley.
+param=trail_teleport,0_45_53_5_58
 tradeable=no
 
 [trail_clue_easy_simple024]
@@ -431,6 +454,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the drawers in|Catherby's Archery shop.
+param=trail_teleport,0_44_53_9_50
 tradeable=no
 
 [trail_clue_easy_simple025]
@@ -447,6 +471,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Speak to Arhein in Catherby.
+param=trail_teleport,0_43_53_51_37
 tradeable=no
 
 [trail_clue_easy_simple026]
@@ -463,6 +488,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Speak to Sir Kay|in Camelot Castle.
+param=trail_teleport,0_43_54_9_45
 tradeable=no
 
 [trail_clue_easy_simple027]
@@ -479,6 +505,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the chest in the left-|hand tower of Camelot Castle.
+param=trail_teleport,2_42_54_60_39
 tradeable=no
 
 [trail_clue_easy_simple028]
@@ -495,6 +522,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the crates in the|guard house of the northern|gate of East Ardougne.
+param=trail_teleport,0_41_52_21_10
 tradeable=no
 
 [trail_clue_easy_simple029]
@@ -511,6 +539,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the boxes just|outside the Armour shop|in East Ardougne.
+param=trail_teleport,0_41_51_30_35
 tradeable=no
 
 [trail_clue_easy_simple030]
@@ -527,6 +556,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the crates in East|Ardougne's general store.
+param=trail_teleport,0_40_51_55_27
 tradeable=no
 
 [trail_clue_easy_simple031]
@@ -543,6 +573,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the crates in the shed|just north of East Ardougne.
+param=trail_teleport,0_40_52_57_19
 tradeable=no
 
 [trail_clue_easy_vague001]
@@ -559,6 +590,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the drawers|above Varrock's shops.
+param=trail_teleport,1_50_53_6_27
 tradeable=no
 
 [trail_clue_easy_vague002]
@@ -575,6 +607,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the crates near|a cart in Varrock.
+param=trail_teleport,0_50_53_26_60
 tradeable=no
 
 [trail_clue_easy_vague003]
@@ -591,6 +624,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Search the drawers found upstairs|in East Ardougne's houses.
+param=trail_teleport,1_40_51_14_62
 tradeable=no
 
 [trail_clue_easy_vague004]
@@ -607,6 +641,7 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,A crate found in the|tower of a church is|your next location.
+param=trail_teleport,1_40_51_52_40
 tradeable=no
 
 [trail_clue_easy_vague005]
@@ -623,4 +658,5 @@ iop1=Read
 weight=20g
 category=trail_clue_easy
 param=trail_desc,Look in the ground floor|crates of houses in Falador.
+param=trail_teleport,0_47_52_21_27
 tradeable=no

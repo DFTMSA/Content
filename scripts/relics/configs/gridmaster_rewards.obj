@@ -442,3 +442,17 @@ param=rangedefence,72
 param=strengthbonus,7
 tradeable=no
 category=armour_shield
+
+
+[clue_compass]
+name=Clue compass
+desc=Useful for finding treasure.
+weight=100g
+members=yes
+model=model_2525_obj
+2dyof=-1
+2dzoom=690
+2dyan=2032
+2dxan=368
+tradeable=no
+iop1=Teleport
