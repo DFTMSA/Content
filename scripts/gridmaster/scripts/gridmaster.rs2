@@ -16,6 +16,7 @@ if_openmain(gridmaster);
 %relic_wasteless_herblore = true;
 %relic_overcharged = true;
 %relic_cannoneer = true;
+%relic_moisturizer = true;
 
 %gridmaster_tile0_unlockable = 0;
 %gridmaster_tile0_unlocked = 0;

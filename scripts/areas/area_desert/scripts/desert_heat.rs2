@@ -64,6 +64,7 @@ if(~inzone_coord_pair_table(desert_zones, coord) = false & %desert = ^true) {
 }
 
 [timer,desert_heat]
+if (%relic_moisturizer = true) return;
 if(~inzone_coord_pair_table(desert_zones, coord) = false) { // shouldnt ever happen but failsafe
     %desert = ^false;
     cleartimer(desert_heat);

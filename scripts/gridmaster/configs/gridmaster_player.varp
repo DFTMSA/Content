@@ -61,3 +61,7 @@ scope=perm
 [relic_cannoneer]
 type=boolean
 scope=perm
+
+[relic_moisturizer]
+type=boolean
+scope=perm
