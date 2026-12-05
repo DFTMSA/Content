@@ -4,7 +4,8 @@ anim(human_eat, 0);
 def_obj $consumable = last_item;
 %dragonresist = calc(map_clock + 600);
 // change item to its next stage. default is null
-inv_setslot(inv, last_slot, oc_param($consumable, next_obj_stage), 1);
+if (%relic_bottomless_brew = false) inv_setslot(inv, last_slot, oc_param($consumable, next_obj_stage), 1);
+
 ~consume_effect_messages($consumable, stat(hitpoints), false);
 
 [proc,set_antifire_login]

@@ -1,12 +1,22 @@
 
 [label,consume_effect_stat]
 def_obj $consumable = last_item;
+def_boolean $consume_item = true;
 
-// change item to its next stage. default is null
-inv_delslot(inv, last_slot);
-if (oc_param($consumable, next_obj_stage) ! null) {
-    inv_setslot(inv, last_slot, oc_param($consumable, next_obj_stage), 1);
+if (oc_category($consumable) = category_69) {
+    if (%relic_bottomless_brew = true) $consume_item = false;
+} else {
+    if (%relic_eternal_sustenance = true) $consume_item = false;
 }
+
+if ($consume_item = true) {
+    // change item to its next stage. default is null
+    inv_delslot(inv, last_slot);
+    if (oc_param($consumable, next_obj_stage) ! null) {
+        inv_setslot(inv, last_slot, oc_param($consumable, next_obj_stage), 1);
+    }
+}
+
 anim(human_eat, 0);
 ~consume_effect_apply($consumable, false);
 
@@ -16,9 +26,11 @@ anim(human_eat, 0);
 [label,consume_effect_stat2]
 def_obj $consumable = last_item;
 
-inv_delslot(inv, last_slot);
-if (oc_param($consumable, next_obj_stage) ! null) {
-    inv_add(inv, oc_param($consumable, next_obj_stage), 1);
+if (%relic_eternal_sustenance = false) {
+    inv_delslot(inv, last_slot);
+    if (oc_param($consumable, next_obj_stage) ! null) {
+        inv_add(inv, oc_param($consumable, next_obj_stage), 1);
+    }
 }
 anim(human_eat, 0);
 ~consume_effect_apply($consumable, false);
@@ -27,10 +39,12 @@ anim(human_eat, 0);
 [label,consume_effect_stat_say]
 def_obj $consumable = last_item;
 
-// change item to its next stage. default is null
-inv_delslot(inv, last_slot);
-if ($consumable ! null & oc_param($consumable, next_obj_stage) ! null) {
-    inv_setslot(inv, last_slot, oc_param($consumable, next_obj_stage), 1);
+if (%relic_eternal_sustenance = false) {
+    // change item to its next stage. default is null
+    inv_delslot(inv, last_slot);
+    if ($consumable ! null & oc_param($consumable, next_obj_stage) ! null) {
+        inv_setslot(inv, last_slot, oc_param($consumable, next_obj_stage), 1);
+    }
 }
 anim(human_eat, 0);
 ~consume_effect_apply($consumable, true);
@@ -117,29 +131,34 @@ if ($consumable ! null & oc_category($consumable) = category_69) {
             mes("You drink the <lowercase(oc_name($consumable))>.");
         }
     }
-    // potions have delay: https://www.youtube.com/watch?v=s5sDZdBzapk&t=151s
-    if (db_getfieldcount($message_data, consume_messages_table:message_delay) > 0) {
-        p_delay(db_getfield($message_data, consume_messages_table:message_delay, 0));
-    }
-    if ($consumable = vial_empty) {
-        mes("You have finished your potion.");
+    if (%relic_bottomless_brew = false) {
+        // potions have delay: https://www.youtube.com/watch?v=s5sDZdBzapk&t=151s
+        if (db_getfieldcount($message_data, consume_messages_table:message_delay) > 0) {
+            p_delay(db_getfield($message_data, consume_messages_table:message_delay, 0));
+        }
+        if ($consumable = vial_empty) {
+            mes("You have finished your potion.");
+            return;
+        }
+        $consumable = oc_param($consumable, next_obj_stage);
+        if ($consumable = vial_empty) {
+            mes("You have 1 dose of potion left.");
+            return;
+        }
+        $consumable = oc_param($consumable, next_obj_stage);
+        if ($consumable = vial_empty) {
+            mes("You have 2 doses of potion left.");
+            return;
+        }
+        $consumable = oc_param($consumable, next_obj_stage);
+        if ($consumable = vial_empty) {
+            mes("You have 3 doses of potion left.");
+            return;
+        }
+    } else {
         return;
     }
-    $consumable = oc_param($consumable, next_obj_stage);
-    if ($consumable = vial_empty) {
-        mes("You have 1 dose of potion left.");
-        return;
-    }
-    $consumable = oc_param($consumable, next_obj_stage);
-    if ($consumable = vial_empty) {
-        mes("You have 2 doses of potion left.");
-        return;
-    }
-    $consumable = oc_param($consumable, next_obj_stage);
-    if ($consumable = vial_empty) {
-        mes("You have 3 doses of potion left.");
-        return;
-    }
+
 }
 // display consume_message1 on line one
 // display consume_message2 on line two

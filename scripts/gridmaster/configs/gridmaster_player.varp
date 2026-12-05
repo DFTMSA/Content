@@ -37,3 +37,11 @@ scope=perm
 [relic_masterchef]
 type=boolean
 scope=perm
+
+[relic_eternal_sustenance]
+type=boolean
+scope=perm
+
+[relic_bottomless_brew]
+type=boolean
+scope=perm
