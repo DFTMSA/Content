@@ -13,6 +13,7 @@ if_openmain(gridmaster);
 %relic_eternal_sustenance = true;
 %relic_bottomless_brew = true;
 %relic_runecraft_master = true;
+%relic_wasteless_herblore = true;
 
 %gridmaster_tile0_unlockable = 0;
 %gridmaster_tile0_unlocked = 0;
