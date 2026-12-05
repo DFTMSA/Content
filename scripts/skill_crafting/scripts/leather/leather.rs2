@@ -84,16 +84,18 @@ if (inv_total(inv, thread) < 1) {
     return;
 }
 // delete thread after 5 uses are met
-%thread_used = calc(%thread_used + 1);
+if (%relic_production_prodigy = false) %thread_used = calc(%thread_used + 1);
 if (%thread_used > 4) {
     inv_del(inv, thread, 1);
     mes("You use up one of your reels of Thread.");
     %thread_used = 0;
 }
-inv_del(inv, $leather, $leather_count);
+def_int $amount = 1;
+if (%relic_production_prodigy = true) $amount = calc(inv_total(inv, $leather) / $leather_count);
+inv_del(inv, $leather, calc($amount * $leather_count));
 
-inv_add(inv, $product, 1);
-stat_advance(crafting, db_getfield($product_data, craft_leather_table:productexp, 0));
+inv_add(inv, $product, $amount);
+stat_advance(crafting, calc($amount * db_getfield($product_data, craft_leather_table:productexp, 0)));
 mes("You make <db_getfield($product_data, craft_leather_table:name, 0)>.");
 //----------------------------
 

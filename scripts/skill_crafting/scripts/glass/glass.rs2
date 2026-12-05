@@ -39,18 +39,21 @@ if (inv_total(inv, bucket_sand) < 1) {
     ~mesbox("You need some Sand to make Glass.");
     return;
 }
+def_int $amount = 1;
+if (%relic_production_prodigy = true) $amount = min(inv_total(inv, bucket_sand), inv_total(inv, soda_ash));
+
 // delete and add items in this order
-inv_del(inv, bucket_sand, 1);
-inv_add(inv, bucket_empty, 1);
-inv_del(inv, soda_ash, 1);
-inv_add(inv, molten_glass, 1);
+inv_del(inv, bucket_sand, $amount);
+inv_add(inv, bucket_empty, $amount);
+inv_del(inv, soda_ash, $amount);
+inv_add(inv, molten_glass, $amount);
 // play anim and sound
 anim(human_furnace,0);
 sound_synth(furnace,0,0);
 // success message
 mes("You heat the sand and soda ash in the furnace to make glass.");
 // give xp
-stat_advance(crafting, 200);
+stat_advance(crafting, calc($amount * 200));
 
 
 [label,craft_glass_interface]
@@ -79,16 +82,18 @@ if (stat(crafting) < $level) {
     mes("You need level <tostring($level)> Crafting to make <$name>.");
     return;
 }
+def_int $amount = 1;
+if (%relic_production_prodigy = true) $amount = inv_total(inv, molten_glass);
 // delete molten glass
-inv_del(inv, molten_glass, 1);
+inv_del(inv, molten_glass, $amount);
 // add item
-inv_add(inv, $glass_item, 1);
+inv_add(inv, $glass_item, $amount);
 // play anim
 anim(human_glassblowing,0);
 // display game message
 mes("You make <$name>.");
 // give xp
-stat_advance(crafting, struct_param($struct, productexp));
+stat_advance(crafting, calc($amount * struct_param($struct, productexp)));
 if ($glass_item = "stafforb") {
     if (%gridtask_craft_orb = 1) {
         %gridtask_craft_orb = 2;

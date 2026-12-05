@@ -69,3 +69,7 @@ scope=perm
 [relic_prayerboost]
 type=boolean
 scope=perm
+
+[relic_production_prodigy]
+type=boolean
+scope=perm

@@ -30,10 +30,12 @@ if (afk_event = ^true) {
 anim(human_spinningwheel, 0);
 loc_anim(spinningwheel);
 // if sound is found, play here
-inv_del(inv, struct_param($struct, ingredient), 1);
-inv_add(inv, struct_param($struct, product), 1);
+def_int $amount = 1;
+if (%relic_production_prodigy = true) $amount = inv_total(inv, struct_param($struct, ingredient));
+inv_del(inv, struct_param($struct, ingredient), $amount);
+inv_add(inv, struct_param($struct, product), $amount);
 mes(struct_param($struct, processmessage));
-stat_advance(crafting, struct_param($struct, productexp));
+stat_advance(crafting, calc($amount * struct_param($struct, productexp)));
 p_delay(3);
 //weakqueue(crafting_spinning, 2, $struct);
 

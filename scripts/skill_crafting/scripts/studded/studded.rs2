@@ -47,13 +47,15 @@ if (stat(crafting) < struct_param($struct, levelrequired)) {
 }
 
 // delete items
-inv_del(inv, struct_param($struct, ingredient), 1);
-inv_del(inv, studs, 1);
+def_int $amount = 1;
+if (%relic_production_prodigy = true) $amount = min(inv_total(inv, struct_param($struct, ingredient)), inv_total(inv, studs));
+inv_del(inv, struct_param($struct, ingredient), $amount);
+inv_del(inv, studs, $amount);
 
 // add item
-inv_add(inv, struct_param($struct, product), 1);
+inv_add(inv, struct_param($struct, product), $amount);
 
-stat_advance(crafting, struct_param($struct, productexp));
+stat_advance(crafting, calc($amount * struct_param($struct, productexp)));
 
 // display game message
 mes(struct_param($struct, productmessage));
