@@ -17,6 +17,7 @@ if_openmain(gridmaster);
 %relic_overcharged = true;
 %relic_cannoneer = true;
 %relic_moisturizer = true;
+%relic_prayerboost = true;
 
 %gridmaster_tile0_unlockable = 0;
 %gridmaster_tile0_unlocked = 0;

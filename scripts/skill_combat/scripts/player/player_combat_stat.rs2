@@ -208,22 +208,28 @@ switch_int(.%damagetype) {
 .%com_defendanim = ~combat_defend_anim($weapon);
 
 [proc,check_attack_prayer]()(int)
-if (%prayer2 = ^true) return (105);
-if (%prayer5 = ^true) return (110);
-if (%prayer11 = ^true) return (115);
-else return(100);
+def_int $boost = 0;
+if (%prayer2 = ^true) $boost = 5;
+if (%prayer5 = ^true) $boost = 10;
+if (%prayer11 = ^true) $boost = 15;
+if (%relic_prayerboost = true) $boost = calc(2 * $boost);
+return(calc(100 + $boost));
 
 [proc,check_defence_prayer]()(int)
-if (%prayer0 = ^true) return (105);
-if (%prayer3 = ^true) return (110);
-if (%prayer9 = ^true) return (115);
-else return(100);
+def_int $boost = 0;
+if (%prayer0 = ^true) $boost = 5;
+if (%prayer3 = ^true) $boost = 10;
+if (%prayer9 = ^true) $boost = 15;
+if (%relic_prayerboost = true) $boost = calc(2 * $boost);
+return(calc(100 + $boost));
 
 [proc,check_strength_prayer]()(int)
-if (%prayer1 = ^true) return (105);
-if (%prayer4 = ^true) return (110);
-if (%prayer10 = ^true) return (115);
-else return(100);
+def_int $boost = 0;
+if (%prayer1 = ^true) $boost = 5;
+if (%prayer4 = ^true) $boost = 10;
+if (%prayer10 = ^true) $boost = 15;
+if (%relic_prayerboost = true) $boost = calc(2 * $boost);
+return(calc(100 + $boost));
 
 [proc,check_protect_prayer](int $style)(boolean)
 if (($style = ^melee_style | $style = ^stab_style | $style = ^slash_style | $style = ^crush_style) & %prayer14 = ^true) return (true);

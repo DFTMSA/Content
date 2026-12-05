@@ -65,3 +65,7 @@ scope=perm
 [relic_moisturizer]
 type=boolean
 scope=perm
+
+[relic_prayerboost]
+type=boolean
+scope=perm
