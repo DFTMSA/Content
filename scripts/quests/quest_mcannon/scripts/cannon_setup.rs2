@@ -238,8 +238,10 @@ if (inv_freespace(inv) < 4) {
     return;
 }
 ~pickup_cannon;
+def_int $max_cannonball = 30;
+if (%relic_cannoneer = true) $max_cannonball = 50;
 if (%rockthrower > 0) {
-    inv_add(inv, mcannonball, min(30, %rockthrower));
+    inv_add(inv, mcannonball, min($max_cannonball, %rockthrower));
 }
 %rockthrower = 0;
 
@@ -267,11 +269,13 @@ if (last_useitem = mcannonball) {
         mes("This is not your cannon."); // osrs
         return;
     }
-    if (%rockthrower >= 30) {
+    def_int $max_cannonball = 30;
+    if (%relic_cannoneer = true) $max_cannonball = 50;
+    if (%rockthrower >= $max_cannonball) {
         mes("The cannon is already full of ammo."); // osrs
         return;
     }
-    def_int $count = min(sub(30, max(%rockthrower, 0)), inv_total(inv, mcannonball));
+    def_int $count = min(sub($max_cannonball, max(%rockthrower, 0)), inv_total(inv, mcannonball));
     // with one cannon ball, it'd still be plural: https://youtu.be/5itKFWuomiM&t=132
     mes("You load the cannon with <tostring($count)> cannonballs."); // https://youtu.be/TeQXQDaawO0?t=239
     %rockthrower = add(%rockthrower, $count);

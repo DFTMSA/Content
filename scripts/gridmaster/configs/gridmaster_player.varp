@@ -57,3 +57,7 @@ scope=perm
 [relic_overcharged]
 type=boolean
 scope=perm
+
+[relic_cannoneer]
+type=boolean
+scope=perm
