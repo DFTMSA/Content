@@ -47,7 +47,7 @@ iop1=Look through
 tradeable=no
 
 [trail_clue_easy_map001_casket]
-name=Casket
+name=Casket (easy)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -64,7 +64,7 @@ tradeable=no
 
 // rename: cert_trail_clue_easy_map001_casket
 [obj_2715]
-name=Casket
+name=Casket (easy)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -80,7 +80,7 @@ stackable=yes
 tradeable=no
 
 [trail_clue_easy_map002_casket]
-name=Casket
+name=Casket (easy)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -97,7 +97,7 @@ tradeable=no
 
 // rename: cert_trail_clue_easy_map002_casket
 [obj_2718]
-name=Casket
+name=Casket (easy)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -113,7 +113,7 @@ stackable=yes
 tradeable=no
 
 [trail_clue_easy_map003_casket]
-name=Casket
+name=Casket (easy)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -130,7 +130,7 @@ tradeable=no
 
 // rename: cert_trail_clue_easy_map003_casket
 [obj_2721]
-name=Casket
+name=Casket (easy)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -146,7 +146,7 @@ stackable=yes
 tradeable=no
 
 [trail_clue_hard_sextant001_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -162,7 +162,7 @@ category=trail_casket_hard
 tradeable=no
 
 [trail_clue_hard_sextant002_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -178,7 +178,7 @@ category=trail_casket_hard
 tradeable=no
 
 [trail_clue_hard_sextant003_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -194,7 +194,7 @@ category=trail_casket_hard
 tradeable=no
 
 [trail_clue_hard_sextant007_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -210,7 +210,7 @@ category=trail_casket_hard
 tradeable=no
 
 [trail_clue_hard_sextant008_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -226,7 +226,7 @@ category=trail_casket_hard
 tradeable=no
 
 [trail_clue_hard_sextant009_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -242,7 +242,7 @@ category=trail_casket_hard
 tradeable=no
 
 [trail_clue_hard_sextant010_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -258,7 +258,7 @@ category=trail_casket_hard
 tradeable=no
 
 [trail_clue_hard_sextant011_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -274,7 +274,7 @@ category=trail_casket_hard
 tradeable=no
 
 [trail_clue_hard_sextant012_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -290,7 +290,7 @@ category=trail_casket_hard
 tradeable=no
 
 [trail_clue_hard_sextant013_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -618,7 +618,7 @@ category=trail_puzzle_piece
 param=puzzle_piece_id,23
 
 [trail_clue_hard_riddle002_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -634,7 +634,7 @@ category=trail_casket_hard
 tradeable=no
 
 [trail_clue_hard_riddle003_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -650,7 +650,7 @@ category=trail_casket_hard
 tradeable=no
 
 [trail_clue_hard_riddle004_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -666,7 +666,7 @@ category=trail_casket_hard
 tradeable=no
 
 [trail_clue_hard_riddle005_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -682,7 +682,7 @@ category=trail_casket_hard
 tradeable=no
 
 [trail_clue_hard_riddle007_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -698,7 +698,7 @@ category=trail_casket_hard
 tradeable=no
 
 [trail_clue_hard_riddle009_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -714,7 +714,7 @@ category=trail_casket_hard
 tradeable=no
 
 [trail_clue_hard_riddle010_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -730,7 +730,7 @@ category=trail_casket_hard
 tradeable=no
 
 [trail_clue_hard_riddle011_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -788,7 +788,7 @@ category=trail_puzzle
 tradeable=no
 
 [trail_clue_medium_sextant001_casket]
-name=Casket
+name=Casket (medium)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -804,7 +804,7 @@ category=trail_casket_medium
 tradeable=no
 
 [trail_clue_medium_map001_casket]
-name=Casket
+name=Casket (medium)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -820,7 +820,7 @@ category=trail_casket_medium
 tradeable=no
 
 [trail_clue_medium_map002_casket]
-name=Casket
+name=Casket (medium)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -836,7 +836,7 @@ category=trail_casket_medium
 tradeable=no
 
 [trail_clue_medium_sextant002_casket]
-name=Casket
+name=Casket (medium)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -852,7 +852,7 @@ category=trail_casket_medium
 tradeable=no
 
 [trail_clue_medium_sextant003_casket]
-name=Casket
+name=Casket (medium)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -868,7 +868,7 @@ category=trail_casket_medium
 tradeable=no
 
 [trail_clue_medium_sextant004_casket]
-name=Casket
+name=Casket (medium)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -884,7 +884,7 @@ category=trail_casket_medium
 tradeable=no
 
 [trail_clue_medium_sextant005_casket]
-name=Casket
+name=Casket (medium)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -900,7 +900,7 @@ category=trail_casket_medium
 tradeable=no
 
 [trail_clue_medium_sextant006_casket]
-name=Casket
+name=Casket (medium)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -916,7 +916,7 @@ category=trail_casket_medium
 tradeable=no
 
 [trail_clue_medium_sextant007_casket]
-name=Casket
+name=Casket (medium)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -932,7 +932,7 @@ category=trail_casket_medium
 tradeable=no
 
 [trail_clue_medium_sextant008_casket]
-name=Casket
+name=Casket (medium)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -948,7 +948,7 @@ category=trail_casket_medium
 tradeable=no
 
 [trail_clue_medium_sextant009_casket]
-name=Casket
+name=Casket (medium)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -964,7 +964,7 @@ category=trail_casket_medium
 tradeable=no
 
 [trail_clue_medium_sextant010_casket]
-name=Casket
+name=Casket (medium)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -980,7 +980,7 @@ category=trail_casket_medium
 tradeable=no
 
 [trail_clue_medium_sextant011_casket]
-name=Casket
+name=Casket (medium)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -996,7 +996,7 @@ category=trail_casket_medium
 tradeable=no
 
 [trail_clue_medium_sextant012_casket]
-name=Casket
+name=Casket (medium)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -1012,7 +1012,7 @@ category=trail_casket_medium
 tradeable=no
 
 [trail_clue_medium_sextant013_casket]
-name=Casket
+name=Casket (medium)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj

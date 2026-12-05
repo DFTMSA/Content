@@ -1,5 +1,5 @@
 [trail_clue_medium_map001]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=Part of the world map, but where?
 cost=1
 members=yes
@@ -17,7 +17,7 @@ tradeable=no
 
 // this clue is unobtainable!
 [trail_clue_medium_map002]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=Part of the world map, but where?
 cost=1
 members=yes
@@ -34,7 +34,7 @@ param=trail_casket,trail_clue_medium_map002_casket
 tradeable=no
 
 [trail_clue_medium_sextant001]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=Perhaps someone at the observatory can teach me to navigate?
 cost=1
 members=yes
@@ -53,7 +53,7 @@ param=trail_casket,trail_clue_medium_sextant001_casket
 tradeable=no
 
 [trail_clue_medium_sextant002]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=Perhaps someone at the observatory can teach me to navigate?
 cost=1
 members=yes
@@ -72,7 +72,7 @@ param=trail_casket,trail_clue_medium_sextant002_casket
 tradeable=no
 
 [trail_clue_medium_sextant003]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=Perhaps someone at the observatory can teach me to navigate?
 cost=1
 members=yes
@@ -91,7 +91,7 @@ param=trail_casket,trail_clue_medium_sextant003_casket
 tradeable=no
 
 [trail_clue_medium_sextant004]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=Perhaps someone at the observatory can teach me to navigate?
 cost=1
 members=yes
@@ -110,7 +110,7 @@ param=trail_casket,trail_clue_medium_sextant004_casket
 tradeable=no
 
 [trail_clue_medium_sextant005]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=Perhaps someone at the observatory can teach me to navigate?
 cost=1
 members=yes
@@ -129,7 +129,7 @@ param=trail_casket,trail_clue_medium_sextant005_casket
 tradeable=no
 
 [trail_clue_medium_sextant006]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=Perhaps someone at the observatory can teach me to navigate?
 cost=1
 members=yes
@@ -148,7 +148,7 @@ param=trail_casket,trail_clue_medium_sextant006_casket
 tradeable=no
 
 [trail_clue_medium_sextant007]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=Perhaps someone at the observatory can teach me to navigate?
 cost=1
 members=yes
@@ -167,7 +167,7 @@ param=trail_casket,trail_clue_medium_sextant007_casket
 tradeable=no
 
 [trail_clue_medium_sextant008]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=Perhaps someone at the observatory can teach me to navigate?
 cost=1
 members=yes
@@ -186,7 +186,7 @@ param=trail_casket,trail_clue_medium_sextant008_casket
 tradeable=no
 
 [trail_clue_medium_sextant009]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=Perhaps someone at the observatory can teach me to navigate?
 cost=1
 members=yes
@@ -205,7 +205,7 @@ param=trail_casket,trail_clue_medium_sextant009_casket
 tradeable=no
 
 [trail_clue_medium_sextant010]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=Perhaps someone at the observatory can teach me to navigate?
 cost=1
 members=yes
@@ -224,7 +224,7 @@ param=trail_casket,trail_clue_medium_sextant010_casket
 tradeable=no
 
 [trail_clue_medium_sextant011]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=Perhaps someone at the observatory can teach me to navigate?
 cost=1
 members=yes
@@ -243,7 +243,7 @@ param=trail_casket,trail_clue_medium_sextant011_casket
 tradeable=no
 
 [trail_clue_medium_sextant012]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=Perhaps someone at the observatory can teach me to navigate?
 cost=1
 members=yes
@@ -262,7 +262,7 @@ param=trail_casket,trail_clue_medium_sextant012_casket
 tradeable=no
 
 [trail_clue_medium_sextant013]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=Perhaps someone at the observatory can teach me to navigate?
 cost=1
 members=yes
@@ -281,7 +281,7 @@ param=trail_casket,trail_clue_medium_sextant013_casket
 tradeable=no
 
 [trail_clue_medium_riddle001]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=A clue!
 cost=1
 members=yes
@@ -297,7 +297,7 @@ param=trail_desc,You'll need to look for|a town with a central|fountain. Look fo
 tradeable=no
 
 [trail_clue_medium_riddle002]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=A clue!
 cost=1
 members=yes
@@ -313,7 +313,7 @@ param=trail_desc,In a town where the guards|are armed with maces, search|the ups
 tradeable=no
 
 [trail_clue_medium_riddle003]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=A clue!
 cost=1
 members=yes
@@ -329,7 +329,7 @@ param=trail_desc,In a town where thieves|steal from stalls, search for|some draw
 tradeable=no
 
 [trail_clue_medium_riddle004]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=A clue!
 cost=1
 members=yes
@@ -345,7 +345,7 @@ param=trail_desc,In a town where everyone has|perfect vision, seek some|locked d
 tradeable=no
 
 [trail_clue_medium_riddle005]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=A clue!
 cost=1
 members=yes
@@ -361,7 +361,7 @@ param=trail_desc,In a town where wizards are|known to gather, search|upstairs in
 tradeable=no
 
 [trail_clue_medium_anagram001]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=A clue!
 cost=1
 members=yes
@@ -377,7 +377,7 @@ param=trail_desc,Speak to Hazelmere.
 tradeable=no
 
 [trail_clue_medium_anagram002]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=A clue!
 cost=1
 members=yes
@@ -393,7 +393,7 @@ param=trail_desc,This anagram reveals|who to speak to next:||OK CO
 tradeable=no
 
 [trail_clue_medium_anagram003]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=A clue!
 cost=1
 members=yes
@@ -409,7 +409,7 @@ param=trail_desc,This anagram reveals|who to speak to next:||EEK ZERO OP
 tradeable=no
 
 [trail_clue_medium_anagram004]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=A clue!
 cost=1
 members=yes
@@ -425,7 +425,7 @@ param=trail_desc,This anagram reveals|who to speak to next:||EL OW
 tradeable=no
 
 [trail_clue_medium_anagram005]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=A clue!
 cost=1
 members=yes
@@ -441,7 +441,7 @@ param=trail_desc,Speak to Hajedy.
 tradeable=no
 
 [trail_clue_medium_anagram006]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=A clue!
 cost=1
 members=yes
@@ -458,7 +458,7 @@ param=trail_desc,This anagram reveals|who to speak to next:||BAR BELL SEEK
 tradeable=no
 
 [trail_clue_medium_anagram007]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=A clue!
 cost=1
 members=yes
@@ -474,7 +474,7 @@ param=trail_desc,This anagram reveals|who to speak to next:||ARE COL
 tradeable=no
 
 [trail_clue_medium_anagram008]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=A clue!
 cost=1
 members=yes
@@ -490,7 +490,7 @@ param=trail_desc,Speak to a referee.
 tradeable=no
 
 [trail_clue_medium_anagram009]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=A clue!
 cost=1
 members=yes
@@ -506,7 +506,7 @@ param=trail_desc,Speak to Donovan, the|Family Handyman.
 tradeable=no
 
 [trail_clue_medium_anagram010]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=A clue!
 cost=1
 members=yes
@@ -522,7 +522,7 @@ param=trail_desc,This anagram reveals|who to speak to next:||PEATY PERT
 tradeable=no
 
 [trail_clue_medium_anagram011]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=A clue!
 cost=1
 members=yes
@@ -538,7 +538,7 @@ param=trail_desc,This anagram reveals|who to speak to next:||GOBLIN KERN
 tradeable=no
 
 [trail_clue_medium_anagram012]
-name=Clue scroll
+name=Clue scroll (medium)
 desc=A clue!
 cost=1
 members=yes

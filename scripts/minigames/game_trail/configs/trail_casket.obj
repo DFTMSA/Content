@@ -1,5 +1,5 @@
 [trail_clue_hard_sextant004_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -15,7 +15,7 @@ category=trail_casket_hard
 tradeable=no
 
 [trail_clue_hard_sextant005_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
@@ -31,7 +31,7 @@ category=trail_casket_hard
 tradeable=no
 
 [trail_clue_hard_sextant006_casket]
-name=Casket
+name=Casket (hard)
 desc=I hope there's treasure in it.
 weight=5kg
 model=model_2450_obj
