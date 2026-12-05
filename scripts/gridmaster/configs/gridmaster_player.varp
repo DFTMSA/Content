@@ -45,3 +45,7 @@ scope=perm
 [relic_bottomless_brew]
 type=boolean
 scope=perm
+
+[relic_runecraft_master]
+type=boolean
+scope=perm

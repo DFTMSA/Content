@@ -77,9 +77,14 @@ anim(human_runecraft, 0);
 spotanim_pl(runecrafting, 96, 0);
 
 def_int $rune_count_per_ess = 1;
-if (db_getfieldcount($data, runecraft_table:multiplier) > 0) {
-    $rune_count_per_ess = calc($level / db_getfield($data, runecraft_table:multiplier, 0) + 1);
+if (%relic_runecraft_master = true) {
+    $rune_count_per_ess = calc($level / 11 + 1);
+} else {
+    if (db_getfieldcount($data, runecraft_table:multiplier) > 0) {
+        $rune_count_per_ess = calc($level / db_getfield($data, runecraft_table:multiplier, 0) + 1);
+    }
 }
+
 def_int $craft_count = calc($total_ess * $rune_count_per_ess);
 
 if(sub(^max_32bit_int, inv_total(inv, $rune)) < $craft_count) {
@@ -91,16 +96,35 @@ if(sub(^max_32bit_int, inv_total(inv, $rune)) < $craft_count) {
 $total_ess = calc($craft_count / $rune_count_per_ess);
 
 inv_del(inv, blankrune, $total_ess);
-stat_advance(runecraft, calc($total_ess * db_getfield($data, runecraft_table:experience, 0)));
-// later revs they just use oc_name($rune), i think after 2007 or so
-mes("You bind the temple's power into <db_getfield($data, runecraft_table:name, 0)> Runes.");
-inv_add(inv, $rune, calc($total_ess * $rune_count_per_ess));
-if ($rune = "naturerune") {
-    if (%gridtask_craft_naturerune = 1) {
-        %gridtask_craft_naturerune = 2;
-        ~gridmaster_set_tile_unlockable(^gridtask_craft_naturerune_id, "Craft a nature rune");
+if (%relic_runecraft_master = true) {
+    stat_advance(runecraft, calc($total_ess * 1040));
+    mes("You bind the temple's power into various kinds of runes.");
+    inv_add(inv, soulrune, min(calc($total_ess * $rune_count_per_ess), calc(^max_32bit_int - inv_total(inv, soulrune))));
+    inv_add(inv, bloodrune, min(calc($total_ess * $rune_count_per_ess), calc(^max_32bit_int - inv_total(inv, bloodrune))));
+    inv_add(inv, deathrune, min(calc($total_ess * $rune_count_per_ess), calc(^max_32bit_int - inv_total(inv, deathrune))));
+    inv_add(inv, lawrune, min(calc($total_ess * $rune_count_per_ess), calc(^max_32bit_int - inv_total(inv, lawrune))));
+    inv_add(inv, naturerune, min(calc($total_ess * $rune_count_per_ess), calc(^max_32bit_int - inv_total(inv, naturerune))));
+    inv_add(inv, chaosrune, min(calc($total_ess * $rune_count_per_ess), calc(^max_32bit_int - inv_total(inv, chaosrune))));
+    inv_add(inv, cosmicrune, min(calc($total_ess * $rune_count_per_ess), calc(^max_32bit_int - inv_total(inv, cosmicrune))));
+    inv_add(inv, bodyrune, min(calc($total_ess * $rune_count_per_ess), calc(^max_32bit_int - inv_total(inv, bodyrune))));
+    inv_add(inv, firerune, min(calc($total_ess * $rune_count_per_ess), calc(^max_32bit_int - inv_total(inv, firerune))));
+    inv_add(inv, earthrune, min(calc($total_ess * $rune_count_per_ess), calc(^max_32bit_int - inv_total(inv, earthrune))));
+    inv_add(inv, waterrune, min(calc($total_ess * $rune_count_per_ess), calc(^max_32bit_int - inv_total(inv, waterrune))));
+    inv_add(inv, mindrune, min(calc($total_ess * $rune_count_per_ess), calc(^max_32bit_int - inv_total(inv, mindrune))));
+    inv_add(inv, airrune, min(calc($total_ess * $rune_count_per_ess), calc(^max_32bit_int - inv_total(inv, airrune))));
+} else {
+    stat_advance(runecraft, calc($total_ess * db_getfield($data, runecraft_table:experience, 0)));
+    // later revs they just use oc_name($rune), i think after 2007 or so
+    mes("You bind the temple's power into <db_getfield($data, runecraft_table:name, 0)> Runes.");
+    inv_add(inv, $rune, calc($total_ess * $rune_count_per_ess));
+    if ($rune = "naturerune") {
+        if (%gridtask_craft_naturerune = 1) {
+            %gridtask_craft_naturerune = 2;
+            ~gridmaster_set_tile_unlockable(^gridtask_craft_naturerune_id, "Craft a nature rune");
+        }
     }
 }
+
 p_delay(3);
 
 
