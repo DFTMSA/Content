@@ -1,0 +1,16 @@
+[opheld4,wilderness_amulet] @wilderness_amulet_interface;
+
+
+[label,wilderness_amulet_interface]
+mes("You rub the amulet...");
+def_int $choice = ~p_choice5_header("Chaos temple.", 1, "Bandit camp.", 2, "Lave maze.", 3, "Demonic ruins.", 4, "Agility course.", 5, "Where would you like to teleport to?");
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+switch_int($choice) {
+    case 1 : ~player_teleport_normal(0_50_56_36_54);
+    case 2 : ~player_teleport_normal(0_47_57_29_3);
+    case 3 : ~player_teleport_normal(0_47_59_14_59);
+    case 4 : ~player_teleport_normal(0_51_60_25_45);
+    case 5 : ~player_teleport_normal(0_46_61_54_10);
+}

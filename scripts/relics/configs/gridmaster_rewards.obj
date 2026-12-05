@@ -123,3 +123,26 @@ param=rangedefence,15
 param=strengthbonus,8
 param=rangebonus,8
 param=prayerbonus,5
+tradeable=no
+category=gridmaster_relic
+
+[wilderness_amulet]
+name=Burning amulet
+desc=It can teleport me around the wilderness.
+cost=35
+model=model_2576_obj
+recol1s=7399
+recol1d=31041
+2dxof=1
+2dyof=16
+2dzoom=620
+2dyan=0
+2dxan=424
+iop2=Wear
+iop4=Rub
+wearpos=front
+manwear=model_280_obj_wear,0
+womanwear=model_444_obj_wear,0
+weight=10g
+tradeable=no
+category=gridmaster_relic
