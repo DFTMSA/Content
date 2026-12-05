@@ -1,0 +1,39 @@
+[opheld4,gnome_amulet_imbued] @gnome_amulet_spirit_tree_interface;
+[opheld5,gnome_amulet_imbued] @gnome_amulet_glider_interface;
+
+
+[label,gnome_amulet_spirit_tree_interface]
+mes("You rub the amulet...");
+def_int $choice = ~p_choice5_header("Gnome Stronghold.", 1, "Tree Gnome Village.", 2, "Forest north of Varrock.", 3, "Battlefield of Khazard.", 4, "Nowhere.", 5, "Where would you like to teleport to?");
+if ($choice = 5) {
+    mes("You remain where you were.");
+    return;
+}
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+switch_int($choice) {
+    case 1 : ~player_teleport_normal(^stronghold_tree);
+    case 2 : ~player_teleport_normal(^village_tree);
+    case 3 : ~player_teleport_normal(^varrock_tree);
+    case 4 : ~player_teleport_normal(^khazard_tree);
+}
+return;
+
+[label,gnome_amulet_glider_interface]
+mes("You rub the amulet...");
+def_int $choice = ~p_choice5_header("The Grand Tree.", 1, "Karamja.", 2, "Al Kharid.", 3, "White Wolf Mountain.", 4, "Nowhere.", 5, "Where would you like to teleport to?");
+if ($choice = 5) {
+    mes("You remain where you were.");
+    return;
+}
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+switch_int($choice) {
+    case 1 : ~player_teleport_normal(^ta_quir_priw);
+    case 2 : ~player_teleport_normal(^gandius);
+    case 3 : ~player_teleport_normal(^kar_hewo);
+    case 4 : ~player_teleport_normal(^sindarpos);
+}
+return;

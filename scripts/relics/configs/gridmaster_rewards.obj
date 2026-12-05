@@ -146,3 +146,25 @@ womanwear=model_444_obj_wear,0
 weight=10g
 tradeable=no
 category=gridmaster_relic
+
+[gnome_amulet_imbued]
+name=Gnome amulet(i)
+desc=A magical gnome amulet.
+members=yes
+model=model_2515_obj
+recol1s=31649
+recol1d=992
+2dxof=1
+2dyof=16
+2dzoom=620
+2dyan=0
+2dxan=424
+iop2=Wear
+iop4=Spirit Tree
+iop5=Glider
+wearpos=front
+manwear=model_283_obj_wear,0
+womanwear=model_447_obj_wear,0
+weight=10g
+tradeable=no
+category=gridmaster_relic
