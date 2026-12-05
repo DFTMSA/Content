@@ -53,3 +53,7 @@ scope=perm
 [relic_wasteless_herblore]
 type=boolean
 scope=perm
+
+[relic_overcharged]
+type=boolean
+scope=perm

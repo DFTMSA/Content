@@ -14,6 +14,7 @@ if_openmain(gridmaster);
 %relic_bottomless_brew = true;
 %relic_runecraft_master = true;
 %relic_wasteless_herblore = true;
+%relic_overcharged = true;
 
 %gridmaster_tile0_unlockable = 0;
 %gridmaster_tile0_unlocked = 0;

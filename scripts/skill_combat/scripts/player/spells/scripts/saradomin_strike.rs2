@@ -24,7 +24,7 @@ if (~inzone_coord_pair_table(mage_arena, coord) = false) {
 if (~player_npc_hit_roll(^magic_style) = true) {
     def_int $maxhit = ~magic_spell_maxhit($spell_data);
     if (inv_total(worn, saradomin_cape) > 0 & inv_total(worn, saradomin_staff) > 0) {
-        if (%magearena_charge > 0) {
+        if (%magearena_charge > 0 | %relic_overcharged = true) {
             $maxhit = scale(3, 2, $maxhit);
         }
     }
