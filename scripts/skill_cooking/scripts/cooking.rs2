@@ -1,3 +1,4 @@
+//
 [oplocu,_cooking_oven] @attempt_cook_item(last_useitem);
 [oplocu,_cooking_fire]
 if(oc_param(last_useitem, unlit_arrow) = ^true) { // might not work on every fire?
@@ -99,28 +100,15 @@ if (inv_total(worn, gauntlets_of_cooking) > 0 & ($low_gauntlets > null | $high_g
     $low = $low_cookomatic;
     $high = $high_cookomatic;
 }
-def_boolean $passes_roll;
-if (%relic_masterchef = true) {
-    $passes_roll = true;
-} else {
-    // field can specify 0 to always burn, or 1 to always cook
-    if ($low = 0 & $high = 0) {
-        $passes_roll = false;
-    } else if ($low = 1 & $high = 1) {
-        $passes_roll = true;
-    } else {
-        $passes_roll = stat_random(cooking, $low, $high);
-    }
-}
 
 def_namedobj $burnt_item = db_getfield($data,cooking_generic:burnt,0);
 def_namedobj $additional_item = db_getfield($data,cooking_generic:additional,0);
 def_int $experience = db_getfield($data,cooking_generic:experience,0);
-@cook_item($passes_roll, $anim, $cookmessage, $succesmessage, $burnmessage, $uncooked_item, $cooked_item, $burnt_item, $additional_item, $experience);
+@cook_item($low, $high, $anim, $cookmessage, $succesmessage, $burnmessage, $uncooked_item, $cooked_item, $burnt_item, $additional_item, $experience);
 
 
 // i put this in a label so its easier to transition to weak queues later on
-[label,cook_item](boolean $passes_roll, seq $anim, string $cookmessage, string $succesmessage, string $burnmessage, obj $uncooked_item, namedobj $cooked_item, namedobj $burnt_item, namedobj $additional_item, int $experience)
+[label,cook_item](int $low, int $high, seq $anim, string $cookmessage, string $succesmessage, string $burnmessage, obj $uncooked_item, namedobj $cooked_item, namedobj $burnt_item, namedobj $additional_item, int $experience)
 mes($cookmessage);
 anim($anim, 0);
 sound_synth(fry, 0, 0);
@@ -133,14 +121,42 @@ switch_obj($uncooked_item) {
 // This post says they removed unnecessary delays and "None of the above no longer take any more time than in Runescape 1."
 // https://oldschool.runescape.wiki/w/Update:Huge_Runescape_2_update
 p_delay(1);
-inv_del(inv, $uncooked_item, 1);
 
-if ($passes_roll = true) {
-    inv_add(inv, $cooked_item, 1);
+def_int $amount = 1;
+if (%relic_production_prodigy = true) $amount = inv_total(inv, $uncooked_item);
+
+inv_del(inv, $uncooked_item, $amount);
+
+def_int $amount_fail;
+// field can specify 0 to always burn, or 1 to always cook
+if (%relic_masterchef = true | ($low = 1 & $high = 1)) {
+    $amount_fail = 0;
+} else if ($low = 1 & $high = 1) {
+    $amount_fail = $amount;
+} else {
+    def_int $i = 0;
+    $amount_fail = 0;
+    while ($i < $amount) {
+        if (stat_random(cooking, $low, $high) = false) $amount_fail = calc($amount_fail + 1);
+        $i = add($i, 1);
+    }
+}
+$amount = calc($amount - $amount_fail);
+if ($amount_fail > 0) {
+    inv_add(inv, $burnt_item, $amount_fail);
+    // for tins and what not
+    if ($additional_item ! null) inv_add(inv, $additional_item, $amount_fail);
+}
+
+if ($amount < 1) {
+    mes($burnmessage);
+}
+else {
     if (compare($succesmessage, "0") ! 0) {
         mes($succesmessage);
     }
-    stat_advance(cooking, $experience);
+    inv_add(inv, $cooked_item, $amount);
+    stat_advance(cooking, calc($amount * $experience));
     if ($cooked_item = "mantaray") {
         if (%gridtask_cook_manta_ray = 1) {
             %gridtask_cook_manta_ray = 2;
@@ -152,13 +168,8 @@ if ($passes_roll = true) {
         return;
     }
     if ($additional_item ! null) {
-        inv_add(inv, $additional_item, 1);
-    }
-} else {
-    inv_add(inv, $burnt_item, 1);
-    mes($burnmessage);
-    // for tins and what not
-    if ($additional_item ! null) {
-        inv_add(inv, $additional_item, 1);
+        inv_add(inv, $additional_item, $amount);
     }
 }
+
+
