@@ -39,6 +39,12 @@ if (~player_npc_hit_roll(%damagetype) = true) {
                 def_int $echo_damage = calc(randominc(min($maxhit, npc_param(max_dealt))) / 2);
                 $damage = calc($damage + $echo_damage);
             }
+            if (%gridmaster_combat_mastery > 3) {
+                if (random(20) < 1) {
+                    def_int $heal = max(1, scale(2, 5, $damage));
+                    stat_heal(hitpoints, $heal, 0);
+                }
+            }
         }
     } else {
         $damage = randominc(min($maxhit, npc_param(max_dealt)));

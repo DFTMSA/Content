@@ -308,7 +308,7 @@ if (npc_finduid(%aggressive_npc) = true & npc_hasop(2) = true & %npc_attacking_u
     $recoil_damage = min($recoil_damage, npc_stat(hitpoints));
     if ($recoil_damage > 0) npc_queue(2, $recoil_damage, 0);
 }
-
+if (%gridmaster_combat_mastery > 3) $damage = scale(85,100,$damage);
 ~damage_self($damage);
 
 [proc,npc_retaliate](int $queue_delay)
