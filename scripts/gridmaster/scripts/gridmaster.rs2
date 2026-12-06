@@ -3,6 +3,10 @@ if_close;
 if_openmain(gridmaster);
 
 [proc,init_gridmaster]
+%gridmaster_tasks_unlocked = 0;
+%gridmaster_xp_multiplier = 5;
+%gridmaster_combat_mastery = 0;
+
 %relic_larcenist = true;
 %relic_power_chopper = true;
 %relic_power_miner = true;
@@ -197,7 +201,3 @@ if_openmain(gridmaster);
 %gridtask_win_target_practice = 1;
 %gridtask_upgrade_mystic_staff = 1;
 %gridtask_complete_medium_clue = 1;
-
-%gridmaster_tasks_unlocked = 0;
-%gridmaster_xp_multiplier = 5;
-%gridmaster_combat_mastery = 0;

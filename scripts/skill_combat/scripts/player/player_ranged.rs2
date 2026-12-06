@@ -49,7 +49,13 @@ if (~player_npc_hit_roll(%damagetype) = true) {
             $maxhit = 0;
         }
     }
-    $damage = randominc(min($maxhit, npc_param(max_dealt)));
+    if (%gridmaster_combat_mastery > 0) {
+        def_int $damage_roll1 = randominc(min($maxhit, npc_param(max_dealt)));
+        def_int $damage_roll2 = randominc(min($maxhit, npc_param(max_dealt)));
+        $damage = max($damage_roll1, $damage_roll2);
+    } else {
+        $damage = randominc(min($maxhit, npc_param(max_dealt)));
+    }
     if (%relic_minimum_potential = true) $damage = max(4, $damage);
     def_int $damage_capped = min($damage, npc_stat(hitpoints));
     ~give_combat_experience(%damagestyle, $damage_capped, %npc_combat_xp_multiplier);
@@ -127,6 +133,10 @@ if($ammo = holy_water) {
     ~ranged_dropammo_holywater(npc_coord, $delay);
     return;
 }
+if (%gridmaster_combat_mastery > 0) {
+    def_int $ammo_recover_roll = random(100);
+    if ($ammo_recover_roll > 4) return;
+}
 if (random(^dropammo_chance) ! 0) {
     if (map_blocked(npc_coord) = false) {
         inv_dropitem_delayed(worn, npc_coord, $ammo, 1, ^lootdrop_duration, $delay);
@@ -138,6 +148,10 @@ inv_del(worn, $ammo, 1);
 [proc,ranged_dropammo_holywater](coord $coord, int $delay)
 if (~in_duel_arena(coord) = true) {
     return;
+}
+if (%gridmaster_combat_mastery > 0) {
+    def_int $ammo_recover_roll = random(20);
+    if ($ammo_recover_roll > 4) return;
 }
 inv_del(worn, holy_water, 1);
 if (inv_freespace(worn) > 0) {
