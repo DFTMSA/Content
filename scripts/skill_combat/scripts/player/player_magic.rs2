@@ -210,6 +210,16 @@ if (%gridmaster_combat_mastery > 0) {
     def_int $damage_roll1 = randominc(min($maxhit, npc_param(max_dealt)));
     def_int $damage_roll2 = randominc(min($maxhit, npc_param(max_dealt)));
     $damage = max($damage_roll1, $damage_roll2);
+    if (%gridmaster_combat_mastery > 2) {
+        // Combat mastery 3: echo hit
+        def_int $echo_roll = random(20);
+        def_int $echo_chance = 2;
+        if (%gridmaster_combat_mastery > 5) $echo_chance = 4;
+        if ($echo_roll < $echo_chance) {
+            def_int $echo_damage = calc(randominc(min($maxhit, npc_param(max_dealt))) / 2);
+            $damage = calc($damage + $echo_damage);
+        }
+    }
 } else {
     $damage = randominc(min($maxhit, npc_param(max_dealt)));
 }
