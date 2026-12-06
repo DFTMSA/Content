@@ -30,6 +30,7 @@ if ($data = null) {
 def_namedobj $product;
 def_int $max_count;
 $product, $max_count = db_getfield($data, fletching_table:product, 0);
+if (%relic_production_prodigy = true) $max_count = calc(10 * $max_count);
 def_int $level = db_getfield($data, fletching_table:level, 0);
 if (stat(fletching) < $level) {
     // osrs doesnt lowercase

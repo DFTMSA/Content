@@ -1,22 +1,32 @@
 /** Identify herb and give experience. */
-[proc,identify_herb](namedobj $identified_herb, int $slot)
+[proc,identify_herb](namedobj $identified_herb, int $slot, obj $unid)
 def_int $experience = oc_param($identified_herb, identified_herb_exp);
 def_string $message = oc_param($identified_herb, identified_herb_message);
-inv_setslot(inv, $slot, $identified_herb, 1);
+def_int $amount = 1;
+if (%relic_production_prodigy = true) {
+    $amount = inv_total(inv, $unid);
+    inv_del(inv, $unid, $amount);
+    inv_add(inv, $identified_herb, $amount);
+} else {
+    inv_setslot(inv, $slot, $identified_herb, $amount);
+}
+
 mes($message); // https://youtu.be/RVnSlXYGPe0?t=72
-stat_advance(herblore, $experience);
+stat_advance(herblore, calc($amount * $experience));
 
 /** Brew a potion. */
 [proc,brew_potion](struct $struct, namedobj $ingredient, namedobj $solvent, string $message, namedobj $mixture, int $experience)
-if (%relic_wasteless_herblore = false | $solvent = vial_water) inv_del(inv, $ingredient, 1);
-inv_del(inv, $solvent, 1);
+def_int $amount = 1;
+if (%relic_production_prodigy = true) $amount = min(inv_total(inv, $ingredient), inv_total(inv, $solvent));
+if (%relic_wasteless_herblore = false | $solvent = vial_water) inv_del(inv, $ingredient, $amount);
+inv_del(inv, $solvent, $amount);
 // There is always a guaranteed slot available.
-inv_add(inv, $mixture, 1);
+inv_add(inv, $mixture, $amount);
 // https://youtu.be/S6P-hUzgqPw?t=1
 mes($message);
 anim(human_herbing_vial, 0);
 sound_synth(grind, 0, 0);
-stat_advance(herblore, $experience);
+stat_advance(herblore, calc($amount * $experience));
 if ($mixture = "3dose1attack") {
     if (%gridtask_create_attack_potion = 1) {
         %gridtask_create_attack_potion = 2;
@@ -31,7 +41,14 @@ if ($mixture = "3dose1attack") {
 
 /** Grind a herblore ingredient. */
 [proc,grind_ingredient](obj $grindable, namedobj $refined, string $message, int $slot)
-inv_setslot(inv, $slot, $refined, 1);
+def_int $amount = 1;
+if (%relic_production_prodigy = true) {
+    $amount = inv_total(inv, $grindable);
+    inv_del(inv, $grindable, $amount);
+    inv_add(inv, $refined, $amount);
+} else {
+    inv_setslot(inv, $slot, $refined, $amount);
+}
 // https://youtu.be/QUWaqEBTrCE?t=107
 mes($message);
 anim(human_herbing_grind, 0);

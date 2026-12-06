@@ -33,16 +33,18 @@ if (stat(fletching) < $level) {
 }
 
 // make one bow at a time
-inv_del(inv, $unstrung_bow, 1);
-inv_del(inv, bow_string, 1);
+def_int $amount = 1;
+if (%relic_production_prodigy = true) $amount = inv_total(inv, $unstrung_bow);
+inv_del(inv, $unstrung_bow, $amount);
+inv_del(inv, bow_string, $amount);
 // 2005-osrs, rsc
 mes("You add a string to the bow.");
 
-stat_advance(fletching, db_getfield($data, fletching_table:experience, 0));
-inv_add(inv, db_getfield($data, fletching_table:product, 0));
+stat_advance(fletching, calc($amount * db_getfield($data, fletching_table:experience, 0)));
 def_namedobj $strung_bow;
 def_int $num_bow;
 $strung_bow, $num_bow = db_getfield($data, fletching_table:product, 0);
+inv_add(inv, $strung_bow, $amount);
 if ($strung_bow = "magic_longbow") {
     if (%gridtask_fletch_magic_longbow = 1) {
         %gridtask_fletch_magic_longbow = 2;

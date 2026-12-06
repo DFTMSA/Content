@@ -19,6 +19,10 @@ if ($data = null) {
 }
 def_namedobj $obj1 = arrow_shaft;
 def_int $shaft_count = db_getfield($data, fletch_bow_table:shafts, 0);
+def_int $amount = 1;
+
+if (%relic_production_prodigy = true) $amount = inv_total(inv, $log);
+$shaft_count = calc($amount * $shaft_count);
 def_namedobj $obj2;
 def_namedobj $obj3;
 $obj2, $obj3 = db_getfield($data, fletch_bow_table:objchoices, 0);
@@ -43,15 +47,17 @@ if ($product = null) {
 }
 def_int $level = 1;
 // default to shafts
-def_int $count = 1;
+def_int $count = $amount;
 def_int $fletching_experience = multiply($shaft_count, 5);
 def_string $message;
 // 2005-osrs, rsc
 if ($product = $obj2) {
     $product, $level, $fletching_experience = db_getfield($data, fletch_bow_table:shortbow, 0);
+    $fletching_experience = calc($amount * $fletching_experience);
     $message = "You carefully cut the wood into a shortbow.";
 } else if ($product = $obj3) {
     $product, $level, $fletching_experience = db_getfield($data, fletch_bow_table:longbow, 0);
+    $fletching_experience = calc($amount * $fletching_experience);
     $message = "You carefully cut the wood into a longbow.";
 } else {
     $message = "You carefully cut the wood into <tostring($shaft_count)> arrow shafts.";
@@ -64,7 +70,7 @@ if (stat(fletching) < $level) {
     return;
 }
 // make one bow at a time
-inv_del(inv, $log, 1);
+inv_del(inv, $log, $amount);
 mes($message);
 stat_advance(fletching, $fletching_experience);
 inv_add(inv, $product, $count);
