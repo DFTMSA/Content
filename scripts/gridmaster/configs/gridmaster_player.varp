@@ -86,3 +86,7 @@ scope=perm
 [relic_minimum_potential]
 type=boolean
 scope=perm
+
+[relic_thorns]
+type=boolean
+scope=perm

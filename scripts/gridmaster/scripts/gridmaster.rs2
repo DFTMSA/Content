@@ -21,6 +21,7 @@ if_openmain(gridmaster);
 %relic_production_prodigy = true;
 %relic_golden_god = true;
 %relic_minimum_potential = true;
+%relic_thorns = true;
 %relic_rune_saviour = 999999999;
 
 %gridmaster_tile0_unlockable = 0;
