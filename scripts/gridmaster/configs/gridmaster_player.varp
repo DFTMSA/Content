@@ -82,3 +82,7 @@ transmit=yes
 [relic_golden_god]
 type=boolean
 scope=perm
+
+[relic_minimum_potential]
+type=boolean
+scope=perm
