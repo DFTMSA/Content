@@ -78,3 +78,7 @@ scope=perm
 type=int
 scope=perm
 transmit=yes
+
+[relic_golden_god]
+type=boolean
+scope=perm

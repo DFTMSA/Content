@@ -1,9 +1,17 @@
-[opheldt,magic:highlvl_alchemy]@magic_spell_high_alch(^highlvl_alchemy, last_item);
-[opheldt,magic:lowlvl_alchemy]@magic_spell_low_alch(^lowlvl_alchemy, last_item);
+//
+[opheldt,magic:highlvl_alchemy]@magic_spell_high_alch(^highlvl_alchemy, last_item, last_slot);
+[opheldt,magic:lowlvl_alchemy]@magic_spell_low_alch(^lowlvl_alchemy, last_item, last_slot);
 
-[label,magic_spell_high_alch](int $spell, obj $item)
-if_settabactive(^tab_magic);
-if_close;
+[label,magic_spell_high_alch](int $spell, obj $item, int $slot)
+if (%relic_golden_god = false) {
+    if_settabactive(^tab_magic);
+    if_close;
+} else {
+    if (getqueue(repeat_high_alch) > 0) {
+        clearqueue(repeat_high_alch);
+        return;
+    }
+}
 // look for spell in db
 def_dbrow $spell_data = ~get_spell_data($spell);
 if (~check_spell_requirements($spell_data) = false) {
@@ -16,30 +24,52 @@ if (~is_alchable($item, $spell_data) = false) {
 
 // play sound and anim
 sound_synth(high_alchemy, 0, 0);
-anim(human_casthighlvlalchemy, 0);
+if (%relic_golden_god = false) anim(human_casthighlvlalchemy, 0);
 spotanim_pl(highlvlalchemy_casting, 92, 0);
 // delete runes and give xp
 if (%relic_rune_saviour = 0) ~delete_spell_runes($spell_data);
 ~give_spell_xp($spell_data);
 // give 0.6x of item's value and delete item
-def_int $profit = max(scale(6, 10, oc_cost($item)), 1);
+def_int $profit;
+if (%relic_golden_god = true) {
+    $profit = max(scale(8, 10, oc_cost($item)), 1);
+} else {
+    $profit = max(scale(6, 10, oc_cost($item)), 1);
+}
 wealth_event(^wealth_high_alch, oc_debugname($item), 1, $profit);
-inv_del(inv, $item, 1);
+
+if (%relic_golden_god = true) {
+    def_int $roll = random(100);
+    if ($roll < 35) inv_del(inv, $item, 1);
+} else {
+    inv_del(inv, $item, 1);
+}
 inv_add(inv, coins, $profit);
 // delay by 5 ticks
 if (afk_event = ^true) {
     ~macro_event_general_spawn(~macro_event_set_random);
 }
-// https://oldschool.runescape.wiki/w/Update:Patch_Notes_(11_April_2013), in osrs it weakqueues the spell. Early osrs it was delay'd
-// https://www.neoseeker.com/forums/2410/t960058-useless-rs-facts/2.htm
-// > When you high alch while your cannon is spinning, it stops spinning until you finish alching
-// Also this video: https://www.youtube.com/watch?v=P_o3Cxg73Tg&t=91s
-p_delay(3);
+queue*(repeat_high_alch, 5)($item, $slot);
 
 
-[label,magic_spell_low_alch](int $spell, obj $item)
-if_settabactive(^tab_magic); // osrs always sets tab back
-if_close;
+[queue,repeat_high_alch](obj $item, int $slot)
+if (inv_getobj(inv, $slot) = $item) {
+    if (inv_getnum(inv, $slot) > 0) {
+        @magic_spell_high_alch(^highlvl_alchemy, $item, $slot);
+    }
+}
+
+
+[label,magic_spell_low_alch](int $spell, obj $item, int $slot)
+if (%relic_golden_god = false) {
+    if_settabactive(^tab_magic);
+    if_close;
+} else {
+    if (getqueue(repeat_low_alch) > 0) {
+        clearqueue(repeat_low_alch);
+        return;
+    }
+}
 // look for spell in db
 def_dbrow $spell_data = ~get_spell_data($spell);
 if (~check_spell_requirements($spell_data) = false) {
@@ -52,21 +82,40 @@ if (~is_alchable($item, $spell_data) = false) {
 
 // play sound and anim
 sound_synth(low_alchemy, 0, 0);
-anim(human_castlowlvlalchemy, 0);
+if (%relic_golden_god = false) anim(human_castlowlvlalchemy, 0);
 spotanim_pl(lowlvlalchemy_casting, 92, 0);
 // delete runes and give xp
 if (%relic_rune_saviour = 0) ~delete_spell_runes($spell_data);
 ~give_spell_xp($spell_data);
-// give 0.4x of item's value and delete item
-def_int $profit = max(scale(4, 10, oc_cost($item)), 1);
+
+def_int $profit;
+if (%relic_golden_god = true) {
+    $profit = max(scale(6, 10, oc_cost($item)), 1);
+} else {
+    // give 0.4x of item's value and delete item
+    $profit = max(scale(4, 10, oc_cost($item)), 1);
+}
 wealth_event(^wealth_low_alch, oc_debugname($item), 1, $profit);
-inv_del(inv, $item, 1);
+
+if (%relic_golden_god = true) {
+    def_int $roll = random(100);
+    if ($roll < 35) inv_del(inv, $item, 1);
+} else {
+    inv_del(inv, $item, 1);
+}
 inv_add(inv, coins, $profit);
 if (afk_event = ^true) {
     ~macro_event_general_spawn(~macro_event_set_random);
 }
-// delay by 3 ticks
-p_delay(1);
+queue*(repeat_low_alch, 5)($item, $slot);
+
+
+[queue,repeat_low_alch](obj $item, int $slot)
+if (inv_getobj(inv, $slot) = $item) {
+    if (inv_getnum(inv, $slot) > 0) {
+        @magic_spell_low_alch(^lowlvl_alchemy, $item, $slot);
+    }
+}
 
 [proc,is_alchable](obj $item, dbrow $spell_data)(boolean)
 def_namedobj $rune1;
