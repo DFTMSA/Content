@@ -32,27 +32,30 @@ if ($bar = null) {
     return;
 }
 def_struct $struct = oc_param($bar, smelting_struct); 
-// If smithing level isnt high enough, dislpay level fail message
+// If smithing level isnt high enough, display level fail message
 if (stat(smithing) < struct_param($struct, levelrequired)) {
     ~mesbox(struct_param($struct, levelfailure));
     return;
 }
-def_int $primary_total = inv_total(inv, struct_param($struct, ingredient));
-def_int $secondary_total = inv_total(inv, struct_param($struct, ingredient_secondary));
+def_namedobj $primary_ore = struct_param($struct, ingredient);
+def_namedobj $secondary_ore = struct_param($struct, ingredient_secondary);
+def_int $primary_total = inv_total(inv, $primary_ore);
+def_int $secondary_total = inv_total(inv, $secondary_ore);
+def_int $primary_per_bar = struct_param($struct, bar_count);
+def_int $secondary_per_bar = struct_param($struct, ingredient_secondary_count);
 // If not enough ores
-if ($primary_total < struct_param($struct, bar_count)) {
-    if (%relic_coal_efficiency = true & struct_param($struct, ingredient_secondary) = coal) {
+if ($primary_total < $primary_per_bar) {
+    if (%relic_coal_efficiency = true & $secondary_ore = coal) {
         ~mesbox(struct_param($struct, processfailure_relic));
     } else {
         ~mesbox(struct_param($struct, processfailure));
     }
     return;
 }
-def_int $secondary_count = struct_param($struct, ingredient_secondary_count);
 if (%relic_coal_efficiency = true) {
-    if (struct_param($struct, ingredient_secondary) = coal) $secondary_count = 1;
+    if ($secondary_ore = coal) $secondary_per_bar = 1;
 }
-if ($secondary_total < $secondary_count) {
+if ($secondary_total < $secondary_per_bar) {
     ~mesbox(struct_param($struct, processfailure));
     return;
 }
@@ -65,7 +68,7 @@ anim(human_furnace, 0);
 sound_synth(furnace, 0, 0);
 
 // display process message
-if (%relic_coal_efficiency = true & struct_param($struct, ingredient_secondary) = coal) {
+if (%relic_coal_efficiency = true & $secondary_ore = coal) {
     mes(struct_param($struct, processmessage_relic));
 } else {
     mes(struct_param($struct, processmessage));
@@ -74,17 +77,32 @@ if (%relic_coal_efficiency = true & struct_param($struct, ingredient_secondary) 
 p_delay(3);
 
 // delete main ore
-inv_del(inv, struct_param($struct, ingredient), struct_param($struct, bar_count));
+def_int $amount = 1;
+if (%relic_production_prodigy = true) {
+    def_int $primary_count = calc(inv_total(inv, $primary_ore) / $primary_per_bar);
+    def_int $secondary_count = calc(inv_total(inv, $secondary_ore) / $secondary_per_bar);
+    $amount = min($primary_count, $secondary_count);
+}
+inv_del(inv, $primary_ore, calc($amount * $primary_per_bar));
 // delete secondary ore
-if (struct_param($struct, ingredient_secondary) ! null) {
-    inv_del(inv, struct_param($struct, ingredient_secondary), $secondary_count);
+if ($secondary_ore ! null) {
+    inv_del(inv, $secondary_ore, calc($amount * $secondary_per_bar));
 }
 
 if ($bar = iron_bar) {
-    // if player is wearing ring of forging
-    if (inv_total(worn, ring_of_forging) > 0 & map_members = ^true) {
-        ~lose_charge_ring_of_forging;
-    } else if (randominc(1) = 1) { // else assume 50% chance of success
+    def_int $i = 0;
+    def_int $amount_fail = 0;
+    while ($i < $amount) {
+        // if player is wearing ring of forging
+        if (inv_total(worn, ring_of_forging) > 0 & map_members = ^true) {
+            ~lose_charge_ring_of_forging;
+        } else if (randominc(1) = 1) { // else assume 50% chance of success
+            $amount_fail = calc($amount_fail + 1);
+        }
+        $i = add($i, 1);
+    }
+    $amount = calc($amount - $amount_fail);
+    if ($amount < 1) {
         mes("The ore is too impure and you fail to refine it.");
         return;
     }
@@ -99,10 +117,10 @@ if ($bar = gold_bar & inv_total(worn, gauntlets_of_goldsmithing) > 0) {
     $xp = scale(5, 2, $xp); // 2.5x
 }
 
-stat_advance(smithing, $xp);
+stat_advance(smithing, calc($amount * $xp));
 
 // add bar
-inv_add(inv, $bar, 1);
+inv_add(inv, $bar, $amount);
 // display product message
 mes(struct_param($struct, productmessage));
 if ($bar = "mithril_bar") {

@@ -34,9 +34,11 @@ mes("The molten metal cools slowly to form 4 cannonballs.");
 p_delay(2);
 anim(human_pickupfloor, 0);
 mes("You remove the cannonballs from the mould.");
-inv_del(inv, steel_bar, 1);
-inv_add(inv, mcannonball, 4);
+def_int $amount = 1;
+if (%relic_production_prodigy = true) $amount = inv_total(inv, steel_bar);
+inv_del(inv, steel_bar, $amount);
+inv_add(inv, mcannonball, calc(4 * $amount));
 // 37.5 xp gained
 // https://web.archive.org/web/20040606145237/http://www.tip.it/runescape/index.php?page=rs2smithtables.htm
 // https://web.archive.org/web/20041222084000/http://www.runehq.com/cacheguides/viewotherguide00278.htm
-stat_advance(smithing, 375);
+stat_advance(smithing, calc(375 * $amount));
