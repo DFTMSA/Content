@@ -39,7 +39,7 @@ if (p_finduid(uid) = true) {
         return;
     }
     // delete runes and give xp
-    ~delete_spell_runes($spell_data);
+    if (%relic_rune_saviour = 0) ~delete_spell_runes($spell_data);
     ~give_spell_xp($spell_data);
     // give additional affects
     // teleport player. Always a radius of 2

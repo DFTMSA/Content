@@ -73,3 +73,8 @@ scope=perm
 [relic_production_prodigy]
 type=boolean
 scope=perm
+
+[relic_rune_saviour]
+type=int
+scope=perm
+transmit=yes

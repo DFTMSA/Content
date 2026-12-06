@@ -19,6 +19,7 @@ if_openmain(gridmaster);
 %relic_moisturizer = true;
 %relic_prayerboost = true;
 %relic_production_prodigy = true;
+%relic_rune_saviour = 999999999;
 
 %gridmaster_tile0_unlockable = 0;
 %gridmaster_tile0_unlocked = 0;
