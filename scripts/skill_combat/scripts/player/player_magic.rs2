@@ -175,7 +175,13 @@ if (db_getfieldcount($spell_data, magic_spell_table:spotanim_origin) > 0) {
     spotanim_pl(db_getfield($spell_data, magic_spell_table:spotanim_origin, 0), 92, 0);
 }
 // shoot spell projectile
-%action_delay = add(map_clock, 5);
+def_int $attackrate  = 5;
+if (%gridmaster_combat_mastery > 4) {
+    $attackrate = max(calc($attackrate / 2), 1);
+} else if (%gridmaster_combat_mastery > 1) {
+    $attackrate = max(calc(3 * $attackrate / 4), 1);
+}
+%action_delay = add(map_clock, $attackrate);
 def_int $duration = 0;
 if (db_getfieldcount($spell_data, magic_spell_table:spotanim_proj) > 0) {
     $duration = ~npc_projectile(coord, npc_uid, db_getfield($spell_data, magic_spell_table:spotanim_proj, 0));

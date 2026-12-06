@@ -83,7 +83,9 @@ while ($i < db_getfieldcount($effect_data, consume_table:stat_change)) {
 // stat heal
 $i = 0;
 while ($i < db_getfieldcount($effect_data, consume_table:stat_heal)) {
-    stat_heal(db_getfield($effect_data, consume_table:stat_heal, $i));
+    $stat, $constant, $percent = db_getfield($effect_data, consume_table:stat_heal, $i);
+    if ($stat = hitpoints & %gridmaster_combat_mastery > 1) $constant = calc(6 * $constant / 5);
+    stat_heal($stat, $constant, $percent);
     $i = calc($i + 1);
 }
 
