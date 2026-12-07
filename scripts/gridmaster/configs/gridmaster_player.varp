@@ -90,3 +90,7 @@ scope=perm
 [relic_thorns]
 type=boolean
 scope=perm
+
+[relic_total_recall]
+type=coord
+scope=perm

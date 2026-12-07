@@ -1,0 +1,27 @@
+[opheld1,crystal_of_memories] @total_recall_teleport;
+[opheld4,crystal_of_memories] @total_recall_save_memory;
+
+
+[label,total_recall_teleport]
+if (%relic_total_recall = null) {
+    mes("You have not stored a memory in the crystal.");
+    return;
+}
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(%relic_total_recall);
+return;
+
+[label,total_recall_save_memory]
+if (busy2 = true) {
+    mes("You are too busy to use the memory crystal.");
+    return;
+}
+if (~pre_tele_checks(coord) = false) {
+    mes("You cannot store this location in the crystal.");
+    return;
+}
+%relic_total_recall = coord;
+mes("You store the memory of this place in the crystal.");
+return;
