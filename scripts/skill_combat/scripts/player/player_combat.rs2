@@ -41,14 +41,21 @@ if (~player_autocast_enabled = true) {
 @player_melee_attack;
 
 [proc,player_npc_hit_roll](int $damagetype)(boolean)
-def_int $attack_roll = ~player_attack_roll_specific($damagetype);
-if (%gridmaster_combat_mastery > 2) $attack_roll = calc(2 * $attack_roll);
-def_int $defence_roll = ~npc_defence_roll_specific($damagetype);
-//mes("Clock: <tostring(map_clock)>, Player A: <tostring($attack_roll)>, NPC D: <tostring($defence_roll)>, Player Max: <tostring(%com_maxhit)>");
-if (randominc($attack_roll) > randominc($defence_roll)) {
+// Combat mastery 6: 100% accuracy
+if (%gridmaster_combat_mastery > 5) {
     return(true);
+} else {
+    def_int $attack_roll = ~player_attack_roll_specific($damagetype);
+    // Combat mastery 3: doubled accuracy
+    if (%gridmaster_combat_mastery > 2) $attack_roll = calc(2 * $attack_roll);
+    def_int $defence_roll = ~npc_defence_roll_specific($damagetype);
+    //mes("Clock: <tostring(map_clock)>, Player A: <tostring($attack_roll)>, NPC D: <tostring($defence_roll)>, Player Max: <tostring(%com_maxhit)>");
+    if (randominc($attack_roll) > randominc($defence_roll)) {
+        return(true);
+    }
+    return(false);
 }
-return(false);
+
 
 // returns the correct combat calculated attack damage for weapon
 [proc,player_attack_roll_specific](int $damagetype)(int)
