@@ -27,19 +27,20 @@ if (~player_npc_hit_roll(%damagetype) = true) {
     }
     if (%gridmaster_combat_mastery > 0) {
         // Combat mastery 1: double damage roll
-        def_int $damage_roll1 = randominc(min($maxhit, npc_param(max_dealt)));
-        def_int $damage_roll2 = randominc(min($maxhit, npc_param(max_dealt)));
+        def_int $damage_roll1 = ~damage_roll(npc_uid, $maxhit);
+        def_int $damage_roll2 = ~damage_roll(npc_uid, $maxhit);
         $damage = max($damage_roll1, $damage_roll2);
         if (%gridmaster_combat_mastery > 2) {
             // Combat mastery 3: echo hit
-              def_int $echo_roll = random(20);
+            def_int $echo_roll = random(20);
             def_int $echo_chance = 2;
             if (%gridmaster_combat_mastery > 5) $echo_chance = 4;
             if ($echo_roll < $echo_chance) {
-                def_int $echo_damage = calc(randominc(min($maxhit, npc_param(max_dealt))) / 2);
+                def_int $echo_damage = calc(~damage_roll(npc_uid, $maxhit) / 2);
                 $damage = calc($damage + $echo_damage);
             }
             if (%gridmaster_combat_mastery > 3) {
+                // Combat mastery 4: heal on damage
                 if (random(20) < 1) {
                     def_int $heal = max(1, scale(2, 5, $damage));
                     stat_heal(hitpoints, $heal, 0);
@@ -47,7 +48,7 @@ if (~player_npc_hit_roll(%damagetype) = true) {
             }
         }
     } else {
-        $damage = randominc(min($maxhit, npc_param(max_dealt)));
+        $damage = ~damage_roll(npc_uid, $maxhit);
     }
     if (%relic_minimum_potential = true) $damage = max(4, $damage);
     def_int $damage_capped = min($damage, npc_stat(hitpoints));
@@ -87,3 +88,18 @@ if (%gridmaster_combat_mastery > 4) {
 }
 %action_delay = add(map_clock, $attackrate);
 p_opnpc(2);
+
+[proc,damage_roll](npc_uid $nid, int $maxhit)(int)
+if (npc_finduid($nid) = false) return(0);
+def_int $damage = 0;
+def_int $num_roll = min(3, nc_size(npc_type));
+if (inv_total(worn, scythe_of_vitur) > 0) {
+    def_int $i = 0;
+    while ($i < $num_roll) {
+        $damage = calc($damage + max(1, calc(randominc(min($maxhit, npc_param(max_dealt))) / pow(2, $i))));
+        $i = add($i, 1);
+    }
+} else {
+    $damage = randominc(min($maxhit, npc_param(max_dealt)));
+}
+return($damage);
