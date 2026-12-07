@@ -31,7 +31,7 @@ if (npc_findhero = ^false) {
     return;
 }
 // Default drop
-obj_add(npc_coord, npc_param(death_drop), 1, ^lootdrop_duration);
+~bonecrusher_check(npc_coord, npc_param(death_drop));
 
 // guess based off https://i.imgur.com/lHra6Pp.png
 // and https://twitter.com/JagexAsh/status/1346426487268900864

@@ -198,7 +198,7 @@ gosub(npc_death);
 if (npc_findhero = ^false) {
     return;
 }
-obj_add(npc_coord, npc_param(death_drop), 1, ^lootdrop_duration);
+~bonecrusher_check(npc_coord, npc_param(death_drop));
 
 [queue,defeat_merc_capt]
 // https://web.archive.org/web/20050204075401/http://www.runehq.com/cacheguides/viewquestguide00356.htm auto-added to inv before rework as well it seems

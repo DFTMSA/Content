@@ -456,3 +456,15 @@ model=model_2525_obj
 2dxan=368
 tradeable=no
 iop1=Teleport
+
+[bonecrusher]
+name=Bonecrusher
+desc=Crushes dropped bones.
+cost=1
+model=model_2650_obj
+2dyof=-3
+2dzoom=930
+2dyan=1936
+2dxan=120
+weight=3g
+tradeable=no

@@ -7,7 +7,7 @@ gosub(npc_death);
 if (npc_findhero = ^false) {
     return;
 }
-obj_add(npc_coord, npc_param(death_drop), 1, ^lootdrop_duration);
+~bonecrusher_check(npc_coord, npc_param(death_drop));
 def_int $dropint = random(128);
 if ($dropint < 4) {
     obj_add(npc_coord, bronze_med_helm, 1, ^lootdrop_duration);
@@ -55,7 +55,7 @@ gosub(npc_death);
 if (npc_findhero = ^false) {
     return;
 }
-obj_add(npc_coord, npc_param(death_drop), 1, ^lootdrop_duration);
+~bonecrusher_check(npc_coord, npc_param(death_drop));
 def_int $dropint = random(128);
 if ($dropint < 3) {
     obj_add(npc_coord, iron_mace, 1, ^lootdrop_duration);
@@ -104,7 +104,7 @@ gosub(npc_death);
 if (npc_findhero = ^false) {
     return;
 }
-obj_add(npc_coord, npc_param(death_drop), 1, ^lootdrop_duration);
+~bonecrusher_check(npc_coord, npc_param(death_drop));
 def_int $dropint = random(128);
 if ($dropint < 50) {
     obj_add(npc_coord, bronze_axe, 1, ^lootdrop_duration);

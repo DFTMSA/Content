@@ -25,7 +25,7 @@ if (npc_findhero = ^false) {
     return;
 }
 if(%itwatchtower < ^itwatchtower_given_relic) queue(defeat_gorad, 0, 0);
-obj_add(npc_coord, npc_param(death_drop), 1, ^lootdrop_duration);
+~bonecrusher_check(npc_coord, npc_param(death_drop));
 
 [queue,defeat_gorad]
 if(inv_freespace(inv) = 0 | ~obj_gettotal(ogretooth) > 0) return; 

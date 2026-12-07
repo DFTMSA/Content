@@ -1,0 +1,9 @@
+[proc,bonecrusher_check](coord $coord, namedobj $item)
+if (p_finduid(uid) = true) {
+    if (oc_category($item) = bones & inv_total(inv, bonecrusher) > 0) {
+        stat_advance(prayer, calc(4 * oc_param($item, bone_exp)));
+        return;
+    }
+
+}
+obj_add($coord, $item, 1, ^lootdrop_duration);
