@@ -150,6 +150,7 @@ if (random($chance) = ^true) {
             ~gridmaster_set_tile_unlockable(^gridtask_mine_runite_ore_id, "Mine some runite ore");
         }
     }
+    if (%relic_forager = true) ~forager_check();
     if (%relic_power_miner = false) return;
 }
 p_oploc(3);
@@ -195,6 +196,7 @@ if (random($chance) = ^true) {
             ~gridmaster_set_tile_unlockable(^gridtask_mine_iron_ore_id, "Mine some iron ore");
         }
     }
+    if (%relic_forager = true) ~forager_check();
     if (%relic_power_miner = false) return;
 }
 p_oploc(3);
@@ -210,6 +212,7 @@ if ($data = null) {
 inv_add(inv, db_getfield($data, mining_table:rock_output, 0), 1);
 stat_advance(mining, db_getfield($data, mining_table:rock_exp, 0));
 mes("You manage to mine an unbound rune stone.");
+if (%relic_forager = true) ~forager_check();
 p_oploc(3);
 
 
@@ -251,6 +254,7 @@ if (stat_random(mining, $low, $high) = true) {
         %gridtask_mine_gemstone = 2;
         ~gridmaster_set_tile_unlockable(^gridtask_mine_gemstone_id, "Mine a gemstone rock");
     }
+    if (%relic_forager = true) ~forager_check();
     return;
 }
 p_oploc(3);

@@ -1,0 +1,11 @@
+[proc,forager_check]
+def_namedobj $unid;
+def_int $amount;
+$unid, $amount = ~randomherb();
+if (inv_total(bank, $unid) < 1 | inv_total(bank, $unid) = ^max_32bit_int) {
+    if (inv_freespace(bank) < 1) {
+        mes("Your bank is too full to hold any more foraged herbs.");
+        return;
+    }
+}
+inv_add(bank, $unid, $amount);

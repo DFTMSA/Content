@@ -60,6 +60,7 @@ if ($fish2 ! null) { // if fish2 isnt null and roll for 2nd fish passes
                 ~gridmaster_set_tile_unlockable(^gridtask_catch_anchovies_id, "Catch some raw anchovies");
             }
         }
+        if (%relic_forager = true) ~forager_check();
         if (%relic_power_fisher = false) return;
     }
 }
@@ -80,6 +81,7 @@ if ($fish1 ! null) { // else if fish1 isnt null and roll for 1st fish passes
                 ~gridmaster_set_tile_unlockable(^gridtask_catch_shark_id, "Catch a raw shark");
             }
         }
+        if (%relic_forager = true) ~forager_check();
         return;
     }
 }

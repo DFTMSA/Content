@@ -94,3 +94,7 @@ scope=perm
 [relic_total_recall]
 type=coord
 scope=perm
+
+[relic_forager]
+type=boolean
+scope=perm

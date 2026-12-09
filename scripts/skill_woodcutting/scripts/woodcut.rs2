@@ -146,7 +146,7 @@ if (%relic_power_chopper = true | stat_random(woodcutting, $tree_chance_low, $tr
             return;
         }
     }
-
+    if (%relic_forager = true) ~forager_check();
 }
 p_oploc(3);
 
