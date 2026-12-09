@@ -2,3 +2,128 @@
 if_close;
 if_openmain(bankers_briefcase);
 
+[if_button,bankers_briefcase:varrock_west]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(0_49_53_46_48);
+
+[if_button,bankers_briefcase:varrock_east]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(0_50_53_53_29);
+
+[if_button,bankers_briefcase:edgeville]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(0_48_54_21_39);
+
+[if_button,bankers_briefcase:draynor_village]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(0_48_50_21_43);
+
+[if_button,bankers_briefcase:falador_west]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(0_46_52_2_42);
+
+[if_button,bankers_briefcase:falador_east]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(0_47_52_4_28);
+
+[if_button,bankers_briefcase:al_kharid]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(0_51_49_6_31);
+
+[if_button,bankers_briefcase:duel_arena]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(0_52_51_54_4);
+
+[if_button,bankers_briefcase:shantay_pass]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(0_51_48_40_50);
+
+[if_button,bankers_briefcase:catherby]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(0_43_53_56_48);
+
+[if_button,bankers_briefcase:seers_village]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(0_42_54_38_35);
+
+[if_button,bankers_briefcase:ardougne_north]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(0_40_52_56_4);
+
+[if_button,bankers_briefcase:ardougne_south]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(0_41_51_28_19);
+
+[if_button,bankers_briefcase:yanille]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(0_40_48_51_21);
+
+[if_button,bankers_briefcase:fishing_guild]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(0_40_53_27_28);
+
+[if_button,bankers_briefcase:legends_guild]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(2_42_52_44_50);
+
+[if_button,bankers_briefcase:gnome_stronghold_north]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(1_38_54_16_31);
+
+[if_button,bankers_briefcase:gnome_stronghold_south]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(1_38_53_13_35);
+
+[if_button,bankers_briefcase:shilo_village]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(0_44_46_36_11);
+
+[if_button,bankers_briefcase:zanaris]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(0_49_149_18_42);
+
+[if_button,bankers_briefcase:mage_arena]
+if (~pre_tele_checks(coord) = false) {
+    return;
+}
+~player_teleport_normal(0_39_73_40_43);
