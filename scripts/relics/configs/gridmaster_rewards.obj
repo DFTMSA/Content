@@ -583,3 +583,23 @@ womanwear=model_428_idk,0
 weight=2lb
 param=magicattack,15
 param=magicdefence,15
+
+[bankers_briefcase]
+name=Bankers book
+desc=Allows travel to all banks around the world.
+model=model_2543_obj
+recol1s=13472
+recol1d=8553
+recol2s=15855
+recol2d=3268
+recol3s=20033
+recol3d=3268
+2dxof=1
+2dyof=-21
+2dzoom=830
+2dyan=116
+2dxan=244
+members=yes
+iop1=Teleport
+weight=18oz
+tradeable=no
