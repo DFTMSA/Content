@@ -1,8 +1,8 @@
 [opnpc1,straven]
 if(%phoenixgang >= ^phoenixgang_joined) {
     @straven_gangmember;
-} else if(%blackarmgang >= ^blackarmgang_joined) {
-    @straven_blackarmdog;
+// } else if(%blackarmgang >= ^blackarmgang_joined) {
+//     @straven_blackarmdog;
 } else if(%phoenixgang = ^phoenixgang_spoken_straven) {
     @straven_mission;
 } else {
@@ -39,6 +39,11 @@ switch_int ($option) {
         if($option = 1) {
             ~chatplayer("<p,happy>I'd like to offer you my services.");
             ~chatnpc("<p,neutral>You mean you'd like to join the Phoenix Gang?");
+            if (%blackarmgang >= ^blackarmgang_spoken_katrine) {
+                ~chatnpc("<p,quiz>Wait, have you not been hanging out | with the Black Arm gang?");
+                ~chatplayer("<p,shifty>I have no idea what you are talking about.");
+                ~chatnpc("<p,neutral>Oh, alright then.");
+            }
             ~chatnpc("<p,neutral>Well, the Phoenix Gang doesn't let people join just like that.");
             ~chatnpc("<p,neutral>You can't be too careful, you understand.");
             ~chatnpc("<p,neutral>Generally someone has to prove their loyalty before they can join.");

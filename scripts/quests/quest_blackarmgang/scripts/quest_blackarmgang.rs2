@@ -125,4 +125,4 @@ if(%phoenixgang = ^phoenixgang_joined) {
 }
 ~send_quest_complete(questlist:blackarmgang, coins, 250, ^blackarmgang_questpoints, "You have completed the\\nShield of Arrav Quest!");
 inv_del(inv, arravcertificate, 1);
-inv_add(inv, coins, 600);
+inv_add(inv, coins, 1200);

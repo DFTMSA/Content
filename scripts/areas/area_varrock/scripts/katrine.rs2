@@ -1,10 +1,10 @@
 [opnpc1,katrine]
-if(%phoenixgang >= ^phoenixgang_joined) {
-    ~chatnpc("<p,angry>You've got some guts coming here,|Phoenix <text_gender("guy", "gal")>!");
-    ~mesbox("Katrine spits.");
-    ~chatnpc("<p,angry>Now get lost!");
-    return;
-}
+// if(%phoenixgang >= ^phoenixgang_joined) {
+//     ~chatnpc("<p,angry>You've got some guts coming here,|Phoenix <text_gender("guy", "gal")>!");
+//     ~mesbox("Katrine spits.");
+//     ~chatnpc("<p,angry>Now get lost!");
+//     return;
+// }
 switch_int(%blackarmgang) {
     case ^blackarmgang_spoken_katrine : @katrine_got_yet;
     case ^blackarmgang_joined, ^blackarmgang_complete : @katrine_blackarmmember;
@@ -51,7 +51,13 @@ switch_int($option) {
 
 [label,katrine_gangmember]
 ~chatplayer("<p,neutral>I want to become a member of your gang.");
-~chatnpc("<p,neutral>How unusual.");
+if (%phoenixgang >= ^phoenixgang_spoken_straven) {
+    ~chatnpc("<p,quiz>Wait, have you not been hanging out| with the Phoenix gang?");
+    ~chatplayer("<p,shifty>I have no idea what you are talking about.");
+    ~chatnpc("<p,neutral>Oh, alright then.");
+} else {
+    ~chatnpc("<p,neutral>How unusual.");
+}
 ~chatnpc("<p,neutral>Normally we recruit for our gang|by watching local thugs and thieves in action.|People don't normally waltz in here|saying 'hello, can I play'.");
 ~chatnpc("<p,neutral>How can I be sure you can be trusted?");
 switch_int (~p_choice2("Well, you can give me a try can't you?", 1, "Well, people tell me I have an honest face.", 2)) {
