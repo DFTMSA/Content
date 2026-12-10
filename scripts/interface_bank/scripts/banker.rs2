@@ -1,7 +1,17 @@
-[opnpc1,fairy_banker] @talk_to_banker;
-[opnpc1,shilobanker] @talk_to_banker;
-
+[opnpc1,fairy_banker] @openbank;
+[opnpc1,shilobanker] @openbank;
 [apnpc1,_bank_teller]
+if (npc_range(coord) > 2) {
+    p_aprange(2);
+    return;
+}
+@openbank;
+
+
+[opnpc2,fairy_banker] @talk_to_banker;
+[opnpc2,shilobanker] @talk_to_banker;
+
+[apnpc2,_bank_teller]
 if (npc_range(coord) > 2) {
     p_aprange(2);
     return;
