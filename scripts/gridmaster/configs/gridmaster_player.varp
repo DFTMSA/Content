@@ -98,3 +98,7 @@ scope=perm
 [relic_forager]
 type=boolean
 scope=perm
+
+[relic_magic_scale]
+type=boolean
+scope=perm
