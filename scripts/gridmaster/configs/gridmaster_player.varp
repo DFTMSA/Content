@@ -102,3 +102,7 @@ scope=perm
 [relic_magic_scale]
 type=boolean
 scope=perm
+
+[relic_champion]
+type=boolean
+scope=perm
