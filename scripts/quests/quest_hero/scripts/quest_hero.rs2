@@ -1,10 +1,16 @@
 [proc,has_hero_quest_requirements]()(boolean)
-if (%qp < ^hero_required_questpoints | %zanaris < ^zanaris_complete | 
-    %dragonquest < ^dragon_complete | %arthur < ^arthur_complete |
-    (%blackarmgang < ^blackarmgang_complete & %phoenixgang < ^phoenixgang_complete)) {
-  return (false);
+def_boolean $quest_req = false;
+def_boolean $qp_req = false;
+if (%qp >= ^hero_required_questpoints | %relic_hero = true) $qp_req = true;
+if (%zanaris >= ^zanaris_complete & %dragonquest >= ^dragon_complete & %arthur >= ^arthur_complete &
+    (%blackarmgang >= ^blackarmgang_complete & %phoenixgang >= ^phoenixgang_complete)) {
+  $quest_req = true;
 }
-return (true);
+if ($quest_req = true & $qp_req = true) {
+  return(true);
+} else {
+  return(false);
+}
 
 [proc,hero_in_progress]()(boolean)
 if (%heroquest > ^hero_not_started & %heroquest < ^hero_complete) {

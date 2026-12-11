@@ -37,14 +37,14 @@ if($op = 2) {
 }
 ~chatplayer("<p,quiz>I'm a hero. May I apply to join?");
 if (~has_hero_quest_requirements = true) {
-  ~chatnpc("<p,neutral>Well, you have a lot of quest points, and you have done|all the required quests, so you may now begin the|tasks to meet the entry requirements for membership in|the Hero's Guild. The three items required");
+  ~chatnpc("<p,neutral>Well, you certainly have a reputation as a hero,|and you have done all the required quests,|so you may now begin the tasks to meet the entry requirements |for membership in the Hero's Guild. The three items required");
   ~chatnpc("<p,neutral>for entrance are:|An Entranan Firebird feather,|a Master Thieves' armband,|and a cooked Lava Eel."); // imgur.com/8hiv333
   %heroquest = ^hero_started;
   ~send_quest_progress(questlist:hero, %heroquest, ^hero_complete);
   @achietties_help_dialogue;
 } else {
-  if(%qp >= ^hero_required_questpoints) {
-    ~chatnpc("<p,neutral>Well, you have a lot of quest points, but to be deemed worthy, you must have completed the Shield of Arrav, Lost City, Merlin's Crystal and Dragon Slayer quests.");
+  if(%qp >= ^hero_required_questpoints | %relic_hero = true) {
+    ~chatnpc("<p,neutral>Well, you have a reputation as a hero, but to be deemed worthy, you must have completed the Shield of Arrav, Lost City, Merlin's Crystal and Dragon Slayer quests.");
     return;
   }
   ~chatnpc("<p,confused>You're a hero? I've never heard of YOU. You are required to possess at least 55 quest points to file an application.");
