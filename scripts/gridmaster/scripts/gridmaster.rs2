@@ -3,7 +3,38 @@ if_close;
 if_openmain(gridmaster);
 
 [proc,init_gridmaster]
-%gridmaster_tile0_unlockable = 0;
+%gridmaster_tasks_unlocked = 0;
+%gridmaster_xp_multiplier = 5;
+%gridmaster_combat_mastery = 0;
+%relic_larcenist = false;
+%relic_power_chopper = false;
+%relic_power_miner = false;
+%relic_power_fisher = false;
+%relic_corner_cutter = false;
+%relic_coal_efficiency = false;
+%relic_masterchef = false;
+%relic_eternal_sustenance = false;
+%relic_bottomless_brew = false;
+%relic_runecraft_master = false;
+%relic_wasteless_herblore = false;
+%relic_overcharged = false;
+%relic_cannoneer = false;
+%relic_moisturizer = false;
+%relic_prayerboost = false;
+%relic_production_prodigy = false;
+%relic_golden_god = false;
+%relic_minimum_potential = false;
+%relic_thorns = false;
+%relic_forager = false;
+%relic_magic_scale = false;
+%relic_champion = false;
+%relic_hero = false;
+%relic_legend = false;
+%relic_teleport_unlock = false;
+%relic_imbue_dragon_sq = false;
+%relic_rune_saviour = 0
+
+;%gridmaster_tile0_unlockable = 0;
 %gridmaster_tile0_unlocked = 0;
 %gridmaster_tile1_unlockable = 0;
 %gridmaster_tile1_unlocked = 0;
@@ -177,6 +208,3 @@ if_openmain(gridmaster);
 %gridtask_open_sinister_chest = 1;
 %gridtask_equip_god_rune_armour = 1;
 
-%gridmaster_tasks_unlocked = 0;
-%gridmaster_xp_multiplier = 5;
-%gridmaster_combat_mastery = 0;

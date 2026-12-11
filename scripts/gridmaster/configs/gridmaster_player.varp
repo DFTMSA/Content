@@ -74,11 +74,6 @@ scope=perm
 type=boolean
 scope=perm
 
-[relic_rune_saviour]
-type=int
-scope=perm
-transmit=yes
-
 [relic_golden_god]
 type=boolean
 scope=perm
@@ -89,10 +84,6 @@ scope=perm
 
 [relic_thorns]
 type=boolean
-scope=perm
-
-[relic_total_recall]
-type=coord
 scope=perm
 
 [relic_forager]
@@ -106,3 +97,29 @@ scope=perm
 [relic_champion]
 type=boolean
 scope=perm
+
+[relic_hero]
+type=boolean
+scope=perm
+
+[relic_legend]
+type=boolean
+scope=perm
+
+[relic_teleport_unlock]
+type=boolean
+scope=perm
+
+[relic_imbue_dragon_sq]
+type=boolean
+scope=perm
+
+[relic_rune_saviour]
+type=int
+scope=perm
+transmit=yes
+
+[relic_total_recall]
+type=coord
+scope=perm
+

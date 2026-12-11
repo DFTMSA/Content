@@ -16,16 +16,104 @@ switch_int($reward) {
         inv_add(inv, xp_lamp_10k, 1);
     case ^gridmaster_reward_xp_lamp_30k :
         inv_add(inv, xp_lamp_30k, 1);
+    case ^gridmaster_reward_xp_lamp_50k :
+        inv_add(inv, xp_lamp_50k, 1);
+    case ^gridmaster_reward_xp_lamp_75k :
+        inv_add(inv, xp_lamp_75k, 1);
     case ^gridmaster_reward_xp_lamp_100k :
         inv_add(inv, xp_lamp_100k, 1);
-    case ^gridmaster_reward_bankers_note :
-        inv_add(inv, bankers_note, 1);
     case ^gridmaster_reward_power_miner :
         %relic_power_miner = true;
     case ^gridmaster_reward_power_chopper :
         %relic_power_chopper = true;
     case ^gridmaster_reward_power_fisher :
         %relic_power_fisher = true;
+    case ^gridmaster_reward_larcenist :
+        %relic_larcenist = true;
+    case ^gridmaster_reward_bankers_note :
+        inv_add(inv, bankers_note, 1);
     case ^gridmaster_reward_corner_cutter :
         %relic_corner_cutter = true;
+    case ^gridmaster_reward_coal_efficiency :
+        %relic_coal_efficiency = true;
+    case ^gridmaster_reward_masterchef :
+        %relic_masterchef = true;
+    case ^gridmaster_reward_eternal_sustenance :
+        %relic_eternal_sustenance = true;
+    case ^gridmaster_reward_bottomless_brew :
+        %relic_bottomless_brew = true;
+    case ^gridmaster_reward_master_runecrafter :
+        %relic_runecraft_master = true;
+    case ^gridmaster_reward_efficient_herblore :
+        %relic_wasteless_herblore = true;
+    case ^gridmaster_reward_overcharged :
+        %relic_overcharged = true;
+    case ^gridmaster_reward_cannoneer :
+        %relic_cannoneer = true;
+    case ^gridmaster_reward_well_watered :
+        %relic_moisturizer = true;
+    case ^gridmaster_reward_amulet_of_eternal_glory :
+        inv_add(inv, amulet_of_eternal_glory, 1);
+    case ^gridmaster_reward_wildy_teleports :
+        inv_add(inv, wilderness_amulet, 1);
+    case ^gridmaster_reward_imbued_gnome_amulet :
+        inv_add(inv, gnome_amulet_imbued, 1);
+    case ^gridmaster_reward_prayer_boost :
+        %relic_prayerboost = true;
+    case ^gridmaster_reward_clue_compass :
+        inv_add(inv, clue_compass, 1);
+    case ^gridmaster_reward_production_prodigy :
+        %relic_production_prodigy = true;
+    case ^gridmaster_reward_rune_saviour :
+        %relic_rune_saviour = 99999999;
+    case ^gridmaster_reward_golden_god :
+        %relic_golden_god = true;
+    case ^gridmaster_reward_minimum_potential :
+        %relic_minimum_potential = true;
+    case ^gridmaster_reward_thorns :
+        %relic_thorns = true;
+    case ^gridmaster_reward_bonecrusher :
+        inv_add(inv, bonecrusher, 1);
+    case ^gridmaster_reward_bankers_briefcase :
+        inv_add(inv, bankers_briefcase, 1);
+    case ^gridmaster_reward_forager :
+        %relic_forager = true;
+    case ^gridmaster_reward_magic_scale :
+        %relic_magic_scale = true;
+    case ^gridmaster_reward_champion :
+        %relic_champion = true;
+    case ^gridmaster_reward_total_recall :
+        inv_add(inv, crystal_of_memories, 1);
+    case ^gridmaster_reward_imbue_platebody :
+        inv_add(inv, rune_platebody_imbued, 1);
+    case ^gridmaster_reward_imbue_platelegs :
+        inv_add(inv, rune_platelegs_imbued, 1);
+    case ^gridmaster_reward_imbue_helmet :
+        inv_add(inv, dragon_med_helm_imbued, 1);
+    case ^gridmaster_reward_imbue_dragon_sq :
+        %relic_imbue_dragon_sq = true;
+    case ^gridmaster_reward_imbue_cape :
+        inv_add(inv, cape_of_legends_imbued, 1);
+    case ^gridmaster_reward_imbue_ring :
+        inv_add(inv, ring_of_power, 1);
+    case ^gridmaster_reward_imbue_gloves :
+        inv_add(inv, combat_gauntlets, 1);
+    case ^gridmaster_reward_imbue_boots :
+        inv_add(inv, combat_boots, 1);
+    case ^gridmaster_reward_mystic_robes :
+        inv_add(inv, black_mystic_hat, 1);
+        inv_add(inv, black_mystic_top, 1);
+        inv_add(inv, black_mystic_bottom, 1);
+    case ^gridmaster_reward_dragon_arrow :
+        inv_add(inv, rune_arrow_imbued, 1);
+    case ^gridmaster_reward_scythe_of_vitur :
+        inv_add(inv, scythe_of_vitur, 1);
+    case ^gridmaster_reward_elven_bow :
+        inv_add(inv, elven_longbow, 1);
+    case ^gridmaster_reward_hero :
+        %relic_hero = true;
+    case ^gridmaster_reward_legend :
+        %relic_legend = true;
+    case ^gridmaster_reward_teleport_unlock :
+        %relic_teleport_unlock = true;
 }
