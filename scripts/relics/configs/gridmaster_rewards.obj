@@ -503,7 +503,7 @@ tradeable=no
 
 [crystal_of_memories]
 cost=0
-name=Crystal of meories
+name=Memory crystal
 desc=Teleports you back to a place you remember.
 model=inv_gem
 recol1s=30257
@@ -512,11 +512,11 @@ recol2s=16417
 recol2d=28539
 recol3s=11264
 recol3d=24311
-2dxof=-5
-2dyof=7
-2dzoom=780
-2dyan=220
-2dzan=1860
+2dxof=0
+2dyof=0
+2dzoom=980
+2dyan=0
+2dzan=0
 2dxan=368
 iop1=Teleport
 iop4=Save memory
