@@ -10,6 +10,9 @@ transmit=yes
 scope=perm
 transmit=yes
 
+[shopcert]
+transmit=yes
+
 [relic_larcenist]
 type=boolean
 scope=perm

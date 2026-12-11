@@ -1,6 +1,9 @@
 [opnpc3,_shop_keeper] ~openshop_activenpc;
+[if_button,shop_template:com_93] %shopcert = 0;
+[if_button,shop_template:com_92] %shopcert = 1;
 
 [proc,openshop](inv $shop, int $shop_buy, int $shop_sell, int $shop_haggle, string $title)
+%shopcert = 0;
 %shop = $shop;
 %shop_buy = $shop_buy;
 %shop_sell = $shop_sell;
@@ -60,34 +63,45 @@ mes("<$item_name>: currently costs <tostring($item_value)>gp.");
 def_int $i = 0;
 def_int $current_gp = inv_total(inv, coins);
 def_int $shop_stock = calc(inv_total(%shop, $obj));
-def_int $space_overflow = inv_itemspace2(inv, $obj, $amount, inv_size(inv));
+def_int $space_overflow;
 def_int $total_cost = 0;
 // Constant price
 def_int $price = ~adjusted_item_cost_buying($obj, calc($shop_stock));
-while($i < $amount) {
-    def_int $added_amt = $price;
-    if(calc($total_cost + $added_amt) > $current_gp) {
-        if ($i > 0) {
-            wealth_event(^wealth_shop_buy, oc_debugname($obj), $i, $total_cost);
-        }
-        mes("You don't have enough coins.");
-        return;
-    }
-    // do calc($total_cost + $added_amt) ! $current_gp for the case where the exact gp required for the purchase
-    // is used. Not sure if this should be the case in 2004
-    if($space_overflow >= calc($amount - $i) & calc($total_cost + $added_amt) ! $current_gp) {
-        if ($i > 0) {
-            wealth_event(^wealth_shop_buy, oc_debugname($obj), $i, $total_cost);
-        }
+$amount = min($amount, calc($current_gp / $price));
+if ($amount < 1) {
+    mes("You don't have enough coins.");
+    return;
+}
+if (%shopcert = 1 & oc_cert($obj) ! $obj) {
+    // if buying notes and object is notable
+    // check inventory space
+    $space_overflow = inv_itemspace2(inv, oc_cert($obj), $amount, inv_size(inv));
+    if ($space_overflow < 1) {
+        $total_cost = calc($price * $amount);
+        inv_del(inv, coins, $total_cost);
+        inv_moveitem_cert(%shop, inv, $obj, $amount);
+        wealth_event(^wealth_shop_buy, oc_debugname($obj), $i, $total_cost);
+    } else {
         mes("You don't have enough inventory space.");
         return;
     }
-    $total_cost = calc($total_cost + $added_amt);
-    inv_del(inv, coins, $added_amt);
-    inv_moveitem_uncert(%shop, inv, $obj, 1);
-    $i = calc($i + 1);
+} else {
+    $space_overflow = inv_itemspace2(inv, oc_uncert($obj), $amount, inv_size(inv));
+    $amount = calc($amount - $space_overflow);
+    if ($amount = 0) {
+        mes("You don't have enough inventory space.");
+        return;
+    }
+    $amount = min($amount, calc($current_gp / $price));
+    if ($amount < 1) {
+        mes("You don't have enough coins.");
+        return;
+    }
+    $total_cost = calc($price * $amount);
+    inv_del(inv, coins, $total_cost);
+    inv_moveitem_uncert(%shop, inv, $obj, $amount);
+    wealth_event(^wealth_shop_buy, oc_debugname($obj), $i, $total_cost);
 }
-wealth_event(^wealth_shop_buy, oc_debugname($obj), $i, $total_cost);
 
 // Sell an item to the shop
 [label,sell_item](obj $obj, int $amount)
