@@ -50,18 +50,18 @@ else {
 if (%crestquest >= ^crest_complete & %heroquest >= ^hero_complete & 
     %zombiequeen >= ^zombiequeen_complete & %upass >= ^upass_complete & 
     %waterfall_quest >= ^waterfall_complete) {
-    if (%qp >= ^legends_required_questpoints) {
+    if (%qp >= ^legends_required_questpoints | %relic_legend = true) {
         ~chatnpc("<p,neutral>Well, it looks as if you are eligible for the quest. Grand Vizier Erkle will give you the details about the quest. You can go and talk to him about it if you like?");
             @multi3("Who is Grand Vizier Erkle?", legends_guard_who,
                     "Yes, I'd like to talk to Grand Vizier Erkle.", legends_guard_enter,
                     "Some other time perhaps.", legends_guard_decline);
     }
     else {
-        ~chatnpc("<p,neutral>Well, you've completed the required quests. However, you also need to have 107 Quest points. Sorry to disappoint you, but you need <~legends_guard_missing_qp>. They don't call it the Legends Guild for nothing you know!");
+        ~chatnpc("<p,neutral>Well, you've completed the required quests. However, you also need to reputation of a legend. Sorry to disappoint you, but you need <~legends_guard_missing_qp>. They don't call it the Legends Guild for nothing you know!");
     }
 }
 else {
-    if (%qp >= ^legends_required_questpoints) {
+    if (%qp >= ^legends_required_questpoints | %relic_legend = true) {
         ~chatnpc("<p,sad>I'm very sorry but you need to complete more quests before you can go on this quest.");
     }
     else {
