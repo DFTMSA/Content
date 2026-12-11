@@ -31,8 +31,8 @@ switch_int($option) {
   case 1 :
     // https://youtu.be/1lx2X_PvEfY?t=735
     ~chatplayer("<p,quiz>So can I guard the treasure room please?");
-    ~chatnpc("<p,neutral>Well, I might post you outside it sometimes.|I prefer to be the only one allowed inside however."); // imgur.com/IHB4z9w
-    ~chatnpc("<p,neutral>There's some pretty valuable artefacts in there! Those keys stay ONLY with the head guard and Scarface Pete.");
+    ~chatnpc("<p,neutral>Well, I might post you outside it sometimes.|I misplaced the keys to the room however."); // imgur.com/IHB4z9w
+    ~chatnpc("<p,neutral>Surely they must be somewhere around the mansion.");
     @grip_chat_options(^grip_stage_asked_treasure);
   case 2 :
     ~chatplayer("<p,quiz>So what do my duties involve?");
@@ -56,10 +56,10 @@ switch_int($option) {
     }
 }
 
-[proc,grip_attack]()(boolean)
-if (%heroquest >= ^hero_phoenix_talked_charlie & %phoenixgang >= ^phoenixgang_complete) {
-  return(true);
-}
-~chatplayer("<p,neutral>I can't attack the head guard here! There are too many witnesses around to see me do it! I'd have the whole of Brimhaven after me! Besides, if he dies I want the promotion!");
-~mesbox("Perhaps you need another player's help...?");
-return(false);
+// [proc,grip_attack]()(boolean)
+// if (%heroquest >= ^hero_phoenix_talked_charlie & %phoenixgang >= ^phoenixgang_complete) {
+//   return(true);
+// }
+// ~chatplayer("<p,neutral>I can't attack the head guard here! There are too many witnesses around to see me do it! I'd have the whole of Brimhaven after me! Besides, if he dies I want the promotion!");
+// ~mesbox("Perhaps you need another player's help...?");
+// return(false);

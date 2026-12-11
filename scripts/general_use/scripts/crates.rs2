@@ -32,7 +32,16 @@ if(map_members = ^true) {
         ~trail_clue_hard_loc_interact(trail_clue_hard_riddle001);
         return;
     }
-} 
+}
+if(loc_coord = 0_43_49_29_63 & inv_total(inv, grip_keys) = 0) {
+    if (inv_freespace(inv) > 0) {
+        ~objbox(grip_keys, "You find a keyring.", 250, 0, 0);
+        inv_add(inv, grip_keys, 1);
+    } else {
+        ~objbox(grip_keys, "You find a keyring but do not have enough| inventory space to hold it.", 250, 0, 0);
+    }
+    return;
+}
 if (random(^findsomethingnice_chance) = 0 & ~in_tutorial_island(coord) = false) { // complete guess
     mes("You search the crate..."); // guess
     p_delay(2);
