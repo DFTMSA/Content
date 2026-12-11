@@ -2204,8 +2204,8 @@ x=18
 y=35
 width=36
 height=36
-graphic=gridmaster_rewards,0
-activegraphic=gridmaster_rewards,0
+graphic=gridmaster_rewards,2
+activegraphic=gridmaster_rewards_active,2
 script1op1=pushvar,gridmaster_reward_row1_unlockable
 script1=eq,1
 
@@ -2215,8 +2215,8 @@ x=18
 y=71
 width=36
 height=36
-graphic=gridmaster_rewards,0
-activegraphic=gridmaster_rewards,0
+graphic=gridmaster_rewards,4
+activegraphic=gridmaster_rewards_active,4
 script1op1=pushvar,gridmaster_reward_row2_unlockable
 script1=eq,1
 
@@ -2227,7 +2227,7 @@ y=107
 width=36
 height=36
 graphic=gridmaster_rewards,1
-activegraphic=gridmaster_rewards,1
+activegraphic=gridmaster_rewards_active,1
 script1op1=pushvar,gridmaster_reward_row3_unlockable
 script1=eq,1
 
@@ -2238,7 +2238,7 @@ y=143
 width=36
 height=36
 graphic=gridmaster_rewards,0
-activegraphic=gridmaster_rewards,0
+activegraphic=gridmaster_rewards_active,0
 script1op1=pushvar,gridmaster_reward_row4_unlockable
 script1=eq,1
 
@@ -2249,7 +2249,7 @@ y=179
 width=36
 height=36
 graphic=gridmaster_rewards,1
-activegraphic=gridmaster_rewards,1
+activegraphic=gridmaster_rewards_active,1
 script1op1=pushvar,gridmaster_reward_row5_unlockable
 script1=eq,1
 
@@ -2259,8 +2259,8 @@ x=18
 y=215
 width=36
 height=36
-graphic=gridmaster_rewards,0
-activegraphic=gridmaster_rewards,0
+graphic=gridmaster_rewards,8
+activegraphic=gridmaster_rewards_active,8
 script1op1=pushvar,gridmaster_reward_row6_unlockable
 script1=eq,1
 
@@ -2270,8 +2270,8 @@ x=18
 y=251
 width=36
 height=36
-graphic=gridmaster_rewards,0
-activegraphic=gridmaster_rewards,0
+graphic=gridmaster_rewards,5
+activegraphic=gridmaster_rewards_active,5
 script1op1=pushvar,gridmaster_reward_row7_unlockable
 script1=eq,1
 
@@ -2281,8 +2281,8 @@ x=59
 y=292
 width=36
 height=36
-graphic=gridmaster_rewards,0
-activegraphic=gridmaster_rewards,0
+graphic=gridmaster_rewards,6
+activegraphic=gridmaster_rewards_active,6
 script1op1=pushvar,gridmaster_reward_col1_unlockable
 script1=eq,1
 
@@ -2292,8 +2292,8 @@ x=95
 y=292
 width=36
 height=36
-graphic=gridmaster_rewards,0
-activegraphic=gridmaster_rewards,0
+graphic=gridmaster_rewards,7
+activegraphic=gridmaster_rewards_active,7
 script1op1=pushvar,gridmaster_reward_col2_unlockable
 script1=eq,1
 
@@ -2304,7 +2304,7 @@ y=292
 width=36
 height=36
 graphic=gridmaster_rewards,1
-activegraphic=gridmaster_rewards,1
+activegraphic=gridmaster_rewards_active,1
 script1op1=pushvar,gridmaster_reward_col3_unlockable
 script1=eq,1
 
@@ -2315,7 +2315,7 @@ y=292
 width=36
 height=36
 graphic=gridmaster_rewards,0
-activegraphic=gridmaster_rewards,0
+activegraphic=gridmaster_rewards_active,0
 script1op1=pushvar,gridmaster_reward_col4_unlockable
 script1=eq,1
 
@@ -2326,7 +2326,7 @@ y=292
 width=36
 height=36
 graphic=gridmaster_rewards,1
-activegraphic=gridmaster_rewards,1
+activegraphic=gridmaster_rewards_active,1
 script1op1=pushvar,gridmaster_reward_col5_unlockable
 script1=eq,1
 
@@ -2336,8 +2336,8 @@ x=239
 y=292
 width=36
 height=36
-graphic=gridmaster_rewards,0
-activegraphic=gridmaster_rewards,0
+graphic=gridmaster_rewards,9
+activegraphic=gridmaster_rewards_active,9
 script1op1=pushvar,gridmaster_reward_col6_unlockable
 script1=eq,1
 
@@ -2347,8 +2347,8 @@ x=275
 y=292
 width=36
 height=36
-graphic=gridmaster_rewards,0
-activegraphic=gridmaster_rewards,0
+graphic=gridmaster_rewards,3
+activegraphic=gridmaster_rewards_active,3
 script1op1=pushvar,gridmaster_reward_col7_unlockable
 script1=eq,1
 
