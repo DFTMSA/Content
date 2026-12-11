@@ -69,30 +69,57 @@ if (~pre_tele_checks(coord) = false) {
 ~player_teleport_normal(0_42_54_38_35);
 
 [if_button,bankers_briefcase:ardougne_north]
+if (%relic_teleport_unlock = false) {
+    if(%elenaquest < ^elena_complete_read_scroll) {
+        mes("You must have unlocked the Ardougne teleport spell to teleport there.");
+        return;
+    }
+}
+
 if (~pre_tele_checks(coord) = false) {
     return;
 }
 ~player_teleport_normal(0_40_52_56_4);
 
 [if_button,bankers_briefcase:ardougne_south]
+if (%relic_teleport_unlock = false) {
+    if(%elenaquest < ^elena_complete_read_scroll) {
+        mes("You must have unlocked the Ardougne teleport spell to teleport there.");
+        return;
+    }
+}
 if (~pre_tele_checks(coord) = false) {
     return;
 }
 ~player_teleport_normal(0_41_51_28_19);
 
 [if_button,bankers_briefcase:yanille]
+if (%relic_teleport_unlock = false) {
+    if(%itwatchtower < ^itwatchtower_complete_read_scroll) {
+        mes("You must have unlocked the Watchtower teleport spell to teleport there.");
+        return;
+    }
+}
 if (~pre_tele_checks(coord) = false) {
     return;
 }
 ~player_teleport_normal(0_40_48_51_21);
 
 [if_button,bankers_briefcase:fishing_guild]
+if (stat(fishing) < 68) {
+    mes("You need a fishing level of 68 to teleport there.");
+    return;
+}
 if (~pre_tele_checks(coord) = false) {
     return;
 }
 ~player_teleport_normal(0_40_53_27_28);
 
 [if_button,bankers_briefcase:legends_guild]
+if(%legendsquest < ^legends_complete) {
+    mes("You must have completed Legend's Quest to teleport to the Legend's Guild.");
+    return;
+}
 if (~pre_tele_checks(coord) = false) {
     return;
 }
@@ -111,12 +138,20 @@ if (~pre_tele_checks(coord) = false) {
 ~player_teleport_normal(1_38_53_13_35);
 
 [if_button,bankers_briefcase:shilo_village]
+if(%zombiequeen < ^zombiequeen_complete) {
+    mes("You must have completed the Shilo Village quest to teleport to Shilo Village.");
+    return;
+}
 if (~pre_tele_checks(coord) = false) {
     return;
 }
 ~player_teleport_normal(0_44_46_36_11);
 
 [if_button,bankers_briefcase:zanaris]
+if(%zanaris < ^zanaris_complete) {
+    mes("You must have completed the Lost City quest to teleport to Zanaris.");
+    return;
+}
 if (~pre_tele_checks(coord) = false) {
     return;
 }
