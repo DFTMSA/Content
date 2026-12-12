@@ -63,14 +63,14 @@ restock=yes
 stackall=yes
 allstock=yes
 stock1=vial_water,1,30
-stock3=bronze_pickaxe,1,100
-stock4=iron_axe,1,100
-stock5=cooked_meat,1,100
-stock6=tinderbox,1,100
-stock7=ball_of_wool,1,100
-stock8=bronze_arrow,1000,10
-stock9=rope,1,100
-stock10=papyrus,1,1000
+stock2=bronze_pickaxe,1,100
+stock3=iron_axe,1,100
+stock4=cooked_meat,1,100
+stock5=tinderbox,1,100
+stock6=ball_of_wool,1,100
+stock7=bronze_arrow,1000,10
+stock8=rope,1,100
+stock9=papyrus,1,1000
 
 [spiceshop]
 // https://oldschool.runescape.wiki/w/Unused_shops
