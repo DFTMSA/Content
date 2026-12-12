@@ -62,7 +62,28 @@ if($protecting_item = true) {
     ~move_priciest_item_on_hero_to_death;
 }
 
+// Grid Master rewards are always kept on death
+def_namedobj $item;
 def_int $i = 0;
+def_int $amount;
+while ($i < 22) {
+    $item = ~gridmaster_items($i);
+    // Items in inventory
+    $amount = inv_total(inv, $item);
+    if ($amount > 0) {
+        inv_add(deathkeep, $item, $amount);
+        inv_del(inv, $item, $amount);
+    }
+    // Worn items
+    $amount = inv_total(worn, $item);
+    if ($amount > 0) {
+        inv_add(deathkeep, $item, $amount);
+        inv_del(worn, $item, $amount);
+    }
+    $i = add($i, 1);
+}
+
+$i = 0;
 def_int $size = inv_size(inv);
 while ($i < $size) {
     if (inv_getnum(inv, $i) > 0) {
@@ -184,3 +205,55 @@ if($is_worn = true) {
 } else {
     inv_moveitem(inv,deathkeep,$priciest_item,1);
 }
+
+[proc,gridmaster_items](int $id)(namedobj)
+def_namedobj $item;
+switch_int($id) {
+    case 0 :
+        $item = bankers_note;
+    case 1 :
+        $item = amulet_of_eternal_glory;
+    case 2 :
+        $item = wilderness_amulet;
+    case 3 :
+        $item = gnome_amulet_imbued;
+    case 4 :
+        $item = cape_of_legends_imbued;
+    case 5 :
+        $item = combat_gauntlets;
+    case 6 :
+        $item = combat_boots;
+    case 7 :
+        $item = ring_of_power;
+    case 8 :
+        $item = rune_platebody_imbued;
+    case 9 :
+        $item = rune_platelegs_imbued;
+    case 10 :
+        $item = dragon_med_helm_imbued;
+    case 11 :
+        $item = rune_arrow_imbued;
+    case 12 :
+        $item = dragon_sq_shield_imbued;
+    case 13 :
+        $item = clue_compass;
+    case 14 :
+        $item = bonecrusher;
+    case 15 :
+        $item = scythe_of_vitur;
+    case 16 :
+        $item = crystal_of_memories;
+    case 17 :
+        $item = black_mystic_hat;
+    case 18 :
+        $item = black_mystic_top;
+    case 19 :
+        $item = black_mystic_bottom;
+    case 20 :
+        $item = bankers_briefcase;
+    case 21 :
+        $item = elven_longbow;
+    case default :
+        $item = null;
+}
+return($item);
