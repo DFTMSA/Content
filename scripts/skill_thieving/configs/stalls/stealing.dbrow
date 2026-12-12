@@ -6,7 +6,7 @@ data=guard,ardougne_guard
 data=level,5
 data=experience,160
 // late osrs is 3t https://youtu.be/ZsyY5R9Gvqw?t=24
-data=respawn_ticks,8
+data=respawn_ticks,4
 data=loot,cake,1,1,13,a cake
 data=loot,bread,1,1,5,some bread
 data=loot,chocolate_slice,1,1,2,a chocolate slice
@@ -23,7 +23,7 @@ data=owner,tea_seller
 data=level,5
 data=experience,160
 // late osrs 7t https://youtu.be/T8Ok0zcgkis
-data=respawn_ticks,16
+data=respawn_ticks,4
 data=loot,cup_of_tea,1,1,128,a cup of tea
 data=loot_cert,cert_cup_of_tea,1,1,128,a cup of tea
 data=loot_total,128
