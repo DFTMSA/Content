@@ -217,7 +217,7 @@ if_settext(gridmaster:reward_desc3, "");
 %gridtask_steal_naturerune_chest = 1;
 %gridtask_craft_orb = 1;
 %gridtask_pickpocket_hero = 1;
-%gridtask_complete_medium_clue = 1;
+%gridtask_complete_easy_clue = 1;
 %gridtask_mine_iron_ore = 1;
 %gridtask_barbarian_agility_lap = 1;
 %gridtask_cast_iban_blast = 1;

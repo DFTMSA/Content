@@ -28,6 +28,10 @@ if ($rare > 0) {
     session_log(^log_adventure, "Completed an Easy Clue Scroll.");
 }
 ~trail_complete;
+if (%gridtask_complete_easy_clue = 1) {
+    %gridtask_complete_easy_clue = 2;
+    ~gridmaster_set_tile_unlockable(^gridtask_complete_easy_clue_id, "Complete an easy treasure trail");
+}
 
 [proc,trail_clue_easy_normal]
 def_int $random = random(27);

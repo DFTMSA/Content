@@ -88,7 +88,7 @@ scope=perm
 [gridtask_pickpocket_hero]
 scope=perm
 
-[gridtask_complete_medium_clue]
+[gridtask_complete_easy_clue]
 scope=perm
 
 [gridtask_mine_iron_ore]
