@@ -6,7 +6,7 @@ size=40
 restock=yes
 stackall=yes
 allstock=no
-stock1=rotten_tomato,2000,10
+stock1=rotten_tomato,1,10
 
 [duelarrows]
 size=29

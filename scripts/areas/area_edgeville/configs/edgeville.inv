@@ -6,13 +6,13 @@ size=40
 restock=yes
 stackall=yes
 allstock=yes
-stock1=pot_empty,3,100
-stock2=jug_empty,2,100
-stock3=shears,2,100
-stock4=bucket_empty,2,100
-stock5=tinderbox,2,100
-stock6=chisel,2,100
-stock7=hammer,5,100
+stock1=pot_empty,1,100
+stock2=jug_empty,1,100
+stock3=shears,1,100
+stock4=bucket_empty,1,100
+stock5=tinderbox,1,100
+stock6=chisel,1,100
+stock7=hammer,1,100
 
 [runeplateshop]
 // https://oldschool.runescape.wiki/w/Oziach_(shop)
@@ -22,5 +22,5 @@ size=40
 restock=yes
 stackall=yes
 allstock=no
-stock1=rune_platebody,2,500
-stock2=dragonhide_body,2,500
+stock1=rune_platebody,1,500
+stock2=dragonhide_body,1,500
