@@ -1,10 +1,12 @@
 [opheldu,dragonshield_a]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = dragonshield_b) {
     // supposed to be both shield halves in the obj box
     ~objbox(dragonshield_a, "You'll need to repair the shield at an anvil, with a hammer.", 250, 0, divide(^objbox_height, 2));
     return;
 }
 [opheldu,dragonshield_b]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = dragonshield_a) {
     // supposed to be both shield halves in the obj box
     ~objbox(dragonshield_a, "You'll need to repair the shield at an anvil, with a hammer.", 250, 0, divide(^objbox_height, 2));
@@ -52,6 +54,7 @@ inv_add(inv, dragon_sq_shield, 1);
 stat_advance(smithing, 750);
 
 [opheldu,dragon_sq_shield]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = antidragonbreathshield) {
     // supposed to be both shield halves in the obj box
     ~objbox(dragon_sq_shield, "You can enhance the shield at an anvil, with a hammer.", 250, 0, divide(^objbox_height, 2));
@@ -59,6 +62,7 @@ if (last_useitem = antidragonbreathshield) {
 }
 
 [opheldu,antidragonbreathshield]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = dragon_sq_shield) {
     // supposed to be both shield halves in the obj box
     ~objbox(dragon_sq_shield, "You can enhance the shield at an anvil, with a hammer.", 250, 0, divide(^objbox_height, 2));

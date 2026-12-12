@@ -2,6 +2,7 @@
 ~chatplayer("<p,confused>You know... I'd really rather not.");
 
 [opheldu,blamish_oil]
+if (last_useitem = bankers_note) @use_bankers_note;
 def_obj $used_on = inv_getobj(inv, last_slot);
 def_obj $used_with = inv_getobj(inv, last_useslot);
 if(($used_on = fishing_rod & $used_with = blamish_oil) | ($used_on = blamish_oil & $used_with = fishing_rod)) {

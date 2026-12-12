@@ -1244,6 +1244,7 @@ if(distance(coord, $central_coord) < 10) {
 }
 
 [opheldu,zqbevsword]
+if (last_useitem = bankers_note) @use_bankers_note;
 if(last_useitem = chisel) {
     @craft_ivorybeads;
 }
@@ -1261,6 +1262,7 @@ stat_advance(crafting, 40);
 ~objbox(zqbonebeads, "You successfully craft some of the ivory into beads.|They may look good as part of a necklace.", 250, 0, 0);
 
 [opheldu,zqbonebeads]
+if (last_useitem = bankers_note) @use_bankers_note;
 if(last_useitem = bronzecraftwire) {
     if(testbit(%zq_map_mechanisms, ^zq_read_crumpled_scroll) = ^false) {
         mes("You're not really sure how this would fit together.");
@@ -1281,6 +1283,7 @@ if(last_useitem = bronzecraftwire) {
 ~displaymessage(^dm_default);
 
 [opheldu,zqboneshard]
+if (last_useitem = bankers_note) @use_bankers_note;
 if(last_useitem = chisel) {
     if(stat(crafting) < 20) {
         ~mesbox("You need to have a Crafting level of at least 20 to work this material.");

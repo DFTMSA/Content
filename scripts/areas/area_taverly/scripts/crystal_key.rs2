@@ -1,15 +1,15 @@
 [opheldu,keyhalf1]
-if (last_useitem = keyhalf2) {
-    @join_keys;
-} else {
-    ~displaymessage(^dm_default);
+switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
+    case keyhalf2 : @join_keys;
+    case default : ~displaymessage(^dm_default);
 }
 
 [opheldu,keyhalf2]
-if (last_useitem = keyhalf1) {
-    @join_keys;
-} else {
-    ~displaymessage(^dm_default);
+switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
+    case keyhalf1 : @join_keys;
+    case default : ~displaymessage(^dm_default);
 }
 
 [label,join_keys]

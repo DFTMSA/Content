@@ -1,5 +1,6 @@
 [opheldu,damp_cloth]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case bronze_arrow : @make_clotharrow(bronze_arrow);
     case iron_arrow : @make_clotharrow(iron_arrow);
     case steel_arrow : @make_clotharrow(steel_arrow);

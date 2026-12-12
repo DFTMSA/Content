@@ -4,6 +4,7 @@
 ~gnome_batta_ingredient_display;
 
 [opheldu,half_baked_batta]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (oc_param(last_useitem, gnome_cooking_ingredient) = ^false) {
     ~displaymessage(^dm_default);
     return;

@@ -1,4 +1,5 @@
 [opheldu,plainwig]
+if (last_useitem = bankers_note) @use_bankers_note;
 if(last_useitem = yellowdye) {
     @make_blonde_wig;
 }

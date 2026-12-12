@@ -10,6 +10,7 @@
 [opheldu,needle]
 switch_obj (last_useitem)
 {
+    case bankers_note : @use_bankers_note;
     case thread : ~chatplayer("<p,happy>Perhaps I should use a needle with a piece of leather instead.");
     case leather : @craft_leather_interface;
     case hard_leather : @craft_leather(hardleather_body);
@@ -18,32 +19,39 @@ switch_obj (last_useitem)
 };
 
 [opheldu,leather]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = needle) {
     @craft_leather_interface;
 }
 ~displaymessage(^dm_default);
 
 [opheldu,hard_leather]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = needle) @craft_leather(hardleather_body);
 ~displaymessage(^dm_default);
 
 [opheldu,dragon_leather]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = needle) @craft_dhide_interface(last_slot);
 ~displaymessage(^dm_default);
 
 [opheldu,dragon_leather_blue]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = needle) @craft_dhide_interface(last_slot);
 ~displaymessage(^dm_default);
 
 [opheldu,dragon_leather_red]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = needle) @craft_dhide_interface(last_slot);
 ~displaymessage(^dm_default);
 
 [opheldu,dragon_leather_black]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = needle) @craft_dhide_interface(last_slot);
 ~displaymessage(^dm_default);
 
 [opheldu,thread]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = needle) {
     ~chatplayer("<p,happy>Perhaps I should use a needle with a piece of leather instead.");
     return;

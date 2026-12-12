@@ -1,4 +1,5 @@
 [opheldu,vial_water]
+if (last_useitem = bankers_note) @use_bankers_note;
 if(last_useitem = jangerberries) {
     if(%itwatchtower < ^itwatchtower_learned_potion) {
         ~chatplayer("<p,confused>Hmm, perhaps I shouldn't mix these together. It might have unpredictable results...");
@@ -12,6 +13,7 @@ if(last_useitem = ground_bat_bones) {
 ~attempt_brew_potion(last_useslot, last_slot);
 
 [opheldu,guamvial]
+if (last_useitem = bankers_note) @use_bankers_note;
 if(last_useitem = jangerberries) {
     if(%itwatchtower < ^itwatchtower_learned_potion) {
         ~chatplayer("<p,confused>Hmm, perhaps I shouldn't mix these together. It might have unpredictable results...");
@@ -25,57 +27,75 @@ if(last_useitem = ground_bat_bones) {
 ~attempt_brew_potion(last_useslot, last_slot);
 
 [opheldu,marrentillvial]
+if (last_useitem = bankers_note) @use_bankers_note;
 ~attempt_brew_potion(last_useslot, last_slot);
 
 [opheldu,tarrominvial]
+if (last_useitem = bankers_note) @use_bankers_note;
 ~attempt_brew_potion(last_useslot, last_slot);
 
 [opheldu,harralandervial]
+if (last_useitem = bankers_note) @use_bankers_note;
 ~attempt_brew_potion(last_useslot, last_slot);
 
 [opheldu,ranarrvial]
+if (last_useitem = bankers_note) @use_bankers_note;
 ~attempt_brew_potion(last_useslot, last_slot);
 
 [opheldu,iritvial]
+if (last_useitem = bankers_note) @use_bankers_note;
 ~attempt_brew_potion(last_useslot, last_slot);
 
 [opheldu,avantoevial]
+if (last_useitem = bankers_note) @use_bankers_note;
 ~attempt_brew_potion(last_useslot, last_slot);
 
 [opheldu,kwuarmvial]
+if (last_useitem = bankers_note) @use_bankers_note;
 ~attempt_brew_potion(last_useslot, last_slot);
 
 [opheldu,cadantinevial]
+if (last_useitem = bankers_note) @use_bankers_note;
 ~attempt_brew_potion(last_useslot, last_slot);
 
 [opheldu,lantadymevial]
+if (last_useitem = bankers_note) @use_bankers_note;
 ~attempt_brew_potion(last_useslot, last_slot);
 
 [opheldu,dwarfweedvial]
+if (last_useitem = bankers_note) @use_bankers_note;
 ~attempt_brew_potion(last_useslot, last_slot);
 
 [opheldu,torstolvial]
+if (last_useitem = bankers_note) @use_bankers_note;
 ~attempt_brew_potion(last_useslot, last_slot);
 
 [opheldu,eye_of_newt]
+if (last_useitem = bankers_note) @use_bankers_note;
 ~attempt_brew_potion(last_useslot, last_slot);
 
 [opheldu,red_spiders_eggs]
+if (last_useitem = bankers_note) @use_bankers_note;
 ~attempt_brew_potion(last_useslot, last_slot);
 
 [opheldu,limpwurt_root]
+if (last_useitem = bankers_note) @use_bankers_note;
 ~attempt_brew_potion(last_useslot, last_slot);
 
 [opheldu,unicorn_horn_dust]
+if (last_useitem = bankers_note) @use_bankers_note;
 ~attempt_brew_potion(last_useslot, last_slot);
 
 [opheldu,white_berries]
+if (last_useitem = bankers_note) @use_bankers_note;
 ~attempt_brew_potion(last_useslot, last_slot);
 
 [opheldu,dragon_scale_dust]
+if (last_useitem = bankers_note) @use_bankers_note;
 ~attempt_brew_potion(last_useslot, last_slot);
 
 [opheldu,wine_of_zamorak]
+if (last_useitem = bankers_note) @use_bankers_note;
 ~attempt_brew_potion(last_useslot, last_slot);
 
 [proc,attempt_brew_potion](int $use_slot, int $last_slot)(boolean)

@@ -290,18 +290,21 @@ inv_add(inv, murderpot2, 1);
 ~mesbox("It seems like Lord Sinclair was drinking from this before he died.");
 
 [opheldu,_murder_proofobj]
+if (last_useitem = bankers_note) @use_bankers_note;
 if(last_item = pot_flour) {
     @flour_proofobj(last_useitem);
 }
 ~displaymessage(^dm_default);
 
 [opheldu,_murder_flourobj]
+if (last_useitem = bankers_note) @use_bankers_note;
 if(last_item = murderpaper) {
     @create_flourprints(last_useitem);
 }
 ~displaymessage(^dm_default);
 
 [opheldu,murderfingerprint1]
+if (last_useitem = bankers_note) @use_bankers_note;
 if(oc_category(last_useitem) = murder_printobj) {
     @check_murderer_print(last_useitem);
 }

@@ -1,6 +1,7 @@
 [opheldu,clay]
 switch_obj (last_useitem)
 {
+    case bankers_note : @use_bankers_note;
     case bowl_water, bucket_water, jug_water : @make_softclay(last_useitem);
     case default : ~displaymessage(^dm_default);
 };

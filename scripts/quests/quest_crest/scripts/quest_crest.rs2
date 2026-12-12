@@ -87,32 +87,32 @@ else {
 }
 
 [opheldu,avan_crest]
-if (last_useitem = caleb_crest | last_useitem = johnathon_crest) {
-    @combine_crest_parts;
-} else if (last_useitem ! avan_crest) { // no NIH when using a piece on itself
-    ~displaymessage(^dm_default);
+switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
+    case caleb_crest, johnathon_crest : @combine_crest_parts;
+    case default : ~displaymessage(^dm_default);
 }
 
 [opheldu,caleb_crest]
-if (last_useitem = avan_crest | last_useitem = johnathon_crest) {
-    @combine_crest_parts;
-} else if (last_useitem ! caleb_crest) {
-    ~displaymessage(^dm_default);
+switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
+    case avan_crest, johnathon_crest : @combine_crest_parts;
+    case default : ~displaymessage(^dm_default);
 }
 
 [opheldu,johnathon_crest]
-if (last_useitem = avan_crest | last_useitem = caleb_crest) {
-    @combine_crest_parts;
-} else if (last_useitem ! johnathon_crest) {
-    ~displaymessage(^dm_default);
+switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
+    case caleb_crest, avan_crest : @combine_crest_parts;
+    case default : ~displaymessage(^dm_default);
 }
 
 [opheldu,family_crest]
-// OSRS behaviour
-if (last_useitem = avan_crest | last_useitem = caleb_crest | last_useitem = johnathon_crest) {
-    return;
+switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
+    case caleb_crest, johnathon_crest, avan_crest : return;
+    case default : ~displaymessage(^dm_default);
 }
-~displaymessage(^dm_default);
 
 [label,combine_crest_parts]
 if (inv_total(inv, avan_crest) > 0 & inv_total(inv, caleb_crest) > 0 & inv_total(inv, johnathon_crest) > 0) {

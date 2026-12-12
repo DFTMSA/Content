@@ -1,6 +1,7 @@
 [opheldu,ball_of_wool]
 switch_obj (last_useitem)
 {
+    case bankers_note : @use_bankers_note;
     case unstrung_gold_amulet, unstrung_sapphire_amulet, unstrung_emerald_amulet, unstrung_ruby_amulet, unstrung_diamond_amulet, nostringstar : @string_amulet(last_useslot);
     case nostringsnake, unstrung_dragonstone_amulet :
         if (map_members = ^false) {
@@ -12,22 +13,27 @@ switch_obj (last_useitem)
 ~displaymessage(^dm_default);
 
 [opheldu,unstrung_sapphire_amulet]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = ball_of_wool) @string_amulet(last_slot);
 ~displaymessage(^dm_default);
 
 [opheldu,unstrung_emerald_amulet]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = ball_of_wool) @string_amulet(last_slot);
 ~displaymessage(^dm_default);
 
 [opheldu,unstrung_ruby_amulet]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = ball_of_wool) @string_amulet(last_slot);
 ~displaymessage(^dm_default);
 
 [opheldu,unstrung_diamond_amulet]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = ball_of_wool) @string_amulet(last_slot);
 ~displaymessage(^dm_default);
 
 [opheldu,unstrung_dragonstone_amulet]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = ball_of_wool) {
     if (map_members = ^false) {
         mes(^mes_members_feature);
@@ -38,10 +44,12 @@ if (last_useitem = ball_of_wool) {
 ~displaymessage(^dm_default);
 
 [opheldu,nostringstar]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = ball_of_wool) @string_amulet(last_slot);
 ~displaymessage(^dm_default);
 
 [opheldu,nostringsnake]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = ball_of_wool) {
     if (map_members = ^false) {
         mes(^mes_members_feature);

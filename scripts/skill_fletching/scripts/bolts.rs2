@@ -1,11 +1,13 @@
 // bolts
 [opheldu,_category_530]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case bolt : @make_bolts(last_item);
     case default : ~displaymessage(^dm_default);
 }
 [opheldu,bolt]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case default :
         if (oc_category(last_useitem) = category_530) {
             @make_bolts(last_useitem);

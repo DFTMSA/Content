@@ -45,11 +45,6 @@ queue(macro_event_login, 0, 0);
 ~stat_boost_login; // f2p boost reset
 
 ~init_gridmaster;
-if_settext(gridmaster:task_desc1, "No task selected");
-if_settext(gridmaster:task_desc2, "");
-if_settext(gridmaster:reward_desc1, "No task selected");
-if_settext(gridmaster:reward_desc2, "");
-if_settext(gridmaster:reward_desc3, "");
 
 if(inzone(movecoord(^grandtree_jail_coord, 0, 0, -2), movecoord(^grandtree_jail_coord, 3, 0, 2), coord) = true) {
     ~grandtree_spawn_charlie;

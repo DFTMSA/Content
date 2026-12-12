@@ -1,6 +1,7 @@
 // headless arrows
 [opheldu,arrow_shaft]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case feather : @make_headless_arrows;
     case default : ~displaymessage(^dm_default);
 }
@@ -8,12 +9,14 @@ switch_obj(last_useitem) {
 // arrows
 [opheldu,_category_968]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case headless_arrow : @make_arrows(last_item);
     case default : ~displaymessage(^dm_default);
 }
 
 [opheldu,headless_arrow]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case default :
         if (oc_category(last_useitem) = category_968) {
             @make_arrows(last_useitem);

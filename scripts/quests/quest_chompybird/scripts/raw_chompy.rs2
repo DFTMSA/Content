@@ -1,6 +1,7 @@
 [opheldu,raw_chompy]
 switch_obj (last_useitem)
 {
+    case bankers_note : @use_bankers_note;
     case cabbage, tomato, potato, equa_leaves, doogleleaves :
         @quest_chompybird_add_ingredients_to_chompy_message;
     case default : ~displaymessage(^dm_default);

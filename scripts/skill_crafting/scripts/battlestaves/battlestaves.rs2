@@ -1,6 +1,7 @@
 [opheldu,battlestaff]
 switch_obj(last_useitem)
 {
+    case bankers_note : @use_bankers_note;
     case air_orb, fire_orb, water_orb, earth_orb : @craft_staff(last_useslot);
     case default : ~displaymessage(^dm_default);
 };
@@ -8,6 +9,7 @@ switch_obj(last_useitem)
 [opheldu,_craft_orb]
 switch_obj(last_useitem)
 {
+    case bankers_note : @use_bankers_note;
     case battlestaff : @craft_staff(last_slot);
     case default : ~displaymessage(^dm_default);
 };

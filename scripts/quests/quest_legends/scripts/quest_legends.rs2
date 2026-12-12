@@ -1352,6 +1352,7 @@ inv_add(inv, goldbowlbless_empty, 1);
 mes("You empty the pure water out of the blessed golden bowl.");
 
 [opheldu,goldbowlbless_pure]
+if (last_useitem = bankers_note) @use_bankers_note;
 // this doesn't work in reverse (bowl -> vial = nothing interesting happens)
 if (last_useitem = vial_empty) {
     mes("You decant some water from the golden bowl into the vial.");
@@ -1407,6 +1408,7 @@ else {
 }
 
 [opheldu,ardrigal_sol]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = snake_weed) {
     // I don't think this is possible since you cant make the ardrigal mixture? But matches the snakeweed one
     if(%legendsquest < ^legends_talk_gujuo_pool) {
@@ -1426,6 +1428,7 @@ else {
 }
 
 [opheldu,snakeweed_sol]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = ardrigal) {
     // no full stop authentic
     if(%legendsquest < ^legends_talk_gujuo_pool) {

@@ -546,6 +546,7 @@ mes("But it's magically sealed.");
 
 [opheldu,ibandoll]
 switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
     case ibansdove :
         p_delay(1);
         mes("You crumble the dove's skeleton into dust...");

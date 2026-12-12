@@ -1,4 +1,5 @@
 [opheldu,_category_69]
+if (last_useitem = bankers_note) @use_bankers_note;
 if(oc_category(last_useitem) = category_69) {
     @decant_potion(last_item, last_useitem);
 }

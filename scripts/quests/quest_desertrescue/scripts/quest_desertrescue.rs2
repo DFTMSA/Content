@@ -639,6 +639,7 @@ if(last_useitem = bronze_bar | last_useitem = thcaptplans) {
 }
 
 [opheldu,thprotodarttip]
+if (last_useitem = bankers_note) @use_bankers_note;
 if(last_useitem = feather) {
     @make_prototype_dart;
 }

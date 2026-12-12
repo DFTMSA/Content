@@ -1,6 +1,7 @@
 [opheldu,studs]
 switch_obj (last_useitem)
 {
+    case bankers_note : @use_bankers_note;
     case leather_chaps :
         if (map_members = ^false) {
             mes(^mes_members_feature);
@@ -17,6 +18,7 @@ switch_obj (last_useitem)
 };
 
 [opheldu,leather_chaps]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = studs) {
     if (map_members = ^false) {
         mes(^mes_members_feature);
@@ -27,6 +29,7 @@ if (last_useitem = studs) {
 ~displaymessage(^dm_default);
 
 [opheldu,leather_armour]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = studs) {
     if (map_members = ^false) {
         mes(^mes_members_feature);

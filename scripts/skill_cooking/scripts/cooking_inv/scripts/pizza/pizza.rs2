@@ -1,5 +1,6 @@
 [opheldu,pizza_base]
 switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
     case tomato : @make_incomplete_pizza;
     case cheese : mes("I should add the tomato first.");
     case pineapple_ring, anchovies, cooked_meat, cooked_chicken : mes("I need to add the tomato and cheese first.");
@@ -8,6 +9,7 @@ switch_obj (last_useitem) {
 
 [opheldu,tomato]
 switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
     case pizza_base : @make_incomplete_pizza;
     case bowl_empty : @make_bowl_mixture(last_slot);
     case bowl_onion, bowl_ugthanki, bowl_ugthankionion : @make_bowl_mixture2(last_slot, last_useslot);
@@ -20,6 +22,7 @@ switch_obj (last_useitem) {
 
 [opheldu,cheese]
 switch_obj  (last_useitem) {
+    case bankers_note : @use_bankers_note;
     case pizza_base : mes("I should add the tomato first.");
     case incomplete_pizza : @make_uncooked_pizza;
     case half_baked_bowl : @add_bowl_ingredient(last_item);
@@ -29,6 +32,7 @@ switch_obj  (last_useitem) {
 
 [opheldu,incomplete_pizza]
 switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
     case tomato : mes("I think it's already got enough tomato on.");
     case cheese : @make_uncooked_pizza;
     case default : ~displaymessage(^dm_default);
@@ -36,6 +40,7 @@ switch_obj (last_useitem) {
 
 [opheldu,uncooked_pizza]
 switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
     case pineapple_ring, anchovies, cooked_meat, cooked_chicken : @uncooked_pizza_message(last_useslot);
     case default : ~displaymessage(^dm_default);
 };
@@ -49,6 +54,7 @@ switch_int(oc_param(last_useitem, gnome_cooking_type)) {
     case ^gnome_bowl, ^gnome_batta, ^gnome_crunchies : @finish_gnome_food(last_useitem, last_item);
 }
 switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
     case plain_pizza : @make_pizza_with_topping(last_slot);
     case uncooked_pizza : @uncooked_pizza_message(last_slot);
     case default : ~displaymessage(^dm_default);
@@ -59,6 +65,7 @@ switch_obj (last_useitem) {
 
 [opheldu,plain_pizza]
 switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
     case pineapple_ring, pineapple_chunks, anchovies, cooked_meat, cooked_chicken : @make_pizza_with_topping(last_useslot);
     case default : ~displaymessage(^dm_default);
 };
@@ -67,6 +74,7 @@ switch_obj (last_useitem) {
 //--- procs for handling opheldu stuff ---
 [label,use_topping_on_pizza]
 switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
     case plain_pizza : @make_pizza_with_topping(last_slot);
     case uncooked_pizza : @uncooked_pizza_message(last_slot);
     case default : ~displaymessage(^dm_default);

@@ -1,12 +1,14 @@
 // stringing
 [opheldu,_unstrung_bow]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case bow_string : @string_bow(last_item);
     case default : ~displaymessage(^dm_default);
 }
 
 [opheldu,bow_string]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case default :
         if (oc_category(last_useitem) = unstrung_bow) {
             @string_bow(last_useitem);

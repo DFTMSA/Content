@@ -1,11 +1,13 @@
-[opheldu,cocktail_shaker] 
+[opheldu,cocktail_shaker]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case cocktail_glass_empty : @pour_cocktail_shaker;
     case default : @add_cocktail_ingredient(last_useitem);
 }
 
 [opheldu,cocktail_glass_empty]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case cocktail_shaker : @pour_cocktail_shaker;
     case default : ~displaymessage(^dm_default);
 }

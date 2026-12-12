@@ -1,5 +1,6 @@
 [opheldu,dwellberries]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case cocktail_shaker : @add_cocktail_ingredient(last_item);
     case half_baked_bowl : @add_bowl_ingredient(last_item);
     case half_baked_batta : @add_cocktail_ingredient(last_item);
@@ -8,6 +9,7 @@ switch_obj(last_useitem) {
 
 [opheldu,_alcoholic_drinks]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case cocktail_shaker : @add_cocktail_ingredient(last_item);
     case default : ~displaymessage(^dm_default);
 }
@@ -18,6 +20,7 @@ switch_int(oc_param(last_useitem, gnome_cooking_type)) {
     case ^gnome_bowl, ^gnome_batta, ^gnome_crunchies : @finish_gnome_food(last_useitem, last_item);
 }
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case toads_legs : @opheldu_make_gnome_food(equa_toads_legs, "You add the equa leaves to the toad legs.");
     case spicy_toads_legs : @opheldu_make_gnome_food(seasoned_toads_legs, "You add the equa leaves to the spicy toad legs.");
     case cocktail_shaker : @add_batta_ingredient(last_item);
@@ -30,6 +33,7 @@ switch_obj(last_useitem) {
 
 [opheldu,cabbage]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case half_baked_batta : @add_batta_ingredient(last_item);
     case raw_chompy : @quest_chompybird_add_ingredients_to_chompy_message;
     case default : ~displaymessage(^dm_default);
@@ -37,18 +41,21 @@ switch_obj(last_useitem) {
 
 [opheldu,seasoned_toads_legs]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case half_baked_batta : @add_batta_ingredient(last_item);
     case default : ~displaymessage(^dm_default);
 }
 
 [opheldu,spicy_worm]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case half_baked_batta : @add_batta_ingredient(last_item);
     case default : ~displaymessage(^dm_default);
 }
 
 [opheldu,king_worm]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case gnome_spice : @opheldu_make_gnome_food(spicy_worm, "You add the gnome spice to the king worm.");
     case half_baked_bowl : @add_bowl_ingredient(last_item);
     case half_baked_crunchy : @add_crunchies_ingredient(last_item);
@@ -57,6 +64,7 @@ switch_obj(last_useitem) {
 
 [opheldu,toads_legs]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case gnome_spice : @opheldu_make_gnome_food(spicy_toads_legs, "You add the gnome spice to the toad legs.");
     case equa_leaves : @opheldu_make_gnome_food(equa_toads_legs, "You add the equa leaves to the toad legs.");
     case half_baked_bowl : @add_bowl_ingredient(last_item);
@@ -64,15 +72,22 @@ switch_obj(last_useitem) {
     case default : ~displaymessage(^dm_default);
 }
 
-[opheldu,lemon_slices] @finish_cocktail(last_useitem, last_item);
-[opheldu,orange_slices] @finish_cocktail(last_useitem, last_item);
-[opheldu,lime_slices] @finish_cocktail(last_useitem, last_item);
+[opheldu,lemon_slices]
+@finish_cocktail(last_useitem, last_item);
+
+[opheldu,orange_slices]
+@finish_cocktail(last_useitem, last_item);
+
+[opheldu,lime_slices]
+@finish_cocktail(last_useitem, last_item);
+
 [opheldu,lemon_chunks]
 switch_int(oc_param(last_useitem, gnome_cooking_type)) {
     case ^gnome_cocktail : @finish_cocktail(last_useitem, last_item);
     case ^gnome_bowl, ^gnome_batta, ^gnome_crunchies : @finish_gnome_food(last_useitem, last_item);
     case default : ~displaymessage(^dm_default);
 }
+
 [opheldu,orange_chunks]
 switch_int(oc_param(last_useitem, gnome_cooking_type)) {
     case ^gnome_cocktail : @finish_cocktail(last_useitem, last_item);
@@ -98,6 +113,7 @@ switch_int(oc_param(last_useitem, gnome_cooking_type)) {
     case ^gnome_bowl, ^gnome_batta, ^gnome_crunchies : @finish_gnome_food(last_useitem, last_item);
 }
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case king_worm : @opheldu_make_gnome_food(spicy_worm, "You add the gnome spice to the king worm.");
     case toads_legs : @opheldu_make_gnome_food(spicy_toads_legs, "You add the gnome spice to the toad legs.");
     case equa_toads_legs : @opheldu_make_gnome_food(seasoned_toads_legs, "You add the gnome spice to the equa toad legs.");

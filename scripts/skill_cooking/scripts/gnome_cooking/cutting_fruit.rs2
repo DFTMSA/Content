@@ -1,5 +1,6 @@
 [opheldu,knife]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case lemon, orange, lime, pineapple, tentipineapple : @slice_or_dice_interface(last_useitem);
     case achey_tree_logs : @make_ogre_shafts;
     case dramen_branch : @cut_dramenstaff;
@@ -14,6 +15,7 @@ switch_obj(last_useitem) {
 
 [opheldu,lemon]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case cocktail_shaker : @add_cocktail_ingredient(last_item);
     case knife : @slice_or_dice_interface(last_item);
     case default : ~displaymessage(^dm_default);
@@ -21,6 +23,7 @@ switch_obj(last_useitem) {
 
 [opheldu,orange]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case cocktail_shaker : @add_cocktail_ingredient(last_item);
     case knife : @slice_or_dice_interface(last_item);
     case default : ~displaymessage(^dm_default);
@@ -28,6 +31,7 @@ switch_obj(last_useitem) {
 
 [opheldu,lime]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case cocktail_shaker : @add_cocktail_ingredient(last_item);
     case knife : @slice_or_dice_interface(last_item);
     case default : ~displaymessage(^dm_default);
@@ -35,6 +39,7 @@ switch_obj(last_useitem) {
 
 [opheldu,pineapple]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case cocktail_shaker : @add_cocktail_ingredient(last_item);
     case knife : @slice_or_dice_interface(last_item);
     case default : ~displaymessage(^dm_default);

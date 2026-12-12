@@ -238,16 +238,19 @@ mes("You climb down the ladder.");
 p_teleport(0_39_46_4_44);
 
 [opheldu,relicpart1]
+if (last_useitem = bankers_note) @use_bankers_note;
 if(last_useitem = relicpart2 | last_useitem = relicpart3) {
     @player_make_ogre_statue;
 }
 
 [opheldu,relicpart2]
+if (last_useitem = bankers_note) @use_bankers_note;
 if(last_useitem = relicpart1 | last_useitem = relicpart3) {
     @player_make_ogre_statue;
 }
 
 [opheldu,relicpart3]
+if (last_useitem = bankers_note) @use_bankers_note;
 if(last_useitem = relicpart1 | last_useitem = relicpart2) {
     @player_make_ogre_statue;
 }

@@ -1,22 +1,26 @@
 [opheldu,ammonium_nitrate]
 switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
     case nitroglycerin : @itexam_mixed_chemicals1;
     case default : ~displaymessage(^dm_default);
 }
 
 [opheldu,charcoal]
 switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
     case pestle_and_mortar : @grind_charcoal;
     case default : ~displaymessage(^dm_default);
 }
 
 [opheldu,precharcoalmixture]
 switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
     case ground_charcoal : @itexam_mixed_chemicals2;
     case default : ~displaymessage(^dm_default);
 }
 
 [opheldu,postcharcoalmixture]
+if (last_useitem = bankers_note) @use_bankers_note;
 
 if (stat(herblore) < 10) {
     // TODO: Unconfirmed message

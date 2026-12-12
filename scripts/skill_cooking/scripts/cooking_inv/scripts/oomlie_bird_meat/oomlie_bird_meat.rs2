@@ -1,10 +1,12 @@
 [opheldu,palm_leaf]
 switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
     case raw_oomlie : @make_oomlie_wrap;
 };
 
 [opheldu,raw_oomlie]
 switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
     case palm_leaf : @make_oomlie_wrap;
 };
 

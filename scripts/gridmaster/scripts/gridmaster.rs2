@@ -1,6 +1,11 @@
 [tutorial,_]
 if_close;
 if_openmain(gridmaster);
+if_settext(gridmaster:task_desc1, "No tile selected");
+if_settext(gridmaster:task_desc2, "");
+if_settext(gridmaster:reward_desc1, "No tile selected");
+if_settext(gridmaster:reward_desc2, "");
+if_settext(gridmaster:reward_desc3, "");
 
 [proc,init_gridmaster]
 %gridmaster_tasks_unlocked = 0;

@@ -1,5 +1,6 @@
 [opheldu,gianne_dough]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case crunchy_tray, gnomebowl_mould, batta_tin : @make_raw_gnome(last_useitem);
     case default : ~displaymessage(^dm_default);
 };

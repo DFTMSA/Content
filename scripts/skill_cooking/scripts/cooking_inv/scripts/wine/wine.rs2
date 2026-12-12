@@ -1,5 +1,6 @@
 [opheldu,grapes]
 switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
     case jug_water : @make_wine;
     case default : ~displaymessage(^dm_default);
 };

@@ -1,17 +1,20 @@
 [opheldu,wolf_bones]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case chisel : @make_wolf_bone_tips;
     case default : ~displaymessage(^dm_default);
 }
 
 [opheldu,ogre_arrow_shaft]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case feather : @make_ogre_headless_arrows;
     case default : ~displaymessage(^dm_default);
 }
 
 [opheldu,ogre_headless_arrow]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case wolfbone_arrowheads : @make_ogre_arrows;
     case default : ~displaymessage(^dm_default);
 }

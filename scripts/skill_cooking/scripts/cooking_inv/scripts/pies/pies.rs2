@@ -1,29 +1,34 @@
 [opheldu,pastry_dough]
 switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
     case piedish : @make_pie_shell;
     case default : ~displaymessage(^dm_default);
 }
 
 [opheldu,piedish]
 switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
     case pastry_dough : @make_pie_shell;
     case default : ~displaymessage(^dm_default);
 }
 
 [opheldu,pie_shell]
 switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
     case cooking_apple, cooked_meat, cooked_chicken, redberries : @make_uncooked_pie(last_useslot);
     case default : ~displaymessage(^dm_default);
 }
 
 [opheldu,cooking_apple]
 switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
     case pie_shell : @make_uncooked_pie(last_slot);
     case default : ~displaymessage(^dm_default);
 }
 
 [opheldu,redberries]
 switch_obj (last_useitem) {
+    case bankers_note : @use_bankers_note;
     case pie_shell : @make_uncooked_pie(last_slot);
     case default : ~displaymessage(^dm_default);
 }

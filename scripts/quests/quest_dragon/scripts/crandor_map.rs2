@@ -10,6 +10,7 @@
 ~mesbox("This is a piece of map that you found in the chest|in the Dwarven Mine. You will need to join it to the|other two map pieces before you can see the route to|Crandor.");
 
 [opheldu,mappart1]
+if (last_useitem = bankers_note) @use_bankers_note;
 if (last_useitem = mappart2 | last_useitem = mappart3) {
     @combine_crandor_map_parts;
 } else {

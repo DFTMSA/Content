@@ -9,6 +9,7 @@ say("Ouch!");
 ~damage_self(3);
 
 [opheldu,swamp_tar]
+if (last_useitem = bankers_note) @use_bankers_note;
 if(last_useitem = pot_flour) {
     @make_swamp_paste;
 }
@@ -24,6 +25,7 @@ inv_add(inv, pot_empty, 1);
 inv_add(inv, rawswamppaste, 1);
 
 [opheldu,damp_sticks]
+if (last_useitem = bankers_note) @use_bankers_note;
 if(last_useitem = broken_glass) {
     @dry_damp_sticks;
 }

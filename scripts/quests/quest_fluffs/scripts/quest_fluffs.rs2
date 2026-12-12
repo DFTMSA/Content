@@ -136,6 +136,8 @@ if(%lumberyard_fence_used > map_clock) {
 ~agility_exactmove(human_walk_style, 0, 2, $start_coord, $end_coord, 0, 60, $dir, true);
 
 [opheldu,doogleleaves]
+if (last_useitem = bankers_note) @use_bankers_note;
+
 if(last_useitem = raw_sardine) {
     ~mesbox("You rub the doogle leaves over the sardine.");
     inv_del(inv, doogleleaves, 1);
@@ -151,6 +153,8 @@ if (last_useitem = raw_chompy) {
 ~displaymessage(^dm_default);
 
 [opheldu,raw_sardine]
+if (last_useitem = bankers_note) @use_bankers_note;
+
 if(last_useitem = doogleleaves) {
     ~mesbox("You rub the doogle leaves over the sardine."); //mesbox is before item
     inv_del(inv, raw_sardine, 1);

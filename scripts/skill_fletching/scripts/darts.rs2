@@ -1,11 +1,13 @@
 // darts
 [opheldu,_category_969]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case feather : @make_darts(last_item);
     case default : ~displaymessage(^dm_default);
 }
 [opheldu,feather]
 switch_obj(last_useitem) {
+    case bankers_note : @use_bankers_note;
     case ogre_arrow_shaft : @make_ogre_headless_arrows;
     case arrow_shaft : @make_headless_arrows;
     case thprotodarttip : @make_prototype_dart;

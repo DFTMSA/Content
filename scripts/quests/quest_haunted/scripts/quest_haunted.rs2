@@ -67,9 +67,11 @@ if(%haunted_manor_fountain_poisoned = 1) {
 }
 
 [opheldu,poison]
+if (last_useitem = bankers_note) @use_bankers_note;
 if(last_useitem = fish_food) @poison_fish_food;
 
 [opheldu,fish_food]
+if (last_useitem = bankers_note) @use_bankers_note;
 if(last_useitem = poison) @poison_fish_food;
 
 [label,poison_fish_food]

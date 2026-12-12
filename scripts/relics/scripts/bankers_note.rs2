@@ -1,7 +1,7 @@
-[opheldu,bankers_note]
-def_obj $item_to_process;
-def_int $item_slot;
+[opheldu,bankers_note] @use_bankers_note;
 
+[label,use_bankers_note]
+def_obj $item_to_process;
 if (last_item = bankers_note) {
     $item_to_process = last_useitem;
 } else {
