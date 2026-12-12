@@ -19,22 +19,22 @@ if ($random < 1) {
     obj_add(npc_coord, black_longsword, 1, ^lootdrop_duration);
 } else if ($random < 5) {
     obj_add(npc_coord, black_robe, 1, ^lootdrop_duration);
-} else if ($random < 14) {
+} else if ($random < 6) {
     obj_add(npc_coord, cosmicrune, 3, ^lootdrop_duration);
-} else if ($random < 20) {
+} else if ($random < 7) {
     obj_add(npc_coord, bloodrune, 2, ^lootdrop_duration);
-} else if ($random < 24) {
+} else if ($random < 8) {
     obj_add(npc_coord, airrune, 45, ^lootdrop_duration);
-} else if ($random < 28) {
+} else if ($random < 9) {
     obj_add(npc_coord, deathrune, 2, ^lootdrop_duration);
-} else if ($random < 75) {
+} else if ($random < 10) {
     obj_add(npc_coord, coins, 8, ^lootdrop_duration);
-} else if ($random < 79) {
+} else if ($random < 11) {
     obj_add(npc_coord, mithril_bar, 1, ^lootdrop_duration);
-} else if ($random < 80) {
+} else if ($random < 12) {
     obj_add(npc_coord, weapon_poison, 1, ^lootdrop_duration);
-} else if ($random < 88) {
+} else if ($random < 127) {
     obj_add(npc_coord, ~randomjewel, ^lootdrop_duration);
-} else if ($random < 106) {
+} else if ($random < 128) {
     obj_add(npc_coord, ~randomherb, ^lootdrop_duration);
 }
