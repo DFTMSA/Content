@@ -3,7 +3,7 @@
 
 [label,wilderness_amulet_interface]
 mes("You rub the amulet...");
-def_int $choice = ~p_choice5_header("Chaos temple.", 1, "Bandit camp.", 2, "Lave maze.", 3, "Demonic ruins.", 4, "Agility course.", 5, "Where would you like to teleport to?");
+def_int $choice = ~p_choice5_header("Chaos temple.", 1, "Bandit camp.", 2, "Lava maze.", 3, "Demonic ruins.", 4, "Agility course.", 5, "Where would you like to teleport to?");
 if (~pre_tele_checks(coord) = false) {
     return;
 }
