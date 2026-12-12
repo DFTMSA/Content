@@ -50,3 +50,54 @@ inv_del(inv, dragonshield_b, 1);
 inv_add(inv, dragon_sq_shield, 1);
 // osrs has 75 xp gain
 stat_advance(smithing, 750);
+
+[opheldu,dragon_sq_shield]
+if (last_useitem = antidragonbreathshield) {
+    // supposed to be both shield halves in the obj box
+    ~objbox(dragon_sq_shield, "You can enhance the shield at an anvil, with a hammer.", 250, 0, divide(^objbox_height, 2));
+    return;
+}
+
+[opheldu,antidragonbreathshield]
+if (last_useitem = dragon_sq_shield) {
+    // supposed to be both shield halves in the obj box
+    ~objbox(dragon_sq_shield, "You can enhance the shield at an anvil, with a hammer.", 250, 0, divide(^objbox_height, 2));
+    return;
+}
+
+[label,make_dragon_sq_imbued]
+if (%relic_imbue_dragon_sq = false) {
+    mes("Nothing interesting happens.");
+    return;
+}
+if (map_members = ^false) {
+    mes("You can only make that on a members' server.");
+    return;
+}
+// check if player has both halfs
+if (inv_total(inv, dragon_sq_shield) < 1 | inv_total(inv, antidragonbreathshield) < 1) {
+    ~mesbox("You need both a dragon square shield and a dragonfire shield to do this.");
+    return;
+}
+// check if high enough level
+if (stat(smithing) < 60) {
+    ~mesbox("You need a Smithing level of at least 60 to enhance this shield.");
+    return;
+}
+// check if player has a hammer
+if (inv_total(inv, hammer) < 1) {
+    ~mesbox("You'll need a hammer if you want to attempt to enhance this shield.");
+    return;
+}
+// display message
+~mesbox("You set to work trying to enhance the ancient shield.");
+if_close; // have to close for some reason
+// play anim and sound
+anim(human_smithing, 0);
+sound_synth(anvil_4, 0, 0);
+p_delay(3);
+~mesbox("You have enhanced the dragon square shield with dragonfire protection.");
+inv_del(inv, dragon_sq_shield, 1);
+inv_del(inv, antidragonbreathshield, 1);
+inv_add(inv, dragon_sq_shield_imbued, 1);
+stat_advance(smithing, 1000);
