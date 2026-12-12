@@ -32,6 +32,7 @@ switch_int($reward) {
         %relic_larcenist = true;
     case ^gridmaster_reward_bankers_note :
         inv_add(inv, bankers_note, 1);
+        %item_bankers_note_unlocked = true;
     case ^gridmaster_reward_corner_cutter :
         %relic_corner_cutter = true;
     case ^gridmaster_reward_coal_efficiency :
@@ -54,14 +55,18 @@ switch_int($reward) {
         %relic_moisturizer = true;
     case ^gridmaster_reward_amulet_of_eternal_glory :
         inv_add(inv, amulet_of_eternal_glory, 1);
+        %item_amulet_of_eternal_glory_unlocked = true;
     case ^gridmaster_reward_wildy_teleports :
         inv_add(inv, wilderness_amulet, 1);
+        %item_wilderness_amulet_unlocked = true;
     case ^gridmaster_reward_imbued_gnome_amulet :
         inv_add(inv, gnome_amulet_imbued, 1);
+        %item_gnome_amulet_imbued_unlocked = true;
     case ^gridmaster_reward_prayer_boost :
         %relic_prayerboost = true;
     case ^gridmaster_reward_clue_compass :
         inv_add(inv, clue_compass, 1);
+        %item_clue_compass_unlocked = true;
     case ^gridmaster_reward_production_prodigy :
         %relic_production_prodigy = true;
     case ^gridmaster_reward_rune_saviour :
@@ -74,8 +79,10 @@ switch_int($reward) {
         %relic_thorns = true;
     case ^gridmaster_reward_bonecrusher :
         inv_add(inv, bonecrusher, 1);
+        %item_bonecrusher_unlocked = true;
     case ^gridmaster_reward_bankers_briefcase :
         inv_add(inv, bankers_briefcase, 1);
+        %item_bankers_briefcase_unlocked = true;
     case ^gridmaster_reward_forager :
         %relic_forager = true;
     case ^gridmaster_reward_magic_scale :
@@ -84,32 +91,46 @@ switch_int($reward) {
         %relic_champion = true;
     case ^gridmaster_reward_total_recall :
         inv_add(inv, crystal_of_memories, 1);
+        %item_crystal_of_memories_unlocked = true;
     case ^gridmaster_reward_imbue_platebody :
         inv_add(inv, rune_platebody_imbued, 1);
+        %item_rune_platebody_imbued_unlocked = true;
     case ^gridmaster_reward_imbue_platelegs :
         inv_add(inv, rune_platelegs_imbued, 1);
+        %item_rune_platelegs_imbued_unlocked = true;
     case ^gridmaster_reward_imbue_helmet :
         inv_add(inv, dragon_med_helm_imbued, 1);
+        %item_dragon_med_helm_imbued_unlocked = true;
     case ^gridmaster_reward_imbue_dragon_sq :
         %relic_imbue_dragon_sq = true;
     case ^gridmaster_reward_imbue_cape :
         inv_add(inv, cape_of_legends_imbued, 1);
+        %item_cape_of_legends_imbued_unlocked = true;
     case ^gridmaster_reward_imbue_ring :
         inv_add(inv, ring_of_power, 1);
+        %item_ring_of_power_unlocked = true;
     case ^gridmaster_reward_imbue_gloves :
         inv_add(inv, combat_gauntlets, 1);
+        %item_combat_gauntlets_unlocked = true;
     case ^gridmaster_reward_imbue_boots :
         inv_add(inv, combat_boots, 1);
+        %item_combat_boots_unlocked = true;
     case ^gridmaster_reward_mystic_robes :
         inv_add(inv, black_mystic_hat, 1);
+        %item_black_mystic_hat_unlocked = true;
         inv_add(inv, black_mystic_top, 1);
+        %item_black_mystic_top_unlocked = true;
         inv_add(inv, black_mystic_bottom, 1);
+        %item_black_mystic_bottom_unlocked = true;
     case ^gridmaster_reward_dragon_arrow :
         inv_add(inv, rune_arrow_imbued, 1);
+        %item_rune_arrow_imbued_unlocked = true;
     case ^gridmaster_reward_scythe_of_vitur :
         inv_add(inv, scythe_of_vitur, 1);
+        %item_scythe_of_vitur_unlocked = true;
     case ^gridmaster_reward_elven_bow :
         inv_add(inv, elven_longbow, 1);
+        %item_elven_longbow_unlocked = true;
     case ^gridmaster_reward_hero :
         %relic_hero = true;
     case ^gridmaster_reward_legend :
@@ -117,3 +138,95 @@ switch_int($reward) {
     case ^gridmaster_reward_teleport_unlock :
         %relic_teleport_unlock = true;
 }
+
+[proc,return_missing_gridmaster_rewards]()(string)
+def_int $items_to_return = 0;
+def_int $items_returned = 0;
+if (%item_bankers_note_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, bankers_note);
+}
+if (%item_amulet_of_eternal_glory_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, amulet_of_eternal_glory);
+}
+if (%item_wilderness_amulet_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, wilderness_amulet);
+}
+if (%item_gnome_amulet_imbued_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, gnome_amulet_imbued);
+}
+if (%item_cape_of_legends_imbued_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, cape_of_legends_imbued);
+}
+if (%item_combat_gauntlets_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, combat_gauntlets);
+}
+if (%item_combat_boots_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, combat_boots);
+}
+if (%item_ring_of_power_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, ring_of_power);
+}
+if (%item_rune_platebody_imbued_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, rune_platebody_imbued);
+}
+if (%item_rune_platelegs_imbued_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, rune_platelegs_imbued);
+}
+if (%item_dragon_med_helm_imbued_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, dragon_med_helm_imbued);
+}
+if (%item_rune_arrow_imbued_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, rune_arrow_imbued);
+}
+if (%item_dragon_sq_shield_imbued_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, dragon_sq_shield_imbued);
+}
+if (%item_clue_compass_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, clue_compass);
+}
+if (%item_bonecrusher_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, bonecrusher);
+}
+if (%item_scythe_of_vitur_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, scythe_of_vitur);
+}
+if (%item_crystal_of_memories_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, crystal_of_memories);
+}
+if (%item_black_mystic_hat_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, black_mystic_hat);
+}
+if (%item_black_mystic_top_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, black_mystic_top);
+}
+if (%item_black_mystic_bottom_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, black_mystic_bottom);
+}
+if (%item_bankers_briefcase_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, bankers_briefcase);
+}
+if (%item_elven_longbow_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, elven_longbow);
+}
+def_string $message;
+if ($items_to_return = 0) {
+    $message = "<p,sad>There do not seem to by any grid master rewards belonging to you.";
+} else if ($items_returned = 0) {
+    $message = "<p,neutral>You need to make some space in your inventory to reclaim your grid master rewards.";
+} else if ($items_returned < $items_to_return) {
+    $message = "<p,happy>Here are some of your grid master rewards, but you need more free space in your inventory to reclaim all your rewards.";
+} else {
+    $message = "<p,happy>There you go, here are all your grid master rewards.";
+}
+return($message);
+
+
+[proc,gridmaster_item_retrieval](int $items_to_return, int $items_returned, namedobj $item)(int, int)
+if (calc(inv_total(inv, $item) + inv_total(bank, $item)) = 0) {
+    $items_to_return = add($items_to_return, 1);
+    if (inv_freespace(inv) > 0) {
+        inv_add(inv, $item, 1);
+        $items_returned = add($items_returned, 1);
+    }
+}
+return($items_to_return, $items_returned);

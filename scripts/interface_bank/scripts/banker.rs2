@@ -22,7 +22,7 @@ if (npc_range(coord) > 2) {
 // todo: Confirm this for 2004.
 ~chatnpcrange("<p,quiz>Good day, how may I help you?");
 
-def_int $option = ~p_choice2("I'd like to access my bank account, please.", 1, "What is this place?", 2);
+def_int $option = ~p_choice3("I'd like to access my bank account, please.", 1, "What is this place?", 2, "I have lost some of my Grid Master items...", 3);
 switch_int ($option) {
     case 1 :
         ~chatplayer("<p,quiz>I'd like to access my bank account, please.");
@@ -40,4 +40,9 @@ switch_int ($option) {
                 ~chatnpcrange("<p,neutral>Yes we did, but people kept on coming into our branches outside of Varrock and telling us that our signs were wrong. They acted as if we didn't know what town we were in or something.");
 
         }
+    case 3 :
+            ~chatplayer("<p,sad>I have lost some of my Grid Master items...");
+            ~chatnpcrange("<p,happy>Do not distress, let's have a look at the Lost & Found office.");
+            def_string $message = ~return_missing_gridmaster_rewards;
+            ~chatnpcrange($message);
 }
