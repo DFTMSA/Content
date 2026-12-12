@@ -6,6 +6,7 @@ if_openmain(gridmaster);
 %gridmaster_tasks_unlocked = 0;
 %gridmaster_xp_multiplier = 5;
 %gridmaster_combat_mastery = 0;
+
 %relic_larcenist = false;
 %relic_power_chopper = false;
 %relic_power_miner = false;
@@ -32,9 +33,9 @@ if_openmain(gridmaster);
 %relic_legend = false;
 %relic_teleport_unlock = false;
 %relic_imbue_dragon_sq = false;
-%relic_rune_saviour = 0
+%relic_rune_saviour = 0;
 
-;%gridmaster_tile0_unlockable = 0;
+%gridmaster_tile0_unlockable = 0;
 %gridmaster_tile0_unlocked = 0;
 %gridmaster_tile1_unlockable = 0;
 %gridmaster_tile1_unlocked = 0;
