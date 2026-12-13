@@ -12,6 +12,52 @@ switch_int($reward) {
     case ^gridmaster_reward_combat_mastery :
         %gridmaster_combat_mastery = calc(%gridmaster_combat_mastery + 1);
         if_settext(gridmaster:combat_masteries, "<tostring(%gridmaster_combat_mastery)>/6");
+        def_string $string1, $string2, $string3;
+        $string1 = "You have reached combat mastery level <tostring(%gridmaster_combat_mastery>!";
+        switch_int(%gridmaster_combat_mastery) {
+            case 1 :
+                $string2 = "- 75% chance to save ammunition and runes";
+                $string3 = "- damage is rolled twice, taking the highest result";
+                ~mesbox("<$string1>|<$string2>|<$string3>");
+                mes($string1);
+                mes($string2);
+                mes($string3);
+            case 2 :
+                $string2 = "- healing from food increased by 20%";
+                $string3 = "- attack rate set to 75%, rounding down";
+                ~mesbox("<$string1>|<$string2>|<$string3>");
+                mes($string1);
+                mes($string2);
+                mes($string3);
+            case 3 :
+                $string2 = "- accuracy in all styles increased by 100%";
+                $string3 = "- 10% chance of generating extra damage, capped at 50% of your max hit";
+                ~mesbox("<$string1>|<$string2>|<$string3>");
+                mes($string1);
+                mes($string2);
+                mes($string3);
+            case 4 :
+                $string2 = "- damage taken reduced by 15%;
+                $string3 = "- 5% chance to heal 40% of damage dealt";
+                ~mesbox("<$string1>|<$string2>|<$string3>");
+                mes($string1);
+                mes($string2);
+                mes($string3);
+            case 5 :
+                $string2 = "- prayer drain rate reduced by 50%";
+                $string3 = "- attack rate set to 50%, rounded down";
+                ~mesbox("<$string1>|<$string2>|<$string3>");
+                mes($string1);
+                mes($string2);
+                mes($string3);
+            case 6 :
+                $string2 = "- never miss with any attack style%";
+                $string3 = "- 25% chance of generating extra damage, capped at 50% of your max hit";
+                ~mesbox("<$string1>|<$string2>|<$string3>");
+                mes($string1);
+                mes($string2);
+                mes($string3);
+        }
     case ^gridmaster_reward_xp_lamp_10k :
         inv_add(inv, xp_lamp_10k, 1);
     case ^gridmaster_reward_xp_lamp_30k :
