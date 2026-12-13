@@ -81,7 +81,7 @@ while ($i < 20) {
     $i = add($i, 1);
 }
 if (%gridtask_reach_500_total = 1) {
-    if ($total_level >= 500) {
+    if ($total_level >= 400) {
         %gridtask_reach_500_total = 2;
         ~gridmaster_set_tile_unlockable(^gridtask_reach_500_total_id, "Reach total level 500");
     }
