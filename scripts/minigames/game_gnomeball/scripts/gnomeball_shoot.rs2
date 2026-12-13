@@ -45,16 +45,16 @@ p_delay(divide($duration, 30));
 if ($land_coord = loc_coord) {
     mes("and score!"); // aug 2004, https://youtu.be/LWfcA_C2bJY?si=1xvGzgrQ53VgBsAx&t=50
     %score_gnomeball_game = min(add(max(%score_gnomeball_game, 0), 1), 5);
+    if (%gridtask_gnomeball = 1) {
+        %gridtask_gnomeball = 2;
+        ~gridmaster_set_tile_unlockable(^gridtask_gnomeball_id, "Score a goal in gnomeball");
+    }
     if (%score_gnomeball_game = 5) {
         mes("You win!");
         %gnomeball_owedball = ^true;
         %score_gnomeball_game = 0;
         stat_advance(ranged, 300);
         stat_advance(agility, 300);
-        if (%gridtask_gnomeball = 1) {
-            %gridtask_gnomeball = 2;
-            ~gridmaster_set_tile_unlockable(^gridtask_gnomeball_id, "Score a goal in gnomeball");
-        }
     } else {
         stat_advance(ranged, multiply(add(%score_gnomeball_game, 3), 10));
     }
