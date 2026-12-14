@@ -106,6 +106,7 @@ if ($rune_count3 > 0) {
 
 [proc,give_spell_xp](dbrow $spell_data)
 stat_advance(magic, db_getfield($spell_data, magic_spell_table:experience, 0));
+if (%relic_rune_scraps = true) ~rune_scraps;
 
 // spells that convert one item into another are generalized
 // spell dbrows with the convertobj field are spells that convertobj

@@ -464,7 +464,7 @@ switch_int($reward) {
         %relic_echo_harpoon_active = true;
         $string1 = "You unlocked the Echo Harpoon!";
         $string2 = "- Caught fish are cooked automatically";
-        $string3 = "- Effect can be toggled off"
+        $string3 = "- Effect can be toggled off";
         ~mesbox("<$string1>|<$string2>|<$string3>");
         mes($string1);
         mes($string2);
@@ -475,7 +475,7 @@ switch_int($reward) {
         %relic_echo_pickaxe_active = true;
         $string1 = "You unlocked the Echo Pickaxe!";
         $string2 = "- Mined ores are smelted automatically";
-        $string3 = "- Effect can be toggled off"
+        $string3 = "- Effect can be toggled off";
         ~mesbox("<$string1>|<$string2>|<$string3>");
         mes($string1);
         mes($string2);
@@ -486,11 +486,18 @@ switch_int($reward) {
         %relic_echo_axe_active = true;
         $string1 = "You unlocked the Echo Axe!";
         $string2 = "- Chopped logs are burnt automatically";
-        $string3 = "- Effect can be toggled off"
+        $string3 = "- Effect can be toggled off";
         ~mesbox("<$string1>|<$string2>|<$string3>");
         mes($string1);
         mes($string2);
         mes($string3);
+    case ^gridmaster_reward_rune_scraps :
+        %relic_rune_scraps = true;
+        $string1 = "You unlocked the Rune Scraps relic!";
+        $string2 = "- Casting magic spells has a 50% to give some noted rune essence";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
 }
 
 

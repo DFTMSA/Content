@@ -41,6 +41,7 @@ if_settext(gridmaster:reward_desc3, "");
 %relic_legend = false;
 %relic_teleport_unlock = false;
 %relic_imbue_dragon_sq = false;
+%relic_rune_scraps = false;
 %relic_rune_saviour = 0;
 
 %item_bankers_note_unlocked=false;
