@@ -1,6 +1,11 @@
 // Gridmaster rewards
 
 [proc,gridmaster_tile_reward](int $reward)
+def_string $string1;
+def_string $string2;
+def_string $string3;
+def_string $string4;
+midi_jingle(^duel_win_2_jingle, ^duel_win_2_jingle_millis);
 switch_int($reward) {
     case ^gridmaster_reward_xp_multiplier :
         if (%gridmaster_xp_multiplier = 5) {
@@ -12,8 +17,8 @@ switch_int($reward) {
     case ^gridmaster_reward_combat_mastery :
         %gridmaster_combat_mastery = calc(%gridmaster_combat_mastery + 1);
         if_settext(gridmaster:combat_masteries, "<tostring(%gridmaster_combat_mastery)>/6");
-        def_string $string1, $string2, $string3;
-        $string1 = "You have reached combat mastery level <tostring(%gridmaster_combat_mastery>!";
+
+        $string1 = "You have reached combat mastery level <tostring(%gridmaster_combat_mastery)>!";
         switch_int(%gridmaster_combat_mastery) {
             case 1 :
                 $string2 = "- 75% chance to save ammunition and runes";
@@ -37,7 +42,7 @@ switch_int($reward) {
                 mes($string2);
                 mes($string3);
             case 4 :
-                $string2 = "- damage taken reduced by 15%;
+                $string2 = "- damage taken reduced by 15%";
                 $string3 = "- 5% chance to heal 40% of damage dealt";
                 ~mesbox("<$string1>|<$string2>|<$string3>");
                 mes($string1);
@@ -60,107 +65,340 @@ switch_int($reward) {
         }
     case ^gridmaster_reward_xp_lamp_10k :
         inv_add(inv, xp_lamp_10k, 1);
+        $string1 = "You receive a <lowercase(oc_name(xp_lamp_10k))>.";
+        mes($string1);
     case ^gridmaster_reward_xp_lamp_30k :
         inv_add(inv, xp_lamp_30k, 1);
+        $string1 = "You receive a <lowercase(oc_name(xp_lamp_30k))>.";
+        mes($string1);
     case ^gridmaster_reward_xp_lamp_50k :
         inv_add(inv, xp_lamp_50k, 1);
+        $string1 = "You receive a <lowercase(oc_name(xp_lamp_50k))>.";
+        mes($string1);
     case ^gridmaster_reward_xp_lamp_75k :
         inv_add(inv, xp_lamp_75k, 1);
+        $string1 = "You receive a <lowercase(oc_name(xp_lamp_75k))>.";
+        mes($string1);
     case ^gridmaster_reward_xp_lamp_100k :
         inv_add(inv, xp_lamp_100k, 1);
+        $string1 = "You receive a <lowercase(oc_name(xp_lamp_100k))>.";
+        mes($string1);
     case ^gridmaster_reward_power_miner :
         %relic_power_miner = true;
+        $string1 = "You unlocked the Power Miner relic!";
+        $string2 = "- Increased mining speed and success rate";
+        $string3 = "- Rocks do not deplete";
+        ~mesbox("<$string1>|<$string2>|<$string3>");
+        mes($string1);
+        mes($string2);
+        mes($string3);
     case ^gridmaster_reward_power_chopper :
         %relic_power_chopper = true;
+        $string1 = "You unlocked the Power Chopper relic!";
+        $string2 = "- Increased woodcutting success rate";
+        $string3 = "- Trees do not deplete";
+        ~mesbox("<$string1>|<$string2>|<$string3>");
+        mes($string1);
+        mes($string2);
+        mes($string3);
     case ^gridmaster_reward_power_fisher :
         %relic_power_fisher = true;
+        $string1 = "You unlocked the Power Fisher relic!";
+        $string2 = "- Increased fishing speed and success rate";
+        $string3 = "- Fishing spots do not move";
+        ~mesbox("<$string1>|<$string2>|<$string3>");
+        mes($string1);
+        mes($string2);
+        mes($string3);
     case ^gridmaster_reward_larcenist :
         %relic_larcenist = true;
+        $string1 = "You unlocked the Larcenist relic!";
+        $string2 = "- 100% thieving success rate";
+        $string3 = "- Automatically reattempt to steal";
+        $string4 = "- Loot is increased 10x and noted when possible";
+        ~mesbox("<$string1>|<$string2>|<$string3>|<$string4>");
+        mes($string1);
+        mes($string2);
+        mes($string3);
+        mes($string4);
     case ^gridmaster_reward_bankers_note :
         inv_add(inv, bankers_note, 1);
         %item_bankers_note_unlocked = true;
+        $string1 = "You receive the Bankers Note!";
+        $string2 = "- Use it on any item to note or unnote it";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_corner_cutter :
         %relic_corner_cutter = true;
+        $string1 = "You unlocked the Corner Cutter relic!";
+        $string2 = "- Agility XP is gained passively when running";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_coal_efficiency :
         %relic_coal_efficiency = true;
+        $string1 = "You unlocked the Wasteless Smelter relic!";
+        $string2 = "- Smelting metal bars that require coal now only requires one coal per bar";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_masterchef :
         %relic_masterchef = true;
+        $string1 = "You unlocked the Masterchef relic!";
+        $string2 = "- You will never burn food";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_eternal_sustenance :
         %relic_eternal_sustenance = true;
+        $string1 = "You unlocked the Eternal Sustenance relic!";
+        $string2 = "- Eating food does not consume it anymore";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_bottomless_brew :
         %relic_bottomless_brew = true;
+        $string1 = "You unlocked the Bottomless Brew relic!";
+        $string2 = "- Drinking potions does not consume them anymore";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_master_runecrafter :
         %relic_runecraft_master = true;
+        $string1 = "You unlocked the Rune Master relic!";
+        $string2 = "- Any runecraft altar produces all types of runes";
+        $string3 = "- Runecraft XP is granted for every type of crafted rune";
+        ~mesbox("<$string1>|<$string2>|<$string3>");
+        mes($string1);
+        mes($string2);
+        mes($string3);
     case ^gridmaster_reward_efficient_herblore :
         %relic_wasteless_herblore = true;
+        $string1 = "You unlocked the Wasteless Herblore relic!";
+        $string2 = "- Secondary ingredients are not consumed when mixing potions";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_overcharged :
         %relic_overcharged = true;
+        $string1 = "You unlocked the Overcharged relic!";
+        $string2 = "- You are permanently under the effect of the Charge spell";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_cannoneer :
         %relic_cannoneer = true;
+        $string1 = "You unlocked the Cannoneer relic!";
+        $string2 = "- Maximum hit of cannons increased to 45";
+        $string3 = "- Cannon holding capacity increased to 50 cannonballs";
+        ~mesbox("<$string1>|<$string2>|<$string3>");
+        mes($string1);
+        mes($string2);
+        mes($string3);
     case ^gridmaster_reward_well_watered :
         %relic_moisturizer = true;
+        $string1 = "You unlocked the Irrigated relic!";
+        $string2 = "- You are no longer affected by the desert heat";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_amulet_of_eternal_glory :
         inv_add(inv, amulet_of_eternal_glory, 1);
         %item_amulet_of_eternal_glory_unlocked = true;
+        $string1 = "You unlocked the Amulet of Eternal Glory!";
+        $string2 = "- Infinite teleport charges";
+        $string3 = "- Increased combat stats";
+        ~mesbox("<$string1>|<$string2>|<$string3>");
+        mes($string1);
+        mes($string2);
+        mes($string3);
     case ^gridmaster_reward_wildy_teleports :
         inv_add(inv, wilderness_amulet, 1);
         %item_wilderness_amulet_unlocked = true;
+        $string1 = "You unlocked the Burning Amulet!";
+        $string2 = "- Provides teleports to various locations in the Wilderness";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_imbued_gnome_amulet :
         inv_add(inv, gnome_amulet_imbued, 1);
         %item_gnome_amulet_imbued_unlocked = true;
+        $string1 = "You unlocked the Imbued Gnome Amulet!";
+        $string2 = "- Provides teleports to any Gnome Glider and Spirit Tree location";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_prayer_boost :
         %relic_prayerboost = true;
+        $string1 = "You unlocked the Blessed relic!";
+        $string2 = "- Stat-boosting prayers are twice as effective";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_clue_compass :
         inv_add(inv, clue_compass, 1);
         %item_clue_compass_unlocked = true;
+        $string1 = "You unlocked the Clue Compass!";
+        $string2 = "- Provides teleports to your current active clue step";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_production_prodigy :
         %relic_production_prodigy = true;
+        $string1 = "You unlocked the Production Prodigy relic!";
+        $string2 = "- All items are processed at once when training smithing, cooking, crafting, fletching, and herblore";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_rune_saviour :
         %relic_rune_saviour = 99999999;
+        $string1 = "You unlocked the Rune Saviour relic!";
+        $string2 = "- Spells do not require nor consume runes anymore";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_golden_god :
         %relic_golden_god = true;
+        $string1 = "You unlocked the Golden God relic!";
+        $string2 = "- Automatically repeat alchemy spells on last item";
+        $string3 = "- 15% increased gold gain from alchemy spells";
+        $string4 = "- 65% chance not to consume the item";
+        ~mesbox("<$string1>|<$string2>|<$string3>|<$string4>");
+        mes($string1);
+        mes($string2);
+        mes($string3);
+        mes($string4);
     case ^gridmaster_reward_minimum_potential :
         %relic_minimum_potential = true;
+        $string1 = "You unlocked the Minimum Potential relic!";
+        $string2 = "- Successful hits will do a minimum of 4 damage";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_thorns :
         %relic_thorns = true;
+        $string1 = "You unlocked the Thorns relic!";
+        $string2 = "- 20% of damage received is reflected to the opponent";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_bonecrusher :
         inv_add(inv, bonecrusher, 1);
         %item_bonecrusher_unlocked = true;
+        $string1 = "You unlocked the Bonecrusher!";
+        $string2 = "- Automatically crushes bones for improved prayer XP when held in the inventory";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_bankers_briefcase :
         inv_add(inv, bankers_briefcase, 1);
         %item_bankers_briefcase_unlocked = true;
+        $string1 = "You unlocked the Banker's Book!";
+        $string2 = "- Provides teleports to all banks across Runescape";
+        $string3 = "- Some bank teleports must first be unlocked";
+        ~mesbox("<$string1>|<$string2>|<$string3>");
+        mes($string1);
+        mes($string2);
+        mes($string3);
     case ^gridmaster_reward_forager :
         %relic_forager = true;
+        $string1 = "You unlocked the Forager relic!";
+        $string2 = "- Unidentified herbs are found when mining, woodcutting, and fishing";
+        $string3 = "- Herbs are sent to your bank automatically";
+        ~mesbox("<$string1>|<$string2>|<$string3>");
+        mes($string1);
+        mes($string2);
+        mes($string3);
     case ^gridmaster_reward_magic_scale :
         %relic_magic_scale = true;
+        $string1 = "You unlocked the Magic Potential relic!";
+        $string2 = "- Maximum hit of spells now increases based on Magic level";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_champion :
         %relic_champion = true;
+        $string1 = "You unlocked the Champion relic!";
+        $string2 = "- You are granted access to the Champion's Guild";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_total_recall :
         inv_add(inv, crystal_of_memories, 1);
         %item_crystal_of_memories_unlocked = true;
+        $string1 = "You unlocked the Total Recall relic!";
+        $string2 = "- Store your current location in the memory crystal";
+        $string3 = "- Teleport back to your stored memory at any time";
+        ~mesbox("<$string1>|<$string2>|<$string3>");
+        mes($string1);
+        mes($string2);
+        mes($string3);
     case ^gridmaster_reward_imbue_platebody :
         inv_add(inv, rune_platebody_imbued, 1);
         %item_rune_platebody_imbued_unlocked = true;
+        $string1 = "You unlocked the Imbued Rune Platebody!";
+        $string2 = "- This special rune platebody has improved combat stats";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_imbue_platelegs :
         inv_add(inv, rune_platelegs_imbued, 1);
         %item_rune_platelegs_imbued_unlocked = true;
+        $string1 = "You unlocked the Imbued Rune Platelegs!";
+        $string2 = "- These special rune platelegs have improved combat stats";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_imbue_helmet :
         inv_add(inv, dragon_med_helm_imbued, 1);
         %item_dragon_med_helm_imbued_unlocked = true;
+        $string1 = "You unlocked the Imbued Dragon Medium Helm!";
+        $string2 = "- This special dragon medium helm has improved combat stats";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_imbue_dragon_sq :
         %relic_imbue_dragon_sq = true;
+        $string1 = "You unlocked the ability to upgrade a Dragon Square Shield!";
+        $string2 = "- Enhance a Dragon Square Shield with anti-dragonfire properties";
+        $string3 = "- Created by combining a Dragon Square Shield with an dragonfire shield";
+        ~mesbox("<$string1>|<$string2>|<$string3>");
+        mes($string1);
+        mes($string2);
+        mes($string3);
     case ^gridmaster_reward_imbue_cape :
         inv_add(inv, cape_of_legends_imbued, 1);
         %item_cape_of_legends_imbued_unlocked = true;
+        $string1 = "You unlocked the Imbued Cape of Legends!";
+        $string2 = "- This special Cape of Legends has improved combat stats";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_imbue_ring :
         inv_add(inv, ring_of_power, 1);
         %item_ring_of_power_unlocked = true;
+        $string1 = "You unlocked the Ring of Power!";
+        $string2 = "- This ring has great combat stats";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_imbue_gloves :
         inv_add(inv, combat_gauntlets, 1);
         %item_combat_gauntlets_unlocked = true;
+        $string1 = "You unlocked the Combat Gauntlets!";
+        $string2 = "- These gauntlets have great combat stats";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_imbue_boots :
         inv_add(inv, combat_boots, 1);
         %item_combat_boots_unlocked = true;
+        $string1 = "You unlocked the Combat Boots!";
+        $string2 = "- These boots have great combat stats";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_mystic_robes :
         inv_add(inv, black_mystic_hat, 1);
         %item_black_mystic_hat_unlocked = true;
@@ -168,22 +406,60 @@ switch_int($reward) {
         %item_black_mystic_top_unlocked = true;
         inv_add(inv, black_mystic_bottom, 1);
         %item_black_mystic_bottom_unlocked = true;
+        $string1 = "You unlocked the Mystic Robes!";
+        $string2 = "- These robes have great magical combat stats";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_dragon_arrow :
         inv_add(inv, rune_arrow_imbued, 1);
         %item_rune_arrow_imbued_unlocked = true;
+        $string1 = "You unlocked Imbued Rune Arrows!";
+        $string2 = "- Infinite stack of special rune arrows with an increased ranged strength bonus";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_scythe_of_vitur :
         inv_add(inv, scythe_of_vitur, 1);
         %item_scythe_of_vitur_unlocked = true;
+        $string1 = "You unlocked the Scythe!";
+        $string2 = "- A powerful 2-handed weapon";
+        $string3 = "- Deals increased damage to large enemies";
+        ~mesbox("<$string1>|<$string2>|<$string3>");
+        mes($string1);
+        mes($string2);
+        mes($string3);
     case ^gridmaster_reward_elven_bow :
         inv_add(inv, elven_longbow, 1);
         %item_elven_longbow_unlocked = true;
+        $string1 = "You unlocked the Elven Longbow!";
+        $string2 = "- A powerful bow with a great ranged strength bonus";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_hero :
         %relic_hero = true;
+        $string1 = "You unlocked the Hero relic!";
+        $string2 = "- Allows you to bypass the quest point requirement for starting the Heroes' Quest";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_legend :
         %relic_legend = true;
+        $string1 = "You unlocked the Legend relic!";
+        $string2 = "- Allows you to bypass the quest point requirement for starting the Legends' Quest";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_teleport_unlock :
         %relic_teleport_unlock = true;
+        $string1 = "You unlocked the Teleporter relic!";
+        $string2 = "- Unlocks the Ardougne and Watchtower teleport spells";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
 }
+
 
 [proc,return_missing_gridmaster_rewards]()(string)
 def_int $items_to_return = 0;
