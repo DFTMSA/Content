@@ -1,4 +1,4 @@
-[xp_lamp_10k]
+[xp_lamp_5k]
 name=Tiny lamp
 desc=Wonder what happens if I rub it...
 model=model_3348_obj
@@ -13,7 +13,7 @@ tradeable=no
 param=unbankable,^true
 category=xp_lamp
 
-[xp_lamp_30k]
+[xp_lamp_25k]
 name=Small lamp
 desc=Wonder what happens if I rub it...
 model=model_3348_obj
