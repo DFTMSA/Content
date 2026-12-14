@@ -114,10 +114,10 @@ switch_obj (%xp_lamp_type) {
     case macro_genilamp :
         def_int $base_level = stat_base($stat);
         $xp_gain = multiply($base_level, 100); // stat level * 10
-    case xp_lamp_10k :
-        $xp_gain = 100000;
-    case xp_lamp_30k :
-        $xp_gain = 300000;
+    case xp_lamp_5k :
+        $xp_gain = 50000;
+    case xp_lamp_25k :
+        $xp_gain = 250000;
     case xp_lamp_50k :
         $xp_gain = 500000;
     case xp_lamp_75k :
