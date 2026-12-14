@@ -367,7 +367,7 @@ switch_int($reward) {
         %relic_imbue_dragon_sq = true;
         $string1 = "You unlocked the ability to upgrade a Dragon Square Shield!";
         $string2 = "- Enhance a Dragon Square Shield with anti-dragonfire properties";
-        $string3 = "- Created by combining a Dragon Square Shield with an dragonfire shield";
+        $string3 = "- Created by combining a Dragon Square Shield with a dragonfire shield";
         ~mesbox("<$string1>|<$string2>|<$string3>");
         mes($string1);
         mes($string2);

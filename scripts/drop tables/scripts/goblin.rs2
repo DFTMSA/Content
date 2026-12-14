@@ -14,7 +14,7 @@ if (npc_findhero = ^false) {
 ~bonecrusher_check(npc_coord, npc_param(death_drop));
 
 // Tertiary
-~trail_easycluedrop(128, npc_coord);
+~trail_easycluedrop(32, npc_coord);
 
 def_int $dropint = random(128);
 
@@ -70,7 +70,7 @@ if (npc_findhero = ^false) {
 ~bonecrusher_check(npc_coord, npc_param(death_drop));
 
 // Tertiary
-~trail_easycluedrop(128, npc_coord);
+~trail_easycluedrop(32, npc_coord);
 
 def_int $dropint = random(128);
 
