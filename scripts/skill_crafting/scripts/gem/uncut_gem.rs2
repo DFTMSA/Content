@@ -59,7 +59,7 @@ if (%relic_production_prodigy = true) {
         $i = add($i, 1);
     }
     stat_advance(crafting, calc($amount_fail * calc((db_getfield($data, gem_cutting_table:experience, 0) + 2)/4)));
-    inv_add(inv, crushed_gemstone, $amount_fail);
+    if ($amount_fail > 0) inv_add(inv, crushed_gemstone, $amount_fail);
     $amount = calc($amount - $amount_fail);
     if ($amount < 1) {
         mes("You mis-hit the chisel and smash all the <$product_name> to pieces!");
@@ -76,9 +76,6 @@ if (%relic_production_prodigy = true) {
         return;
     }
 }
-
-
-
 mes("You cut the <$product_name>.");
 inv_add(inv, $cut_gem, $amount);
 stat_advance(crafting, calc($amount * db_getfield($data, gem_cutting_table:experience, 0)));
