@@ -63,11 +63,11 @@ switch_int($reward) {
                 mes($string2);
                 mes($string3);
         }
-    case ^gridmaster_reward_xp_lamp_10k :
+    case ^gridmaster_reward_xp_lamp_5k :
         inv_add(inv, xp_lamp_10k, 1);
         $string1 = "You receive a <lowercase(oc_name(xp_lamp_10k))>.";
         mes($string1);
-    case ^gridmaster_reward_xp_lamp_30k :
+    case ^gridmaster_reward_xp_lamp_25k :
         inv_add(inv, xp_lamp_30k, 1);
         $string1 = "You receive a <lowercase(oc_name(xp_lamp_30k))>.";
         mes($string1);

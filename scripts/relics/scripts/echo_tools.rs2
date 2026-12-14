@@ -1,0 +1,111 @@
+[opheld4,echo_harpoon]
+if (%relic_echo_harpoon_active = true) {
+    %relic_echo_harpoon_active = false;
+    mes("The echo harpoon will stop automatically cooking fish.");
+} else {
+    %relic_echo_harpoon_active = true;
+    mes("The echo harpoon will now automatically cook fish.");
+}
+
+[opheld4,echo_pickaxe]
+if (%relic_echo_pickaxe_active = true) {
+    %relic_echo_pickaxe_active = false;
+    mes("The echo pickaxe will stop automatically smelting ores.");
+} else {
+    %relic_echo_pickaxe_active = true;
+    mes("The echo pickaxe will now automatically smelt ores.");
+}
+
+[opheld4,echo_axe]
+if (%relic_echo_axe_active = true) {
+    %relic_echo_axe_active = false;
+    mes("The echo axe will stop automatically burning logs.");
+} else {
+    %relic_echo_axe_active = true;
+    mes("The echo axe will now automatically burn logs.");
+}
+
+[proc,check_echo_harpoon](namedobj $uncooked_item)(boolean)
+db_find(cooking_generic:uncooked, $uncooked_item);
+def_dbrow $data = db_findnext;
+if ($data = null) return(false);
+
+def_namedobj $cooked_item = db_getfield($data,cooking_generic:cooked,0);
+def_namedobj $burnt_item = db_getfield($data,cooking_generic:burnt,0);
+def_int $experience = db_getfield($data,cooking_generic:experience,0);
+
+def_int $low;
+def_int $high;
+$low, $high = db_getfield($data,cooking_generic:successchance,0);
+// Cooking gauntlets work with echo harpoon
+def_int $low_gauntlets;
+def_int $high_gauntlets;
+$low_gauntlets, $high_gauntlets = db_getfield($data,cooking_generic:successchance_gauntlets,0);
+if (inv_total(worn, gauntlets_of_cooking) > 0 & ($low_gauntlets > null | $high_gauntlets > null)) {
+    $low = $low_gauntlets;
+    $high = $high_gauntlets;
+}
+
+if (%relic_masterchef = true | stat_random(cooking, $low, $high) = true) {
+    // Cook food
+    inv_add(inv, $cooked_item, 1);
+    stat_advance(cooking, $experience);
+    mes("The echo harpoon cooks your fish.");
+} else {
+    // Burn food
+    inv_add(inv, $burnt_item, 1);
+    mes("The echo harpoon burns your fish.");
+}
+
+
+[proc,check_echo_pickaxe](obj $ore)(boolean)
+def_boolean $smelted = false;
+switch_obj($ore) {
+    case tin_ore, copper_ore : $smelted = ~echo_pickaxe_smelt(bronze_bar);;
+    case iron_ore :
+        $smelted = ~echo_pickaxe_smelt(steel_bar);
+        if($smelted = false) $smelted = ~echo_pickaxe_smelt(iron_bar);
+    case coal :
+        $smelted = ~echo_pickaxe_smelt(runite_bar);
+        if($smelted = false) $smelted = ~echo_pickaxe_smelt(adamantite_bar);
+        if($smelted = false) $smelted = ~echo_pickaxe_smelt(mithril_bar);
+        if($smelted = false) $smelted = ~echo_pickaxe_smelt(steel_bar);
+    case mithril_ore : $smelted = ~echo_pickaxe_smelt(mithril_bar);
+    case adamantite_ore : $smelted = ~echo_pickaxe_smelt(adamantite_bar);
+    case runite_ore : $smelted = ~echo_pickaxe_smelt(runite_bar);
+    case silver_ore : $smelted = ~echo_pickaxe_smelt(silver_bar);
+    case gold_ore : $smelted = ~echo_pickaxe_smelt(gold_bar);
+    case perfect_gold_ore : $smelted = ~echo_pickaxe_smelt(perfect_gold_bar);
+    case clay : $smelted = false;
+}
+return($smelted);
+
+[proc,echo_pickaxe_smelt](namedobj $bar)(boolean)
+def_struct $struct = oc_param($bar, smelting_struct);
+def_namedobj $primary_ore = struct_param($struct, ingredient);
+def_namedobj $secondary_ore = struct_param($struct, ingredient_secondary);
+def_int $primary_total = inv_total(inv, $primary_ore);
+def_int $secondary_total = inv_total(inv, $secondary_ore);
+def_int $primary_per_bar = struct_param($struct, bar_count);
+def_int $secondary_per_bar = struct_param($struct, ingredient_secondary_count);
+def_int $experience = struct_param($struct, productexp);
+def_boolean $can_smelt = false;
+if($secondary_ore = coal & %relic_coal_efficiency = true) $secondary_per_bar = 1;
+
+if ($primary_total >= $primary_per_bar) {
+    if ($secondary_ore ! null) {
+        if ($secondary_total >= $secondary_per_bar) $can_smelt = true;
+    } else {
+        $can_smelt = true;
+    }
+    if ($can_smelt = true) {
+        inv_del(inv, $primary_ore, $primary_per_bar);
+        if ($secondary_ore ! null) inv_del(inv, $secondary_ore, $secondary_per_bar);
+        inv_add(inv, $bar, 1);
+        if ($bar = gold_bar & inv_total(worn, gauntlets_of_goldsmithing) > 0) $experience = scale(5, 2, $experience); // 2.5x
+        stat_advance(smithing, $experience);
+        mes("Your echo pickaxe smelts the ore into a <lowercase(oc_name($bar))>.");
+        return(true);
+    }
+}
+return(false);

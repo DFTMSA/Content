@@ -47,7 +47,7 @@ inv_del(inv, $equipment, 1);
 def_int $fish_rate;
 if (%relic_power_fisher = true) {
     $fish_rate = 3;
-    npc_settimer(100);
+    npc_settimer(calc(map_clock + 100));
 } else {
     $fish_rate = 5;
 }
@@ -59,8 +59,13 @@ if (%action_delay < map_clock) {
     p_opnpc(1);
     return;
 } else if (%action_delay = calc(map_clock + calc($fish_rate - 1))) {
-    anim(human_fishing_casting, 0);
-    mes("You cast out your line...");
+    if (inv_total(inv, echo_harpoon) > 0) {
+        anim(human_harpoon, 0);
+        mes("You start harpooning fish...");
+    } else {
+        anim(human_fishing_casting, 0);
+        mes("You cast out your line...");
+    }
     p_opnpc(1);
     return;
 } else if (%action_delay = calc(map_clock + calc($fish_rate - 2))) {
@@ -78,7 +83,7 @@ if (%action_delay = map_clock) {
 def_int $fish_rate;
 if (%relic_power_fisher = true) {
     $fish_rate = 2;
-    npc_settimer(100);
+    npc_settimer(calc(map_clock + 100));
 } else {
     $fish_rate = 4;
 }
@@ -87,7 +92,11 @@ if (~oil_rod_fishing_check_requirements = false) {
 }
 if (%action_delay < map_clock) {
     %action_delay = calc(map_clock + $fish_rate);
-    anim(human_fish_onspot, 0);
+    if (inv_total(inv, echo_harpoon) > 0) {
+        anim(human_harpoon, 0);
+    } else {
+        anim(human_fish_onspot, 0);
+    }
 } else if (%action_delay = map_clock) {
     ~fish_roll(raw_lava_eel, null, fishing_rod, fishing_bait);
 }

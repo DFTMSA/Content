@@ -64,7 +64,7 @@ scope=perm
 [gridtask_defeat_moss_giant]
 scope=perm
 
-[gridtask_reach_500_total]
+[gridtask_reach_400_total]
 scope=perm
 
 [gridtask_chop_oak_logs]

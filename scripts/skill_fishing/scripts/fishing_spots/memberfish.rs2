@@ -9,7 +9,7 @@
 def_int $fish_rate;
 if (%relic_power_fisher = true) {
     $fish_rate = 2;
-    npc_settimer(100);
+    npc_settimer(calc(map_clock + 100));
 } else {
     $fish_rate = 5;
 }
@@ -54,7 +54,7 @@ if (afk_event = ^true & npc_param(is_whirlpool) = ^false) {
 def_int $fish_rate;
 if (%relic_power_fisher = true) {
     $fish_rate = 2;
-    npc_settimer(100);
+    npc_settimer(calc(map_clock + 100));
 } else {
     $fish_rate = 5;
 }
@@ -89,7 +89,7 @@ p_opnpc(5);
 def_int $fish_rate;
 if (%relic_power_fisher = true) {
     $fish_rate = 2;
-    npc_settimer(100);
+    npc_settimer(calc(map_clock + 100));
 } else {
     $fish_rate = 5;
 }
@@ -115,9 +115,15 @@ if (%action_delay < map_clock) {
     return;
 } 
 if (%action_delay = calc(map_clock + calc($fish_rate - 1))) {
-    mes("You cast out your net...");
-    anim(human_largenet, 0);
-    sound_synth(net, 0, 0);
+    if (inv_total(inv, echo_harpoon) > 0) {
+        mes("You start Harpooning fish.");
+        anim(human_harpoon, 0);
+        sound_synth(fishing_cast, 0, 0);
+    } else {
+        mes("You cast out your net...");
+        anim(human_largenet, 0);
+        sound_synth(net, 0, 0);
+    }
     p_opnpc(4);
 } else if (%action_delay = map_clock) { 
     ~fish_roll_big_net;
@@ -132,7 +138,7 @@ if (afk_event = ^true & npc_param(is_whirlpool) = ^false) {
 def_int $fish_rate;
 if (%relic_power_fisher = true) {
     $fish_rate = 2;
-    npc_settimer(100);
+    npc_settimer(calc(map_clock + 100));
 } else {
     $fish_rate = 5;
 }
@@ -155,7 +161,11 @@ if (inv_freespace(inv) < 1) {
 if (%action_delay < map_clock) {
     %action_delay = calc(map_clock + $fish_rate);
 } else if (%action_delay = map_clock) {
-    anim(human_largenet, 0);
+    if (inv_total(inv, echo_harpoon) > 0) {
+        anim(human_harpoon, 0);
+    } else {
+        anim(human_largenet, 0);
+    }
     ~fish_roll_big_net;
 }
 p_opnpc(4);
@@ -186,14 +196,22 @@ if (stat_random(fishing, 5, 5) = true) {
 }
 // mackerel
 if (stat_random(fishing, 5, 65) = true) {
-    inv_add(inv, raw_mackerel, 1);
-    mes("You catch a mackerel.");
+    if (inv_total(inv, echo_harpoon) > 0 & %relic_echo_harpoon_active = true) {
+        ~check_echo_harpoon(raw_mackerel);
+    } else {
+        inv_add(inv, raw_mackerel, 1);
+        mes("You catch a mackerel.");
+    }
     stat_advance(fishing, 200);
 }
 // another mackerel
 if (stat_random(fishing, 10, 10) = true) {
-    inv_add(inv, raw_mackerel, 1);
-    mes("You catch a mackerel.");
+    if (inv_total(inv, echo_harpoon) > 0 & %relic_echo_harpoon_active = true) {
+        ~check_echo_harpoon(raw_mackerel);
+    } else {
+        inv_add(inv, raw_mackerel, 1);
+        mes("You catch a mackerel.");
+    }
     stat_advance(fishing, 200);
 }
 // oyster
@@ -213,8 +231,12 @@ if ($level < 23) {
     return;
 }
 if (stat_random(fishing, 4, 55) = true) {
-    inv_add(inv, raw_cod, 1);
-    mes("You catch a cod.");
+    if (inv_total(inv, echo_harpoon) > 0 & %relic_echo_harpoon_active = true) {
+        ~check_echo_harpoon(raw_cod);
+    } else {
+        inv_add(inv, raw_cod, 1);
+        mes("You catch a cod.");
+    }
     stat_advance(fishing, 450);
 }
 // bass
@@ -222,8 +244,12 @@ if ($level < 46) {
     return;
 }
 if (stat_random(fishing, 3, 40) = true) {
-    inv_add(inv, raw_bass, 1);
-    mes("You catch a bass.");
+    if (inv_total(inv, echo_harpoon) > 0 & %relic_echo_harpoon_active = true) {
+        ~check_echo_harpoon(raw_bass);
+    } else {
+        inv_add(inv, raw_bass, 1);
+        mes("You catch a bass.");
+    }
     stat_advance(fishing, 1000);
 }
 

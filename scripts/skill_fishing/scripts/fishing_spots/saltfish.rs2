@@ -27,7 +27,7 @@ switch_obj(last_useitem) {
 def_int $fish_rate;
 if (%relic_power_fisher = true) {
     $fish_rate = 2;
-    npc_settimer(100);
+    npc_settimer(calc(map_clock + 100));
 } else {
     $fish_rate = 4;
 }
@@ -47,9 +47,15 @@ if (%action_delay < map_clock) {
     return;
 } 
 if (%action_delay = calc(map_clock + calc($fish_rate - 1))) {
-    mes("You cast out your net...");
-    anim(human_smallnet, 0);
-    sound_synth(net, 0, 0);
+    if (inv_total(inv, echo_harpoon) > 0) {
+        mes("You start harpooning fish...");
+        anim(human_harpoon, 0);
+        sound_synth(fishing_cast, 0, 20);
+    } else {
+        mes("You cast out your net...");
+        anim(human_smallnet, 0);
+        sound_synth(net, 0, 0);
+    }
     p_opnpc(4);
 } else if (%action_delay = map_clock) {
     // doesnt play anim here
@@ -68,7 +74,7 @@ if (afk_event = ^true & npc_param(is_whirlpool) = ^false) {
 def_int $fish_rate;
 if (%relic_power_fisher = true) {
     $fish_rate = 2;
-    npc_settimer(100);
+    npc_settimer(calc(map_clock + 100));
 } else {
     $fish_rate = 4;
 }
@@ -85,7 +91,11 @@ if (inv_freespace(inv) < 1) {
 if (%action_delay < map_clock) {
     %action_delay = calc(map_clock + $fish_rate);
 } else if (%action_delay = map_clock) {
-    anim(human_smallnet, 0);
+    if (inv_total(inv, echo_harpoon) > 0) {
+        anim(human_harpoon, 0);
+    } else {
+        anim(human_smallnet, 0);
+    }
     if (stat(fishing) >= 15) {
         ~fish_roll(raw_shrimp, raw_anchovies, net, null);
     } else {
@@ -99,7 +109,7 @@ p_opnpc(4);
 def_int $fish_rate;
 if (%relic_power_fisher = true) {
     $fish_rate = 3;
-    npc_settimer(100);
+    npc_settimer(calc(map_clock + 100));
 } else {
     $fish_rate = 5;
 }
@@ -125,8 +135,13 @@ if (%action_delay < map_clock) {
     return;
 } 
 if (%action_delay = calc(map_clock + calc($fish_rate - 1))) {
-    mes("You cast out your line...");
-    anim(human_fishing_casting, 0);
+    if (inv_total(inv, echo_harpoon) > 0) {
+        mes("You start harpooning fish...");
+        anim(human_harpoon, 0);
+    } else {
+        mes("You cast out your line...");
+        anim(human_fishing_casting, 0);
+    }
     p_opnpc(3);
     return;
 } else if (%action_delay = calc(map_clock + calc($fish_rate - 2))) {
@@ -134,7 +149,11 @@ if (%action_delay = calc(map_clock + calc($fish_rate - 1))) {
     sound_synth(fishing_cast, 0, 0);
     p_opnpc(5);
 } else if (%action_delay = map_clock) {
-    anim(human_fish_onspot, 0);
+    if (inv_total(inv, echo_harpoon) > 0) {
+        anim(human_harpoon, 0);
+    } else {
+        anim(human_fish_onspot, 0);
+    }
     if (stat(fishing) >= 10) {
         ~fish_roll(raw_sardine, raw_herring, fishing_rod, fishing_bait);
     } else {
@@ -150,7 +169,7 @@ if (afk_event = ^true & npc_param(is_whirlpool) = ^false) {
 def_int $fish_rate;
 if (%relic_power_fisher = true) {
     $fish_rate = 2;
-    npc_settimer(100);
+    npc_settimer(calc(map_clock + 100));
 } else {
     $fish_rate = 4;
 }
@@ -173,7 +192,11 @@ if (inv_freespace(inv) < 1 & inv_total(inv, fishing_bait) > 1) {
 if (%action_delay < map_clock) {
     %action_delay = calc(map_clock + $fish_rate);
 } else if (%action_delay = map_clock) {
-    anim(human_fish_onspot, 0);
+    if (inv_total(inv, echo_harpoon) > 0) {
+        anim(human_harpoon, 0);
+    } else {
+        anim(human_fish_onspot, 0);
+    }
     if (stat(fishing) >= 10) {
         ~fish_roll(raw_sardine, raw_herring, fishing_rod, fishing_bait);
     } else {

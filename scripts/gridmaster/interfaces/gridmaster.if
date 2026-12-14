@@ -2281,8 +2281,8 @@ x=59
 y=292
 width=36
 height=36
-graphic=gridmaster_rewards,6
-activegraphic=gridmaster_rewards_active,6
+graphic=gridmaster_rewards,3
+activegraphic=gridmaster_rewards_active,3
 script1op1=pushvar,gridmaster_reward_col1_unlockable
 script1=eq,1
 
@@ -2347,8 +2347,8 @@ x=275
 y=292
 width=36
 height=36
-graphic=gridmaster_rewards,3
-activegraphic=gridmaster_rewards_active,3
+graphic=gridmaster_rewards,6
+activegraphic=gridmaster_rewards_active,6
 script1op1=pushvar,gridmaster_reward_col7_unlockable
 script1=eq,1
 

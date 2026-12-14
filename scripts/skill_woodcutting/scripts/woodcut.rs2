@@ -129,9 +129,15 @@ if ($respawnrate = 0) {
 }
 if (%relic_power_chopper = true | stat_random(woodcutting, $tree_chance_low, $tree_chance_high) = true) {
     def_namedobj $product = db_getfield($data, woodcutting_trees:product, 0);
-    mes("You get some <lowercase(oc_name($product))>.");
     stat_advance(woodcutting, db_getfield($data, woodcutting_trees:productexp, 0));
-    inv_add(inv, $product, 1);
+    if ($axe = echo_axe & %relic_echo_axe_active = true) {
+        mes("Your echo axe automatically burns the <lowercase(oc_name($product))>.");
+        stat_advance(firemaking, oc_param($product, productexp));
+        sound_synth(fire_lit, 0, 0);
+    } else {
+        mes("You get some <lowercase(oc_name($product))>.");
+        inv_add(inv, $product, 1);
+    }
     if ($product = "oak_logs") {
         if (%gridtask_chop_oak_logs = 1) {
             %gridtask_chop_oak_logs = 2;
@@ -177,6 +183,9 @@ def_obj $obj1 = inv_getobj(worn, ^wearpos_rhand);
 // if (($obj1 = bronze_axe | inv_total(inv, bronze_axe) > 0) & $level > 0) {
 //     return (bronze_axe);
 // }
+if (($obj1 = echo_axe | inv_total(inv, echo_axe) > 0)) {
+    return (echo_axe);
+}
 if (($obj1 = rune_axe | inv_total(inv, rune_axe) > 0)) {
     return (rune_axe);
 }

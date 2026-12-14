@@ -20,6 +20,7 @@ if (string_length($message) > 0) {
 [proc,check_fish_equipment](namedobj $fish_equipment)(boolean)
 def_struct $struct = oc_param($fish_equipment, fish_equipment_struct);
 // check if they have fishing equipment
+if (inv_total(inv, echo_harpoon) > 0) return(true);
 if (inv_total(inv, $fish_equipment) < 1) {
     anim(null, 0);
     ~mesbox(struct_param($struct, fish_equipment_failmessage));
@@ -50,10 +51,15 @@ if ($fish2 ! null) { // if fish2 isnt null and roll for 2nd fish passes
             // delete bait
             inv_del(inv, $bait, 1);
         }
-        // give fish and display message
-        inv_add(inv, $fish2, 1);
+
+        if (inv_total(inv, echo_harpoon) > 0 & %relic_echo_harpoon_active = true) {
+            ~check_echo_harpoon($fish2);
+        } else {
+            // give fish and display message
+            inv_add(inv, $fish2, 1);
+            mes(struct_param($struct2, productmessage));
+        }
         stat_advance(fishing, struct_param($struct2, productexp));
-        mes(struct_param($struct2, productmessage));
         if ($fish2 = "raw_anchovies") {
             if (%gridtask_catch_anchovies = 1) {
                 %gridtask_catch_anchovies = 2;
@@ -71,10 +77,15 @@ if ($fish1 ! null) { // else if fish1 isnt null and roll for 1st fish passes
             // delete bait
             inv_del(inv, $bait, 1);
         }
-        // give fish and display message
-        inv_add(inv, $fish1, 1);
+
+        if (inv_total(inv, echo_harpoon) > 0 & %relic_echo_harpoon_active = true) {
+            ~check_echo_harpoon($fish1);
+        } else {
+            // give fish and display message
+            inv_add(inv, $fish1, 1);
+            mes(struct_param($struct1, productmessage));
+        }
         stat_advance(fishing, struct_param($struct1, productexp));
-        mes(struct_param($struct1, productmessage));
         if ($fish1 = "raw_shark") {
             if (%gridtask_catch_shark = 1) {
                 %gridtask_catch_shark = 2;
@@ -94,10 +105,14 @@ if ($fish2 ! null) { // if fish2 isnt null and roll for 2nd fish passes
             // delete bait
             inv_del(inv, $bait, 1);
         }
-        // give fish and display message
-        inv_add(inv, $fish2, 1);
+        if (inv_total(inv, echo_harpoon) > 0 & %relic_echo_harpoon_active = true) {
+            ~check_echo_harpoon($fish1);
+        } else {
+            // give fish and display message
+            inv_add(inv, $fish2, 1);
+            mes(struct_param($struct2, productmessage));
+        }
         stat_advance(fishing, struct_param($struct2, productexp));
-        mes(struct_param($struct2, productmessage));
         if (%relic_power_fisher = false) return;
     }
 }
@@ -108,9 +123,13 @@ if ($fish1 ! null) { // else if fish1 isnt null and roll for 1st fish passes
             // delete bait
             inv_del(inv, $bait, 1);
         }
-        // give fish and display message
-        inv_add(inv, $fish1, 1);
+        if (inv_total(inv, echo_harpoon) > 0 & %relic_echo_harpoon_active = true) {
+            ~check_echo_harpoon($fish1);
+        } else {
+            // give fish and display message
+            inv_add(inv, $fish1, 1);
+            mes(struct_param($struct1, productmessage));
+        }
         stat_advance(fishing, struct_param($struct1, productexp));
-        mes(struct_param($struct1, productmessage));
     }
 }

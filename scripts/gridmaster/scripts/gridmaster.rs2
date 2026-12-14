@@ -1,9 +1,12 @@
 [tutorial,_]
 if_close;
 if_openmain(gridmaster);
-if_settext(gridmaster:task_desc1, "No tile selected");
+if_settext(gridmaster:tasks_completed, "<tostring(%gridmaster_tasks_completed)>/49");
+if_settext(gridmaster:xp_multiplier, "x<tostring(%gridmaster_xp_multiplier)>");
+if_settext(gridmaster:combat_masteries, "<tostring(%gridmaster_combat_mastery)>/6");
+if_settext(gridmaster:task_desc1, "");
 if_settext(gridmaster:task_desc2, "");
-if_settext(gridmaster:reward_desc1, "No tile selected");
+if_settext(gridmaster:reward_desc1, "");
 if_settext(gridmaster:reward_desc2, "");
 if_settext(gridmaster:reward_desc3, "");
 
@@ -62,6 +65,9 @@ if_settext(gridmaster:reward_desc3, "");
 %item_black_mystic_bottom_unlocked=false;
 %item_bankers_briefcase_unlocked=false;
 %item_elven_longbow_unlocked=false;
+%item_echo_harpoon_unlocked=false;
+%item_echo_pickaxe_unlocked=false;
+%item_echo_axe_unlocked=false;
 
 %gridmaster_tile0_unlockable = 0;
 %gridmaster_tile0_unlocked = 0;
@@ -209,7 +215,7 @@ if_settext(gridmaster:reward_desc3, "");
 %gridtask_equip_dragon_battleaxe = 1;
 %gridtask_upgrade_mystic_staff = 1;
 %gridtask_defeat_moss_giant = 1;
-%gridtask_reach_500_total = 1;
+%gridtask_reach_400_total = 1;
 %gridtask_chop_oak_logs = 1;
 %gridtask_quest_cooks_assistant = 1;
 %gridtask_create_attack_potion = 1;

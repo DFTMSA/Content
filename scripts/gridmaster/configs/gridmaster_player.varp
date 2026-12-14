@@ -126,6 +126,18 @@ transmit=yes
 type=coord
 scope=perm
 
+[relic_echo_harpoon_active]
+type=boolean
+scope=perm
+
+[relic_echo_pickaxe_active]
+type=boolean
+scope=perm
+
+[relic_echo_axe_active]
+type=boolean
+scope=perm
+
 [item_bankers_note_unlocked]
 type=boolean
 scope=perm
@@ -211,6 +223,18 @@ type=boolean
 scope=perm
 
 [item_elven_longbow_unlocked]
+type=boolean
+scope=perm
+
+[item_echo_harpoon_unlocked]
+type=boolean
+scope=perm
+
+[item_echo_pickaxe_unlocked]
+type=boolean
+scope=perm
+
+[item_echo_axe_unlocked]
 type=boolean
 scope=perm
 

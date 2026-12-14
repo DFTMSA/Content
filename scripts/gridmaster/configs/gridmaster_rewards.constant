@@ -1,7 +1,7 @@
 ^gridmaster_reward_xp_multiplier=0
 ^gridmaster_reward_combat_mastery=1
-^gridmaster_reward_xp_lamp_10k=2
-^gridmaster_reward_xp_lamp_30k=3
+^gridmaster_reward_xp_lamp_5k=2
+^gridmaster_reward_xp_lamp_25k=3
 ^gridmaster_reward_xp_lamp_50k=4
 ^gridmaster_reward_xp_lamp_75k=5
 ^gridmaster_reward_xp_lamp_100k=6
@@ -51,3 +51,7 @@
 ^gridmaster_reward_hero=50
 ^gridmaster_reward_legend=51
 ^gridmaster_reward_teleport_unlock=52
+^gridmaster_reward_echo_harpoon=53
+^gridmaster_reward_echo_pickaxe=54
+^gridmaster_reward_echo_axe=55
+^gridmaster_reward_rune_scraps=56
