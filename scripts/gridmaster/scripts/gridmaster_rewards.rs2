@@ -458,6 +458,39 @@ switch_int($reward) {
         ~mesbox("<$string1>|<$string2>");
         mes($string1);
         mes($string2);
+    case ^gridmaster_reward_echo_harpoon :
+        inv_add(inv, echo_harpoon, 1);
+        %item_echo_harpoon_unlocked = true;
+        %relic_echo_harpoon_active = true;
+        $string1 = "You unlocked the Echo Harpoon!";
+        $string2 = "- Caught fish are cooked automatically";
+        $string3 = "- Effect can be toggled off"
+        ~mesbox("<$string1>|<$string2>|<$string3>");
+        mes($string1);
+        mes($string2);
+        mes($string3);
+    case ^gridmaster_reward_echo_pickaxe :
+        inv_add(inv, echo_pickaxe, 1);
+        %item_echo_pickaxe_unlocked = true;
+        %relic_echo_pickaxe_active = true;
+        $string1 = "You unlocked the Echo Pickaxe!";
+        $string2 = "- Mined ores are smelted automatically";
+        $string3 = "- Effect can be toggled off"
+        ~mesbox("<$string1>|<$string2>|<$string3>");
+        mes($string1);
+        mes($string2);
+        mes($string3);
+    case ^gridmaster_reward_echo_axe :
+        inv_add(inv, echo_axe, 1);
+        %item_echo_axe_unlocked = true;
+        %relic_echo_axe_active = true;
+        $string1 = "You unlocked the Echo Axe!";
+        $string2 = "- Chopped logs are burnt automatically";
+        $string3 = "- Effect can be toggled off"
+        ~mesbox("<$string1>|<$string2>|<$string3>");
+        mes($string1);
+        mes($string2);
+        mes($string3);
 }
 
 
