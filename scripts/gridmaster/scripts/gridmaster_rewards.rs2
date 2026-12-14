@@ -14,6 +14,11 @@ switch_int($reward) {
             %gridmaster_xp_multiplier = calc(%gridmaster_xp_multiplier + 2);
         }
         if_settext(gridmaster:xp_multiplier, "x<tostring(%gridmaster_xp_multiplier)>");
+        $string1 = "Your XP multiplier has increased!";
+        $string2 = "- Current XP multiplier: x<tostring(%gridmaster_xp_multiplier)>";
+        ~mesbox("<$string1>|<$string2>");
+        mes($string1);
+        mes($string2);
     case ^gridmaster_reward_combat_mastery :
         %gridmaster_combat_mastery = calc(%gridmaster_combat_mastery + 1);
         if_settext(gridmaster:combat_masteries, "<tostring(%gridmaster_combat_mastery)>/6");

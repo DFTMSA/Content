@@ -221,9 +221,9 @@ val=49,origin
 val=50,to start the Heroes's Quest
 val=51,to start the Legend's Quest
 val=52,Watchtower teleport spells
-val=53,automatically cooks caught fish
-val=54,automatically smelts mined ores
-val=55,matically burns chopped logs
+val=53,automatically cooks caught
+val=54,automatically smelts mined
+val=55,matically burns chopped
 val=56,to produce rune essence
 
 [gridmaster_rewards3_enum]
@@ -282,7 +282,7 @@ val=49,
 val=50,
 val=51,
 val=52,
-val=53,
-val=54,
-val=55,
+val=53,fish
+val=54,ores
+val=55,logs
 val=56,

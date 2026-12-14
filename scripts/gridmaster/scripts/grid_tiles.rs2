@@ -1018,7 +1018,7 @@ if (%gridmaster_reward_row1_unlocked = 0) {
     if (%gridmaster_reward_row1_unlockable = 1) {
         %gridmaster_reward_row1_unlocked = 1;
         %gridmaster_reward_row1_unlockable = 0;
-        midi_jingle(^dice_win_jingle, ^dice_win_jingle_millis);
+        midi_jingle(^duel_win_2_jingle, ^duel_win_2_jingle_millis);
         ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 1));
     }
 }
@@ -1034,7 +1034,7 @@ if (%gridmaster_reward_row2_unlocked = 0) {
     if (%gridmaster_reward_row2_unlockable = 1) {
         %gridmaster_reward_row2_unlocked = 1;
         %gridmaster_reward_row2_unlockable = 0;
-        midi_jingle(^dice_win_jingle, ^dice_win_jingle_millis);
+        midi_jingle(^duel_win_2_jingle, ^duel_win_2_jingle_millis);
         ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 2));
     }
 }
@@ -1050,7 +1050,7 @@ if (%gridmaster_reward_row3_unlocked = 0) {
     if (%gridmaster_reward_row3_unlockable = 1) {
         %gridmaster_reward_row3_unlocked = 1;
         %gridmaster_reward_row3_unlockable = 0;
-        midi_jingle(^dice_win_jingle, ^dice_win_jingle_millis);
+        midi_jingle(^duel_win_2_jingle, ^duel_win_2_jingle_millis);
         ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 3));
     }
 }
@@ -1066,7 +1066,7 @@ if (%gridmaster_reward_row4_unlocked = 0) {
     if (%gridmaster_reward_row4_unlockable = 1) {
         %gridmaster_reward_row4_unlocked = 1;
         %gridmaster_reward_row4_unlockable = 0;
-        midi_jingle(^dice_win_jingle, ^dice_win_jingle_millis);
+        midi_jingle(^duel_win_2_jingle, ^duel_win_2_jingle_millis);
         ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 4));
     }
 }
@@ -1082,7 +1082,7 @@ if (%gridmaster_reward_row5_unlocked = 0) {
     if (%gridmaster_reward_row5_unlockable = 1) {
         %gridmaster_reward_row5_unlocked = 1;
         %gridmaster_reward_row5_unlockable = 0;
-        midi_jingle(^dice_win_jingle, ^dice_win_jingle_millis);
+        midi_jingle(^duel_win_2_jingle, ^duel_win_2_jingle_millis);
         ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 5));
     }
 }
@@ -1098,7 +1098,7 @@ if (%gridmaster_reward_row6_unlocked = 0) {
     if (%gridmaster_reward_row6_unlockable = 1) {
         %gridmaster_reward_row6_unlocked = 1;
         %gridmaster_reward_row6_unlockable = 0;
-        midi_jingle(^dice_win_jingle, ^dice_win_jingle_millis);
+        midi_jingle(^duel_win_2_jingle, ^duel_win_2_jingle_millis);
         ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 6));
     }
 }
@@ -1114,7 +1114,7 @@ if (%gridmaster_reward_row7_unlocked = 0) {
     if (%gridmaster_reward_row7_unlockable = 1) {
         %gridmaster_reward_row7_unlocked = 1;
         %gridmaster_reward_row7_unlockable = 0;
-        midi_jingle(^dice_win_jingle, ^dice_win_jingle_millis);
+        midi_jingle(^duel_win_2_jingle, ^duel_win_2_jingle_millis);
         ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 7));
     }
 }
@@ -1130,7 +1130,7 @@ if (%gridmaster_reward_col1_unlocked = 0) {
     if (%gridmaster_reward_col1_unlockable = 1) {
         %gridmaster_reward_col1_unlocked = 1;
         %gridmaster_reward_col1_unlockable = 0;
-        midi_jingle(^dice_win_jingle, ^dice_win_jingle_millis);
+        midi_jingle(^duel_win_2_jingle, ^duel_win_2_jingle_millis);
         ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 8));
     }
 }
@@ -1146,7 +1146,7 @@ if (%gridmaster_reward_col2_unlocked = 0) {
     if (%gridmaster_reward_col2_unlockable = 1) {
         %gridmaster_reward_col2_unlocked = 1;
         %gridmaster_reward_col2_unlockable = 0;
-        midi_jingle(^dice_win_jingle, ^dice_win_jingle_millis);
+        midi_jingle(^duel_win_2_jingle, ^duel_win_2_jingle_millis);
         ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 9));
     }
 }
@@ -1162,7 +1162,7 @@ if (%gridmaster_reward_col3_unlocked = 0) {
     if (%gridmaster_reward_col3_unlockable = 1) {
         %gridmaster_reward_col3_unlocked = 1;
         %gridmaster_reward_col3_unlockable = 0;
-        midi_jingle(^dice_win_jingle, ^dice_win_jingle_millis);
+        midi_jingle(^duel_win_2_jingle, ^duel_win_2_jingle_millis);
         ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 10));
     }
 }
@@ -1178,7 +1178,7 @@ if (%gridmaster_reward_col4_unlocked = 0) {
     if (%gridmaster_reward_col4_unlockable = 1) {
         %gridmaster_reward_col4_unlocked = 1;
         %gridmaster_reward_col4_unlockable = 0;
-        midi_jingle(^dice_win_jingle, ^dice_win_jingle_millis);
+        midi_jingle(^duel_win_2_jingle, ^duel_win_2_jingle_millis);
         ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 11));
     }
 }
@@ -1194,7 +1194,7 @@ if (%gridmaster_reward_col5_unlocked = 0) {
     if (%gridmaster_reward_col5_unlockable = 1) {
         %gridmaster_reward_col5_unlocked = 1;
         %gridmaster_reward_col5_unlockable = 0;
-        midi_jingle(^dice_win_jingle, ^dice_win_jingle_millis);
+        midi_jingle(^duel_win_2_jingle, ^duel_win_2_jingle_millis);
         ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 12));
     }
 }
@@ -1210,7 +1210,7 @@ if (%gridmaster_reward_col6_unlocked = 0) {
     if (%gridmaster_reward_col6_unlockable = 1) {
         %gridmaster_reward_col6_unlocked = 1;
         %gridmaster_reward_col6_unlockable = 0;
-        midi_jingle(^dice_win_jingle, ^dice_win_jingle_millis);
+        midi_jingle(^duel_win_2_jingle, ^duel_win_2_jingle_millis);
         ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 13));
     }
 }
@@ -1226,7 +1226,7 @@ if (%gridmaster_reward_col7_unlocked = 0) {
     if (%gridmaster_reward_col7_unlockable = 1) {
         %gridmaster_reward_col7_unlocked = 1;
         %gridmaster_reward_col7_unlockable = 0;
-        midi_jingle(^dice_win_jingle, ^dice_win_jingle_millis);
+        midi_jingle(^duel_win_2_jingle, ^duel_win_2_jingle_millis);
         ~gridmaster_tile_reward(enum(int, int, gridmaster_bingo_rewards_enum, 14));
     }
 }
