@@ -10,7 +10,7 @@ if ($player_count < 1) {
 
 %npc_int = add(%npc_int, 1);
 
-if (%npc_int = 200) { // 1000 ticks
+if (%npc_int = 100) { // 500 ticks
     ~trawler_win(divide(%npc_trawler_fish_caught, $player_count));
     npc_settimer(0);
     return;
@@ -43,7 +43,7 @@ if ($player_count < 1) {
 
 %npc_int = add(%npc_int, 1);
 
-if (%npc_int = 200) { // 1000 ticks
+if (%npc_int = 100) { // 500 ticks
     ~trawler_win(divide(%npc_trawler_fish_caught, $player_count));
     npc_settimer(0);
     return;
@@ -70,7 +70,7 @@ npc_settimer(5); // this is important
 
 [proc,trawler_murphy_say]
 if (modulo(%npc_int, 20) = 0 & %npc_int >= 20) {
-    npc_say("<~pluralise(sub(10, divide(%npc_int, 20)), "minute")> left!");
+    npc_say("<~pluralise(sub(5, divide(%npc_int, 20)), "minute")> left!");
     return;
 }
 if (random(5) = 0) { // handle murphy's sayings
