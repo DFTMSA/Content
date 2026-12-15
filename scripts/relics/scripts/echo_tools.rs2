@@ -45,16 +45,21 @@ if (inv_total(worn, gauntlets_of_cooking) > 0 & ($low_gauntlets > null | $high_g
     $low = $low_gauntlets;
     $high = $high_gauntlets;
 }
-
+def_namedobj $item;
 if (%relic_masterchef = true | stat_random(cooking, $low, $high) = true) {
     // Cook food
-    inv_add(inv, $cooked_item, 1);
+    $item = $cooked_item;
     stat_advance(cooking, $experience);
     mes("The echo harpoon cooks your fish.");
 } else {
     // Burn food
-    inv_add(inv, $burnt_item, 1);
+    $item = $burnt_item;
     mes("The echo harpoon burns your fish.");
+}
+if (inv_total(bank, $item) > 0 | inv_freespace(bank) > 0) {
+    inv_add(bank, $item, 1);
+} else {
+    inv_add(inv, $item, 1);
 }
 
 
@@ -101,7 +106,11 @@ if ($primary_total >= $primary_per_bar) {
     if ($can_smelt = true) {
         inv_del(inv, $primary_ore, $primary_per_bar);
         if ($secondary_ore ! null) inv_del(inv, $secondary_ore, $secondary_per_bar);
-        inv_add(inv, $bar, 1);
+        if (inv_total(bank, $bar) > 0 | inv_freespace(bank) > 0) {
+            inv_add(bank, $bar, 1);
+        } else {
+            inv_add(inv, $bar, 1);
+        }
         if ($bar = gold_bar & inv_total(worn, gauntlets_of_goldsmithing) > 0) $experience = scale(5, 2, $experience); // 2.5x
         stat_advance(smithing, $experience);
         mes("Your echo pickaxe smelts the ore into a <lowercase(oc_name($bar))>.");
