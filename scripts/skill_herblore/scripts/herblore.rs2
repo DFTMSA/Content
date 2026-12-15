@@ -17,7 +17,13 @@ stat_advance(herblore, calc($amount * $experience));
 /** Brew a potion. */
 [proc,brew_potion](struct $struct, namedobj $ingredient, namedobj $solvent, string $message, namedobj $mixture, int $experience)
 def_int $amount = 1;
-if (%relic_production_prodigy = true) $amount = min(inv_total(inv, $ingredient), inv_total(inv, $solvent));
+if (%relic_production_prodigy = true) {
+    if (%relic_wasteless_herblore = true & $solvent ! vial_water) {
+        $amount = inv_total(inv, $solvent);
+    } else {
+        $amount = min(inv_total(inv, $ingredient), inv_total(inv, $solvent));
+    }
+}
 if (%relic_wasteless_herblore = false | $solvent = vial_water) inv_del(inv, $ingredient, $amount);
 inv_del(inv, $solvent, $amount);
 // There is always a guaranteed slot available.
