@@ -6,12 +6,8 @@
 if (%relic_golden_god = false) {
     if_settabactive(^tab_magic);
     if_close;
-} else {
-    if (getqueue(repeat_high_alch) > 0) {
-        clearqueue(repeat_high_alch);
-        return;
-    }
 }
+
 // look for spell in db
 def_dbrow $spell_data = ~get_spell_data($spell);
 if (~check_spell_requirements($spell_data) = false) {
@@ -49,7 +45,8 @@ inv_add(inv, coins, $profit);
 if (afk_event = ^true) {
     ~macro_event_general_spawn(~macro_event_set_random);
 }
-queue*(repeat_high_alch, 5)($item, $slot);
+
+if (getqueue(repeat_high_alch) = 0) queue*(repeat_high_alch, 5)($item, $slot);
 
 
 [queue,repeat_high_alch](obj $item, int $slot)
