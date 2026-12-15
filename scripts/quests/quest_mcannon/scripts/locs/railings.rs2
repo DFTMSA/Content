@@ -50,9 +50,9 @@ if (%mcannon = ^mcannon_not_started) {
 
 [label,mcannon_fix_regular_railing]
 mes("You search the railing...");
-p_delay(2);
+p_delay(1);
 mes("but find nothing of interest.");
-p_delay(2);
+// p_delay(2);
 
 [label,mcannon_fix_broken_railing](int $railing_num)
 // If the railing has been replaced.
@@ -63,21 +63,21 @@ if (testbit(%mcannonmulti, $railing_num) = ^true) {
 
 // based on crafting level, steal formula from OSRS wiki page
 mes("You search the railing...");
-p_delay(2);
+p_delay(1);
 mes("One railing is broken and needs to be replaced.");
-p_delay(2);
+// p_delay(2);
 
 def_int $choice = ~p_choice2("Try to replace the railing.", 1, "Leave it be.", 2);
 if ($choice = 1) {
     if_close;
-    p_delay(2);
+    // p_delay(2);
 
     mes("You attempt to replace the missing railing...");
 
     // Pulled numbers from: https://oldschool.runescape.wiki/w/Railing
     if (stat_random(crafting, 60, 150) = true) {
         mes("You replace the railing with no problems.");
-        p_delay(2);
+        // p_delay(2);
         %mcannonmulti = setbit(%mcannonmulti, $railing_num);
         inv_del(inv, mcannonrailing1_obj, 1);
     } else {
