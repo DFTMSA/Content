@@ -16,7 +16,7 @@ if (p_finduid(uid) = true) {
 obj_add(npc_coord, dragonhide_red, 1, ^lootdrop_duration);
 
 // Tertiary
-~trail_hardcluedrop(128, npc_coord);
+~trail_hardcluedrop(32, npc_coord);
 
 def_int $random = random(128);
 

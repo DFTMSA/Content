@@ -9,7 +9,7 @@ if (npc_findhero = ^false) {
 
 [proc,paladin_drops]
 // Tertiary
-~trail_mediumcluedrop(128, npc_coord);
+~trail_mediumcluedrop(32, npc_coord);
 
 def_int $random = random(128);
 

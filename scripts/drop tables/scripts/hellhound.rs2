@@ -10,5 +10,5 @@ if (p_finduid(uid) = true) {
     }
 }
 // Tertiary
-~trail_hardcluedrop(64, npc_coord);
+~trail_hardcluedrop(16, npc_coord);
 ~bonecrusher_check(npc_coord, npc_param(death_drop));
