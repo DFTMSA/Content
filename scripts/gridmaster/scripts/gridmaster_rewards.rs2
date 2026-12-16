@@ -579,6 +579,15 @@ if (%item_bankers_briefcase_unlocked = true) {
 if (%item_elven_longbow_unlocked = true) {
     $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, elven_longbow);
 }
+if (%item_echo_harpoon_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, echo_harpoon);
+}
+if (%item_echo_pickaxe_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, echo_pickaxe);
+}
+if (%item_echo_axe_unlocked = true) {
+    $items_to_return, $items_returned = ~gridmaster_item_retrieval($items_to_return, $items_returned, echo_axe);
+}
 def_string $message;
 if ($items_to_return = 0) {
     $message = "<p,sad>There do not seem to by any grid master rewards belonging to you.";
@@ -593,7 +602,7 @@ return($message);
 
 
 [proc,gridmaster_item_retrieval](int $items_to_return, int $items_returned, namedobj $item)(int, int)
-if (calc(inv_total(inv, $item) + inv_total(bank, $item)) = 0) {
+if (calc(inv_total(inv, $item) + inv_total(bank, $item) + calc(inv_total(worn, $item))) = 0) {
     $items_to_return = add($items_to_return, 1);
     if (inv_freespace(inv) > 0) {
         inv_add(inv, $item, 1);
