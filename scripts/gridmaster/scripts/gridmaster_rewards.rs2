@@ -257,7 +257,7 @@ switch_int($reward) {
         mes($string1);
         mes($string2);
     case ^gridmaster_reward_rune_saviour :
-        %relic_rune_saviour = 99999999;
+        %relic_rune_saviour = 999999999;
         $string1 = "You unlocked the Rune Saviour relic!";
         $string2 = "- Spells do not require nor consume runes anymore";
         ~mesbox("<$string1>|<$string2>");

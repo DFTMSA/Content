@@ -15,6 +15,7 @@ if_settext(gridmaster:reward_desc3, "");
 %gridmaster_xp_multiplier = 5;
 %gridmaster_combat_mastery = 0;
 
+%relic_teleport_unlock=true;
 %relic_larcenist = false;
 %relic_power_chopper = false;
 %relic_power_miner = false;
@@ -39,7 +40,6 @@ if_settext(gridmaster:reward_desc3, "");
 %relic_champion = false;
 %relic_hero = false;
 %relic_legend = false;
-%relic_teleport_unlock = false;
 %relic_imbue_dragon_sq = false;
 %relic_rune_scraps = false;
 %relic_rune_saviour = 0;
