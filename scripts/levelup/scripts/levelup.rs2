@@ -79,7 +79,6 @@ while ($i < 20) {
     $total_level = add($total_level, stat_base($stat_iter));
     $i = add($i, 1);
 }
-mes("Total level <tostring($total_level)>");
 if (%gridtask_reach_400_total = 1) {
     if ($total_level >= 400) {
         %gridtask_reach_400_total = 2;
