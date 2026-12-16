@@ -74,11 +74,11 @@ if ($rum > 0) {
     inv_del(inv, karamja_rum, $rum);
     mes("Your Karamjan rum gets broken and spilled.");
 }
-if(inv_total(inv, plaguesample) > 0) {
-    inv_del(inv, plaguesample, ^max_32bit_int);
-    mes("The plague sample is too delicate...it disintegrates in the crossing.");
-    return;
-}
+// if(inv_total(inv, plaguesample) > 0) {
+//     inv_del(inv, plaguesample, ^max_32bit_int);
+//     mes("The plague sample is too delicate...it disintegrates in the crossing.");
+//     return;
+// }
 
 [proc,pre_tele_checks](coord $coord)(boolean)
 if(inv_total(inv, thanainabarrel) > 0) {
