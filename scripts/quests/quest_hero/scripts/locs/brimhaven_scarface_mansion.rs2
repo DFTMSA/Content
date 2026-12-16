@@ -1,5 +1,5 @@
 [oploc1,garvdoor]
-if (%heroquest >= ^hero_blackarm_mansion_unlocked & %blackarmgang >= ^blackarmgang_complete) {
+if (%heroquest_blackarmgang >= ^hero_blackarm_mansion_unlocked & %blackarmgang >= ^blackarmgang_complete) {
   // todo - check if wearing black armor?
   ~open_and_close_door(loc_type, ~check_axis(coord, loc_coord, loc_angle), false);
   return;
@@ -39,7 +39,7 @@ mes("The door is locked.");
 
 [oplocu,pete_treasuredoor]
 if (last_useitem = grip_keys) {
-  if (%heroquest < ^hero_blackarm_id_papers_given) {
+  if (%heroquest_blackarmgang < ^hero_blackarm_id_papers_given) {
     // todo - need dialogue if you try opening door without progressing correctly
     mes("The key doesn't fit.");
   } else {
@@ -64,8 +64,8 @@ if (~obj_gettotal(petecandlestick) > 0) {
 } else {
   // ~mesbox("You find two candlesticks in the chest. So that will be one for you, and one for the person who killed Grip for you.");
   inv_add(inv, petecandlestick, 2);
-  if (%heroquest < ^hero_blackarm_looted_chest) {
-    %heroquest = ^hero_blackarm_looted_chest;
+  if (%heroquest_blackarmgang < ^hero_blackarm_looted_chest) {
+    %heroquest_blackarmgang = ^hero_blackarm_looted_chest;
   }
 }
 // Temp note: dur does not need updated

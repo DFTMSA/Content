@@ -61,7 +61,7 @@ switch_int($reward) {
                 mes($string2);
                 mes($string3);
             case 6 :
-                $string2 = "- never miss with any attack style%";
+                $string2 = "- never miss with any attack style";
                 $string3 = "- 25% chance of generating extra damage, capped at 50% of your max hit";
                 ~mesbox("<$string1>|<$string2>|<$string3>");
                 mes($string1);

@@ -1,2 +1,8 @@
 [heroquest]
 scope=perm
+
+[heroquest_blackarmgang]
+scope=perm
+
+[heroquest_phoenixgang]
+scope=perm

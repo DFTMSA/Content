@@ -40,7 +40,7 @@ switch_int ($option) {
             ~chatplayer("<p,happy>I'd like to offer you my services.");
             ~chatnpc("<p,neutral>You mean you'd like to join the Phoenix Gang?");
             if (%blackarmgang >= ^blackarmgang_spoken_katrine) {
-                ~chatnpc("<p,quiz>Wait, have you not been hanging out | with the Black Arm gang?");
+                ~chatnpc("<p,quiz>Wait, have you not been hanging out|with the Black Arm gang?");
                 ~chatplayer("<p,shifty>I have no idea what you are talking about.");
                 ~chatnpc("<p,neutral>Oh, alright then.");
             }
@@ -86,10 +86,10 @@ if(inv_total(inv, intelligence_report) > 0) {
 ~chatnpc("<p,neutral>You need to kill Jonny the Beard,|who should be in the Blue Moon Inn.");
 
 [label,straven_gangmember]
-if (%heroquest >= ^hero_phoenix_obtained_armband & ~obj_gettotal(master_thief_armband) < 1) {
+if (%heroquest_phoenixgang >= ^hero_phoenix_obtained_armband & ~obj_gettotal(master_thief_armband) < 1) {
     @straven_gangmember_dialogues(1);
 } 
-else if (%heroquest < ^hero_started | %heroquest >= ^hero_phoenix_obtained_armband) {
+else if (%heroquest_phoenixgang < ^hero_phoenix_started | %heroquest_phoenixgang >= ^hero_phoenix_obtained_armband) {
     ~chatnpc("<p,neutral>Greetings fellow gang member.");
     if(inv_total(inv, phoenixkey2) = 0 & ~obj_gettotal(phoenixkey2) < 1) {
         @straven_gangmember_dialogues(2);
@@ -97,15 +97,11 @@ else if (%heroquest < ^hero_started | %heroquest >= ^hero_phoenix_obtained_armba
         @straven_gangmember_dialogues(~p_choice3("I've heard you've got some cool treasures in this place...", 3, "Any suggestions for where I can go thieving?", 4, "Where's the Black Arm Gang hideout?", 5));
     }
 }
-else if (%heroquest > ^hero_started & inv_total(inv, petecandlestick) >= 1) {
+else if (%heroquest_phoenixgang > ^hero_phoenix_started & inv_total(inv, petecandlestick) >= 1) {
     ~chatplayer("<p,happy>I have retrieved a candlestick!");
-    if (%heroquest = ^hero_phoenix_killed_grip) {
-        @straven_gangmember_dialogues(6);
-    } else {
-        @straven_gangmember_dialogues(7);
-    }
+    @straven_gangmember_dialogues(6);
 }
-else if (%heroquest = ^hero_started) {
+else if (%heroquest_phoenixgang = ^hero_phoenix_started) {
     @straven_gangmember_dialogues(8);
 }
 @straven_gangmember_dialogues(9);
@@ -142,7 +138,13 @@ switch_int($option) {
         ~chatnpc("<p,neutral>One of our operatives is often near the alley,|a red haired tramp.|He may be able to give you some ideas.");
         ~chatplayer("<p,happy>Thanks for the help!");
     case 6 : // After heroes started, brought back valid candlestick
-        ~chatnpc("<p,neutral>Hmmm. Not bad, not bad. Let's see it, make sure it's|genuine.");
+        if (%heroquest_blackarmgang >= ^hero_blackarm_obtained_armband) {
+            ~chatnpc("<p,quiz>Wait, have you not been associating with the Black Arm Gang?");
+            ~chatplayer("<p,shifty>No, that must have been someone else.");
+            ~chatnpc("<p,neutral>Oh, alright then.");
+        } else {
+            ~chatnpc("<p,neutral>Hmmm. Not bad, not bad. Let's see it, make sure it's|genuine.");
+        }
         ~mesbox("You hand Straven the candlestick.");
         ~chatplayer("<p,quiz>So is this enough to get me a master thief armband?");
         ~chatnpc("<p,neutral>Hmm...");
@@ -151,7 +153,7 @@ switch_int($option) {
         ~mesbox("Straven hands you a master thief armband."); // imgur.com/EXYKfbv
         inv_del(inv, petecandlestick, 1);
         inv_add(inv, master_thief_armband, 1);
-        %heroquest = ^hero_phoenix_obtained_armband;
+        %heroquest_phoenixgang = ^hero_phoenix_obtained_armband;
     case 7 : // After heroes started, brought back invalid candlestick
         ~chatnpc("<p,neutral>Well, in all honesty, you didn't actually retrieve it yourself, did you? You don't qualify as a master thief unless you actually steal it yourself, you know...");
     case 8 : // First chat after heroes started
@@ -161,7 +163,7 @@ switch_int($option) {
         ~chatnpc("<p,neutral>His security is excellent, and the target very valuable so|that might be enough to get you the rank.");
         ~chatnpc("<p,neutral>Go talk to our man Alfonse, the waiter in the Shrimp|and Parrot.");
         ~chatnpc("<p,neutral>Use the secret word 'gherkin' to show you're one of us.");
-        %heroquest = ^hero_phoenix_gangmember_spoken;
+        %heroquest_phoenixgang = ^hero_phoenix_gangmember_spoken;
     case 9 : // After heroes started, chatting before getting candlestick
         ~chatplayer("<p,quiz>What am I supposed to be doing again?");
         ~chatnpc("<p,neutral>You told me you wanted to get a Master thief's armband! Now pay attention.");

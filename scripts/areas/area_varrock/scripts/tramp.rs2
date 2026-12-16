@@ -40,9 +40,9 @@ switch_int(~p_choice4("Sorry, I haven't got any.", 1, "Go get a job!", 2, "Ok. H
                 ~chatnpc("<p,confused>I was under the impression you were already a member...");
                 return;
             }
-            if(%phoenixgang >= ^phoenixgang_joined) { // In phoenix
-                @tramp_phoenixmember;
-            }
+            // if(%phoenixgang >= ^phoenixgang_joined) { // In phoenix
+            //     @tramp_phoenixmember;
+            // }
             ~chatnpc("<p,neutral>You never know.|You'll find a lady down there called Katrine.|Speak to her.");
             ~chatnpc("<p,neutral>But don't upset her, she's pretty dangerous.");
         }
