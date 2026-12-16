@@ -57,7 +57,7 @@ if (%crestquest >= ^crest_complete & %heroquest >= ^hero_complete &
                     "Some other time perhaps.", legends_guard_decline);
     }
     else {
-        ~chatnpc("<p,neutral>Well, you've completed the required quests. However, you also need to reputation of a legend. Sorry to disappoint you, but you need <~legends_guard_missing_qp>. They don't call it the Legends Guild for nothing you know!");
+        ~chatnpc("<p,neutral>Well, you've completed the required quests. However, you also need a legendary reputation. Sorry to disappoint you, but you need <~legends_guard_missing_qp>. They don't call it the Legends Guild for nothing you know!");
     }
 }
 else {
@@ -156,7 +156,7 @@ else {
     $incomplete_quests = append($incomplete_quests, append(" and ", ~string_removeright($quest_name, 2)));
     ~chatnpc("<p,neutral>Well, you'll need to complete the following quests: <$incomplete_quests>.");
 }
-if (%qp < ^legends_required_questpoints) {
+if (%qp < ^legends_required_questpoints & %relic_legend = false) {
     ~chatnpc("<p,neutral>You also need a total of 107 quest points.");
 }
 else {
