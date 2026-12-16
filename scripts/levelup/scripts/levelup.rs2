@@ -51,7 +51,7 @@ if ($has_unlocks = false) {
     $jingle_millis = db_getfield($unlock_row, levelup:unlocks_jingle_millis, 0);
 }
 midi_jingle($jingle, $jingle_millis);
-
+~check_total_level();
 if ($level < 99 & $has_unlocks = false) {
     return;
 }
@@ -61,7 +61,6 @@ if_settext(db_getfield($unlock_row, levelup:title, 0), "@dbl@<$message>");
 if_settext(db_getfield($unlock_row, levelup:body, 0), "<db_getfield($unlock_row, levelup:level_prefix, 0)> <tostring($level)>.");
 if_openchat(db_getfield($unlock_row, levelup:interface, 0));
 p_pausebutton;
-~check_total_level();
 if ($has_unlocks = false) {
     return;
 }
@@ -80,6 +79,7 @@ while ($i < 20) {
     $total_level = add($total_level, stat_base($stat_iter));
     $i = add($i, 1);
 }
+mes("Total level <tostring($total_level)>");
 if (%gridtask_reach_400_total = 1) {
     if ($total_level >= 400) {
         %gridtask_reach_400_total = 2;
