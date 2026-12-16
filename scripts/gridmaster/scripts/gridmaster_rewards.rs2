@@ -445,17 +445,21 @@ switch_int($reward) {
     case ^gridmaster_reward_hero :
         %relic_hero = true;
         $string1 = "You unlocked the Hero relic!";
-        $string2 = "- Allows you to bypass the quest point requirement for starting the Heroes' Quest";
-        ~mesbox("<$string1>|<$string2>");
+        $string2 = "- Allows you to bypass the quest point requirement for starting";
+        $string3 = "  the Heroes' Quest";
+        ~mesbox("<$string1>|<$string2>|<$string3>");
         mes($string1);
         mes($string2);
+        mes($string3);
     case ^gridmaster_reward_legend :
         %relic_legend = true;
         $string1 = "You unlocked the Legend relic!";
-        $string2 = "- Allows you to bypass the quest point requirement for starting the Legends' Quest";
-        ~mesbox("<$string1>|<$string2>");
+        $string2 = "- Allows you to bypass the quest point requirement for starting";
+        $string3 = "  the Legends' Quest";
+        ~mesbox("<$string1>|<$string2>|<$string3>");
         mes($string1);
         mes($string2);
+        mes($string3);
     case ^gridmaster_reward_teleport_unlock :
         %relic_teleport_unlock = true;
         $string1 = "You unlocked the Teleporter relic!";
@@ -468,8 +472,8 @@ switch_int($reward) {
         %item_echo_harpoon_unlocked = true;
         %relic_echo_harpoon_active = true;
         $string1 = "You unlocked the Echo Harpoon!";
-        $string2 = "- Caught fish are cooked automatically";
-        $string3 = "- Effect can be toggled off";
+        $string2 = "- Caught fish are cooked and banked automatically";
+        $string3 = "- Effect can be toggled on/off";
         ~mesbox("<$string1>|<$string2>|<$string3>");
         mes($string1);
         mes($string2);
@@ -479,8 +483,8 @@ switch_int($reward) {
         %item_echo_pickaxe_unlocked = true;
         %relic_echo_pickaxe_active = true;
         $string1 = "You unlocked the Echo Pickaxe!";
-        $string2 = "- Mined ores are smelted automatically";
-        $string3 = "- Effect can be toggled off";
+        $string2 = "- Mined ores are smelted and banked automatically";
+        $string3 = "- Effect can be toggled on/off";
         ~mesbox("<$string1>|<$string2>|<$string3>");
         mes($string1);
         mes($string2);
@@ -491,7 +495,7 @@ switch_int($reward) {
         %relic_echo_axe_active = true;
         $string1 = "You unlocked the Echo Axe!";
         $string2 = "- Chopped logs are burnt automatically";
-        $string3 = "- Effect can be toggled off";
+        $string3 = "- Effect can be toggled on/off";
         ~mesbox("<$string1>|<$string2>|<$string3>");
         mes($string1);
         mes($string2);
