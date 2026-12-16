@@ -14,7 +14,7 @@ if (p_finduid(uid) = true) {
 
 
 // Default drop
-obj_add(npc_coord, dragon_bones, 1, ^lootdrop_duration);
+~bonecrusher_check(npc_coord, dragon_bones);
 obj_add(npc_coord, dragonhide_black, 1, ^lootdrop_duration);
 
 // sources used:
