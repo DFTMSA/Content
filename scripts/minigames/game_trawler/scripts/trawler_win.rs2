@@ -106,11 +106,11 @@ if (inv_freespace(trawler_rewardinv) = inv_size(trawler_rewardinv)) {
 // low fish wasnt ultra rare at high fish levels
 // tldr: my theory is that instead of low: 150, high: 200 for each fish (osrs), it was fishes normal lows and highs
 [proc,trawler_reward](int $level)
-if (stat_random(fishing, 150, 200) = false) { // junk https://web.archive.org/web/20040812231222/http://www.tip.it/runescape/index.php?page=rs2trawler.htm
-    inv_add(trawler_rewardinv, ~randomjunk);
-    stat_advance(fishing, 12); // it says junk gives 1 xp each, except with boots giving 2. Im guessing its like 1.1 or 1.2 xp each
-    return;
-}
+// if (stat_random(fishing, 150, 200) = false) { // junk https://web.archive.org/web/20040812231222/http://www.tip.it/runescape/index.php?page=rs2trawler.htm
+//     inv_add(trawler_rewardinv, ~randomjunk);
+//     stat_advance(fishing, 12); // it says junk gives 1 xp each, except with boots giving 2. Im guessing its like 1.1 or 1.2 xp each
+//     return;
+// }
 if ($level >= 81 & stat_random(fishing, 3, 40) = true) {
     inv_add(trawler_rewardinv, raw_mantaray, 1);
     stat_advance(fishing, 1150);
